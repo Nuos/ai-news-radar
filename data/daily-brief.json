@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:30:44.646067Z",
+  "generated_at": "2026-12-03T06:44:22.090661Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8647,
-      "importance": 0.8647,
-      "importance_score": 0.8647,
+      "score": 0.8616,
+      "importance": 0.8616,
+      "importance_score": 0.8616,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.993,
+        "recency": 0.9755,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,86 +87,120 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_4d50c03f646a",
-      "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "primary_url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "story_id": "story_68ad75a1e767",
+      "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "primary_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
-          "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
-          "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
+          "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "title_en": "Joint statement on transition to post-quantum cryptography",
+          "title_original": "Joint statement on transition to post-quantum cryptography",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T20:00:00Z",
+          "published_at": "2026-12-02T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "04bf1de16c8bbb985547dac4bb8f6cd77b48c4cc",
+          "title": "关于向后量子密码学过渡的联合声明",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "title_en": null,
+          "title_original": "关于向后量子密码学过渡的联合声明",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-03T05:35:47.076000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "OpenAI News"
+        "OpenAI News",
+        "openai.com"
       ],
       "items": [
         {
-          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
-          "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
-          "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
+          "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "title_en": "Joint statement on transition to post-quantum cryptography",
+          "title_original": "Joint statement on transition to post-quantum cryptography",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-02T20:00:00Z",
+          "published_at": "2026-12-02T08:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "04bf1de16c8bbb985547dac4bb8f6cd77b48c4cc",
+          "title": "关于向后量子密码学过渡的联合声明",
+          "title_zh": "关于向后量子密码学过渡的联合声明",
+          "title_en": null,
+          "title_original": "关于向后量子密码学过渡的联合声明",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "source": "openai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-03T05:35:47.076000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8289,
-      "importance": 0.8289,
-      "importance_score": 0.8289,
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8266,
+      "importance": 0.8266,
+      "importance_score": 0.8266,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8717,
-        "story_heat": 0.0
+        "recency": 0.7201,
+        "story_heat": 0.25
       },
       "category": "official",
       "reasons": [
         "official_source",
+        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-02T20:00:00Z",
-      "latest_at": "2026-12-02T20:00:00Z",
+      "earliest_at": "2026-12-02T08:00:00Z",
+      "latest_at": "2026-12-03T05:35:47.076000Z",
       "primary_item": {
-        "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
-        "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
-        "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
+        "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
+        "title_zh": "关于向后量子密码学过渡的联合声明",
+        "title_en": "Joint statement on transition to post-quantum cryptography",
+        "title_original": "Joint statement on transition to post-quantum cryptography",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -174,7 +208,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -226,15 +260,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8176,
-      "importance": 0.8176,
-      "importance_score": 0.8176,
+      "score": 0.8149,
+      "importance": 0.8149,
+      "importance_score": 0.8149,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8531,
+        "recency": 0.8381,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +295,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -313,15 +347,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8172,
-      "importance": 0.8172,
-      "importance_score": 0.8172,
+      "score": 0.8146,
+      "importance": 0.8146,
+      "importance_score": 0.8146,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8514,
+        "recency": 0.8364,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,26 +382,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_d45fc061eee4",
-      "title": "对前沿智能的需求 / The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "primary_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "story_id": "story_4d50c03f646a",
+      "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "primary_url": "https://openai.com/business/customer-stories/leave-a-nest",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-          "title": "对前沿智能的需求 / The demand for frontier intelligence",
-          "title_zh": "对前沿智能的需求",
-          "title_en": "The demand for frontier intelligence",
-          "title_original": "The demand for frontier intelligence",
+          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+          "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
+          "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -382,14 +416,14 @@
       ],
       "items": [
         {
-          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-          "title": "对前沿智能的需求 / The demand for frontier intelligence",
-          "title_zh": "对前沿智能的需求",
-          "title_en": "The demand for frontier intelligence",
-          "title_original": "The demand for frontier intelligence",
+          "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+          "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
+          "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -400,15 +434,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8289,
-      "importance": 0.8289,
-      "importance_score": 0.8289,
+      "score": 0.8261,
+      "importance": 0.8261,
+      "importance_score": 0.8261,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8717,
+        "recency": 0.8563,
         "story_heat": 0.0
       },
       "category": "official",
@@ -420,14 +454,14 @@
       "earliest_at": "2026-12-02T20:00:00Z",
       "latest_at": "2026-12-02T20:00:00Z",
       "primary_item": {
-        "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
-        "title": "对前沿智能的需求 / The demand for frontier intelligence",
-        "title_zh": "对前沿智能的需求",
-        "title_en": "The demand for frontier intelligence",
-        "title_original": "The demand for frontier intelligence",
+        "id": "1c1a9662f1942e04a8fb2bd52caab48b39cf1ebd",
+        "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "title_zh": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片",
+        "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -435,7 +469,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -487,15 +521,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8281,
-      "importance": 0.8281,
-      "importance_score": 0.8281,
+      "score": 0.8255,
+      "importance": 0.8255,
+      "importance_score": 0.8255,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8226,
+        "recency": 0.8082,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,7 +556,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -574,15 +608,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8132,
-      "importance": 0.8132,
-      "importance_score": 0.8132,
+      "score": 0.8106,
+      "importance": 0.8106,
+      "importance_score": 0.8106,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8291,
+        "recency": 0.8145,
         "story_heat": 0.0
       },
       "category": "official",
@@ -609,30 +643,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_fe648cbc061b",
-      "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
-      "url": "https://www.aibase.com/news/32682",
-      "primary_url": "https://www.aibase.com/news/32682",
+      "story_id": "story_17c14ac27351",
+      "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+      "url": "https://www.aibase.com/news/32683",
+      "primary_url": "https://www.aibase.com/news/32683",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "bd1fb68b9a060f0d2f6f76b96addfbf4eaf7171a",
-          "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
-          "title_zh": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+          "id": "fa2218be9ab4da005c8004d80fb2e2dae711b2e8",
+          "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "title_zh": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
           "title_en": null,
-          "title_original": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+          "title_original": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32682",
+          "url": "https://www.aibase.com/news/32683",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T05:30:44.646067Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -643,18 +677,18 @@
       ],
       "items": [
         {
-          "id": "bd1fb68b9a060f0d2f6f76b96addfbf4eaf7171a",
-          "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
-          "title_zh": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+          "id": "fa2218be9ab4da005c8004d80fb2e2dae711b2e8",
+          "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "title_zh": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
           "title_en": null,
-          "title_original": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+          "title_original": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32682",
+          "url": "https://www.aibase.com/news/32683",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T05:30:44.646067Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -677,17 +711,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T05:30:44.646067Z",
-      "latest_at": "2026-12-03T05:30:44.646067Z",
+      "earliest_at": "2026-12-03T06:44:22.090661Z",
+      "latest_at": "2026-12-03T06:44:22.090661Z",
       "primary_item": {
-        "id": "bd1fb68b9a060f0d2f6f76b96addfbf4eaf7171a",
-        "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
-        "title_zh": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+        "id": "fa2218be9ab4da005c8004d80fb2e2dae711b2e8",
+        "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+        "title_zh": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
         "title_en": null,
-        "title_original": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+        "title_original": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32682",
+        "url": "https://www.aibase.com/news/32683",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -695,7 +729,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
+      }
+    },
+    {
+      "story_id": "story_d45fc061eee4",
+      "title": "对前沿智能的需求 / The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "primary_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+          "title": "对前沿智能的需求 / The demand for frontier intelligence",
+          "title_zh": "对前沿智能的需求",
+          "title_en": "The demand for frontier intelligence",
+          "title_original": "The demand for frontier intelligence",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T20:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+          "title": "对前沿智能的需求 / The demand for frontier intelligence",
+          "title_zh": "对前沿智能的需求",
+          "title_en": "The demand for frontier intelligence",
+          "title_original": "The demand for frontier intelligence",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-02T20:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8261,
+      "importance": 0.8261,
+      "importance_score": 0.8261,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8563,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-02T20:00:00Z",
+      "latest_at": "2026-12-02T20:00:00Z",
+      "primary_item": {
+        "id": "d3260a0246f891bcdf97571f32b79f7e8af1cd39",
+        "title": "对前沿智能的需求 / The demand for frontier intelligence",
+        "title_zh": "对前沿智能的需求",
+        "title_en": "The demand for frontier intelligence",
+        "title_original": "The demand for frontier intelligence",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -747,15 +868,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8262,
-      "importance": 0.8262,
-      "importance_score": 0.8262,
+      "score": 0.8236,
+      "importance": 0.8236,
+      "importance_score": 0.8236,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8123,
+        "recency": 0.798,
         "story_heat": 0.0
       },
       "category": "official",
@@ -782,7 +903,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -834,15 +955,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8124,
-      "importance": 0.8124,
-      "importance_score": 0.8124,
+      "score": 0.8097,
+      "importance": 0.8097,
+      "importance_score": 0.8097,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8242,
+        "recency": 0.8097,
         "story_heat": 0.0
       },
       "category": "official",
@@ -869,117 +990,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_68ad75a1e767",
-      "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "primary_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
-          "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
-          "title_zh": "关于向后量子密码学过渡的联合声明",
-          "title_en": "Joint statement on transition to post-quantum cryptography",
-          "title_original": "Joint statement on transition to post-quantum cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
-          "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
-          "title_zh": "关于向后量子密码学过渡的联合声明",
-          "title_en": "Joint statement on transition to post-quantum cryptography",
-          "title_original": "Joint statement on transition to post-quantum cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-02T08:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8039,
-      "importance": 0.8039,
-      "importance_score": 0.8039,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.733,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-02T08:00:00Z",
-      "latest_at": "2026-12-02T08:00:00Z",
-      "primary_item": {
-        "id": "386bca41547608ee9a8a3a3221d41c83f84c2de2",
-        "title": "关于向后量子密码学过渡的联合声明 / Joint statement on transition to post-quantum cryptography",
-        "title_zh": "关于向后量子密码学过渡的联合声明",
-        "title_en": "Joint statement on transition to post-quantum cryptography",
-        "title_original": "Joint statement on transition to post-quantum cryptography",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
-      }
-    },
-    {
-      "story_id": "story_ccf627e8e6a7",
-      "title": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
-      "url": "https://www.aibase.com/news/32679",
-      "primary_url": "https://www.aibase.com/news/32679",
+      "story_id": "story_c239db13844d",
+      "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+      "url": "https://www.aibase.com/news/32686",
+      "primary_url": "https://www.aibase.com/news/32686",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8995b53bd28ce9d0d8f1ac33112b42726eb23561",
-          "title": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
-          "title_zh": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
+          "id": "da5dccca4a54a339efe6d9e9fcae2e3cf3d8af95",
+          "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+          "title_zh": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
           "title_en": null,
-          "title_original": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
+          "title_original": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32679",
+          "url": "https://www.aibase.com/news/32686",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T03:32:47.510105Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -990,33 +1024,33 @@
       ],
       "items": [
         {
-          "id": "8995b53bd28ce9d0d8f1ac33112b42726eb23561",
-          "title": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
-          "title_zh": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
+          "id": "da5dccca4a54a339efe6d9e9fcae2e3cf3d8af95",
+          "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+          "title_zh": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
           "title_en": null,
-          "title_original": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
+          "title_original": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32679",
+          "url": "https://www.aibase.com/news/32686",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T03:32:47.510105Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.972,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1024,17 +1058,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T03:32:47.510105Z",
-      "latest_at": "2026-12-03T03:32:47.510105Z",
+      "earliest_at": "2026-12-03T06:44:22.090661Z",
+      "latest_at": "2026-12-03T06:44:22.090661Z",
       "primary_item": {
-        "id": "8995b53bd28ce9d0d8f1ac33112b42726eb23561",
-        "title": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
-        "title_zh": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
+        "id": "da5dccca4a54a339efe6d9e9fcae2e3cf3d8af95",
+        "title": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
+        "title_zh": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
         "title_en": null,
-        "title_original": "OpenAI 洽购 AI 智能体交易平台 Cowboy Labs，加速布局智能体商店",
+        "title_original": "JetBrains 推自愿离职计划精简团队，承诺持续投入 IDE 与 Kotlin",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32679",
+        "url": "https://www.aibase.com/news/32686",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1042,7 +1076,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -1094,15 +1128,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8073,
-      "importance": 0.8073,
-      "importance_score": 0.8073,
+      "score": 0.8048,
+      "importance": 0.8048,
+      "importance_score": 0.8048,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7963,
+        "recency": 0.7823,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1129,30 +1163,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_32d4124ffd32",
-      "title": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
-      "url": "https://www.aibase.com/news/32681",
-      "primary_url": "https://www.aibase.com/news/32681",
+      "story_id": "story_5cb677585cba",
+      "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+      "url": "https://www.aibase.com/news/32688",
+      "primary_url": "https://www.aibase.com/news/32688",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "d4aed3154395d7a7106edd8fd4ce0278802a2a2a",
-          "title": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
-          "title_zh": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
+          "id": "90da396ec1c8ae6669f9d7a050365c1a43991439",
+          "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+          "title_zh": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
           "title_en": null,
-          "title_original": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
+          "title_original": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32681",
+          "url": "https://www.aibase.com/news/32688",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T03:32:47.510105Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1163,33 +1197,33 @@
       ],
       "items": [
         {
-          "id": "d4aed3154395d7a7106edd8fd4ce0278802a2a2a",
-          "title": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
-          "title_zh": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
+          "id": "90da396ec1c8ae6669f9d7a050365c1a43991439",
+          "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+          "title_zh": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
           "title_en": null,
-          "title_original": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
+          "title_original": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32681",
+          "url": "https://www.aibase.com/news/32688",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T03:32:47.510105Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.972,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1197,17 +1231,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T03:32:47.510105Z",
-      "latest_at": "2026-12-03T03:32:47.510105Z",
+      "earliest_at": "2026-12-03T06:44:22.090661Z",
+      "latest_at": "2026-12-03T06:44:22.090661Z",
       "primary_item": {
-        "id": "d4aed3154395d7a7106edd8fd4ce0278802a2a2a",
-        "title": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
-        "title_zh": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
+        "id": "90da396ec1c8ae6669f9d7a050365c1a43991439",
+        "title": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
+        "title_zh": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
         "title_en": null,
-        "title_original": "仅重264克!PICO Space Pro亮相，支持豆包与SteamVR",
+        "title_original": "Meta 拟斥数百亿美元租用谷歌 TPU，从 Crux AI 入手加码算力",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32681",
+        "url": "https://www.aibase.com/news/32688",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1215,30 +1249,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_60f4d2912459",
-      "title": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
-      "url": "https://www.aibase.com/news/32678",
-      "primary_url": "https://www.aibase.com/news/32678",
+      "story_id": "story_467f8987989d",
+      "title": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
+      "url": "https://www.aibase.com/news/32687",
+      "primary_url": "https://www.aibase.com/news/32687",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "219ec1e3bad966c0513eaaf56dee9f0348c69198",
-          "title": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
-          "title_zh": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
+          "id": "6adca2eb399fbd3b80b4baf87a6af8f4f800f267",
+          "title": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
+          "title_zh": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
           "title_en": null,
-          "title_original": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
+          "title_original": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32678",
+          "url": "https://www.aibase.com/news/32687",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T03:32:47.510105Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1249,33 +1283,33 @@
       ],
       "items": [
         {
-          "id": "219ec1e3bad966c0513eaaf56dee9f0348c69198",
-          "title": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
-          "title_zh": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
+          "id": "6adca2eb399fbd3b80b4baf87a6af8f4f800f267",
+          "title": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
+          "title_zh": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
           "title_en": null,
-          "title_original": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
+          "title_original": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32678",
+          "url": "https://www.aibase.com/news/32687",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T03:32:47.510105Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.972,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1283,17 +1317,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T03:32:47.510105Z",
-      "latest_at": "2026-12-03T03:32:47.510105Z",
+      "earliest_at": "2026-12-03T06:44:22.090661Z",
+      "latest_at": "2026-12-03T06:44:22.090661Z",
       "primary_item": {
-        "id": "219ec1e3bad966c0513eaaf56dee9f0348c69198",
-        "title": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
-        "title_zh": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
+        "id": "6adca2eb399fbd3b80b4baf87a6af8f4f800f267",
+        "title": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
+        "title_zh": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
         "title_en": null,
-        "title_original": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
+        "title_original": "即梦PC客户端正式上线，推出本地Agent与桌面端AI创作工作台",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32678",
+        "url": "https://www.aibase.com/news/32687",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1301,30 +1335,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_88e2b9ef7e27",
-      "title": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
-      "url": "https://www.aibase.com/news/32680",
-      "primary_url": "https://www.aibase.com/news/32680",
+      "story_id": "story_d718c65a9c9a",
+      "title": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
+      "url": "https://www.aibase.com/news/32685",
+      "primary_url": "https://www.aibase.com/news/32685",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "57f3b880ae8ad27d35c76379be95fe92d0cb6e06",
-          "title": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
-          "title_zh": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
+          "id": "223bf21bf1ecb89ac334066406e0d92e3b7dbf11",
+          "title": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
+          "title_zh": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
           "title_en": null,
-          "title_original": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
+          "title_original": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32680",
+          "url": "https://www.aibase.com/news/32685",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T03:32:47.510105Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1335,33 +1369,33 @@
       ],
       "items": [
         {
-          "id": "57f3b880ae8ad27d35c76379be95fe92d0cb6e06",
-          "title": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
-          "title_zh": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
+          "id": "223bf21bf1ecb89ac334066406e0d92e3b7dbf11",
+          "title": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
+          "title_zh": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
           "title_en": null,
-          "title_original": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
+          "title_original": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32680",
+          "url": "https://www.aibase.com/news/32685",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T03:32:47.510105Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.972,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1369,17 +1403,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T03:32:47.510105Z",
-      "latest_at": "2026-12-03T03:32:47.510105Z",
+      "earliest_at": "2026-12-03T06:44:22.090661Z",
+      "latest_at": "2026-12-03T06:44:22.090661Z",
       "primary_item": {
-        "id": "57f3b880ae8ad27d35c76379be95fe92d0cb6e06",
-        "title": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
-        "title_zh": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
+        "id": "223bf21bf1ecb89ac334066406e0d92e3b7dbf11",
+        "title": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
+        "title_zh": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
         "title_en": null,
-        "title_original": "韩自研 AI 宣称达海外九成性能遭打脸，实测得分最低仅 8 分",
+        "title_original": "打通AI应用生成与分发闭环，腾讯“吐司”推网页版降本提效",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32680",
+        "url": "https://www.aibase.com/news/32685",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1387,30 +1421,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_e0a4599d01b3",
-      "title": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
-      "url": "https://www.aibase.com/news/32675",
-      "primary_url": "https://www.aibase.com/news/32675",
+      "story_id": "story_f127bad7aacc",
+      "title": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
+      "url": "https://www.aibase.com/news/32684",
+      "primary_url": "https://www.aibase.com/news/32684",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b2aa4320447a7e48f6fa8a129698a6c28406d753",
-          "title": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
-          "title_zh": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
+          "id": "9153116b0361f968f9cf75b5947b1673f04ba5c2",
+          "title": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
+          "title_zh": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
           "title_en": null,
-          "title_original": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
+          "title_original": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32675",
+          "url": "https://www.aibase.com/news/32684",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T02:37:18.550549Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1421,33 +1455,33 @@
       ],
       "items": [
         {
-          "id": "b2aa4320447a7e48f6fa8a129698a6c28406d753",
-          "title": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
-          "title_zh": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
+          "id": "9153116b0361f968f9cf75b5947b1673f04ba5c2",
+          "title": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
+          "title_zh": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
           "title_en": null,
-          "title_original": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
+          "title_original": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32675",
+          "url": "https://www.aibase.com/news/32684",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T02:37:18.550549Z",
+          "published_at": "2026-12-03T06:44:22.090661Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7602,
-      "importance": 0.7602,
-      "importance_score": 0.7602,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9591,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1455,17 +1489,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T02:37:18.550549Z",
-      "latest_at": "2026-12-03T02:37:18.550549Z",
+      "earliest_at": "2026-12-03T06:44:22.090661Z",
+      "latest_at": "2026-12-03T06:44:22.090661Z",
       "primary_item": {
-        "id": "b2aa4320447a7e48f6fa8a129698a6c28406d753",
-        "title": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
-        "title_zh": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
+        "id": "9153116b0361f968f9cf75b5947b1673f04ba5c2",
+        "title": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
+        "title_zh": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
         "title_en": null,
-        "title_original": "微软调整 Copilot 通知策略:2027年1月起自动触达新用户，IT 管理员退出通道关闭",
+        "title_original": "豆包工作正式推出“AI同事”，企业办公进入人机协作时代",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32675",
+        "url": "https://www.aibase.com/news/32684",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1473,7 +1507,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -1558,15 +1592,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5938,
-      "importance": 0.5938,
-      "importance_score": 0.5938,
+      "score": 0.5906,
+      "importance": 0.5906,
+      "importance_score": 0.5906,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9977,
+        "recency": 0.9802,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1591,30 +1625,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
-      "story_id": "story_b36eb802bb78",
-      "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-      "url": "https://www.aibase.com/news/32677",
-      "primary_url": "https://www.aibase.com/news/32677",
+      "story_id": "story_fe648cbc061b",
+      "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+      "url": "https://www.aibase.com/news/32682",
+      "primary_url": "https://www.aibase.com/news/32682",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
-          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-          "title_zh": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+          "id": "bd1fb68b9a060f0d2f6f76b96addfbf4eaf7171a",
+          "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+          "title_zh": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
           "title_en": null,
-          "title_original": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+          "title_original": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32677",
+          "url": "https://www.aibase.com/news/32682",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T02:37:18.550549Z",
+          "published_at": "2026-12-03T05:30:44.646067Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1625,33 +1659,33 @@
       ],
       "items": [
         {
-          "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
-          "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-          "title_zh": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+          "id": "bd1fb68b9a060f0d2f6f76b96addfbf4eaf7171a",
+          "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+          "title_zh": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
           "title_en": null,
-          "title_original": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+          "title_original": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32677",
+          "url": "https://www.aibase.com/news/32682",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T02:37:18.550549Z",
+          "published_at": "2026-12-03T05:30:44.646067Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7602,
-      "importance": 0.7602,
-      "importance_score": 0.7602,
+      "score": 0.7644,
+      "importance": 0.7644,
+      "importance_score": 0.7644,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9591,
+        "recency": 0.9824,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1659,17 +1693,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T02:37:18.550549Z",
-      "latest_at": "2026-12-03T02:37:18.550549Z",
+      "earliest_at": "2026-12-03T05:30:44.646067Z",
+      "latest_at": "2026-12-03T05:30:44.646067Z",
       "primary_item": {
-        "id": "05e38f5136e60549af7e5886b4e33d68691f3fea",
-        "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
-        "title_zh": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+        "id": "bd1fb68b9a060f0d2f6f76b96addfbf4eaf7171a",
+        "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+        "title_zh": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
         "title_en": null,
-        "title_original": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
+        "title_original": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32677",
+        "url": "https://www.aibase.com/news/32682",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1677,7 +1711,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     },
     {
@@ -1795,15 +1829,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5564,
-      "importance": 0.5564,
-      "importance_score": 0.5564,
+      "score": 0.5535,
+      "importance": 0.5535,
+      "importance_score": 0.5535,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9199,
+        "recency": 0.9037,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1828,7 +1862,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T05:34:46.181076Z"
+        "scored_at": "2026-12-03T06:48:16.344921Z"
       }
     }
   ]
