@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-03T23:26:21.390095Z",
+  "generated_at": "2026-12-04T01:39:36.156406Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_ab4d0bd84b03",
+      "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "07990037535a8ae42217b4bfed892149948ab422",
+          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+          "title_zh": "Copilot 代码审查：依赖漏洞和许可证合规性扫描",
+          "title_en": "Copilot code review: Dependency vulnerability and license compliance scans",
+          "title_original": "Copilot code review: Dependency vulnerability and license compliance scans",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T23:47:58Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "07990037535a8ae42217b4bfed892149948ab422",
+          "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+          "title_zh": "Copilot 代码审查：依赖漏洞和许可证合规性扫描",
+          "title_en": "Copilot code review: Dependency vulnerability and license compliance scans",
+          "title_original": "Copilot code review: Dependency vulnerability and license compliance scans",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T23:47:58Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8472,
+      "importance": 0.8472,
+      "importance_score": 0.8472,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9735,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T23:47:58Z",
+      "latest_at": "2026-12-03T23:47:58Z",
+      "primary_item": {
+        "id": "07990037535a8ae42217b4bfed892149948ab422",
+        "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+        "title_zh": "Copilot 代码审查：依赖漏洞和许可证合规性扫描",
+        "title_en": "Copilot code review: Dependency vulnerability and license compliance scans",
+        "title_original": "Copilot code review: Dependency vulnerability and license compliance scans",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-04T01:43:33.138515Z"
+      }
+    },
     {
       "story_id": "story_a280d69b77a0",
       "title": "Molmo 3：将 3D 理解和基础引入开放视觉语言模型 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -52,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8475,
-      "importance": 0.8475,
-      "importance_score": 0.8475,
+      "score": 0.8424,
+      "importance": 0.8424,
+      "importance_score": 0.8424,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8972,
+        "recency": 0.8689,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,94 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
-      }
-    },
-    {
-      "story_id": "story_a2d44ec5bb33",
-      "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "26ba566880638d7c8e08bce305f498714ef97843",
-          "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "title_zh": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot",
-          "title_en": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "title_original": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T20:05:47Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "26ba566880638d7c8e08bce305f498714ef97843",
-          "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "title_zh": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot",
-          "title_en": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "title_original": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T20:05:47Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8435,
-      "importance": 0.8435,
-      "importance_score": 0.8435,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9529,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T20:05:47Z",
-      "latest_at": "2026-12-03T20:05:47Z",
-      "primary_item": {
-        "id": "26ba566880638d7c8e08bce305f498714ef97843",
-        "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-        "title_zh": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot",
-        "title_en": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-        "title_original": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8384,
-      "importance": 0.8384,
-      "importance_score": 0.8384,
+      "score": 0.8332,
+      "importance": 0.8332,
+      "importance_score": 0.8332,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9245,
+        "recency": 0.8953,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
@@ -313,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8291,
-      "importance": 0.8291,
-      "importance_score": 0.8291,
+      "score": 0.8241,
+      "importance": 0.8241,
+      "importance_score": 0.8241,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8726,
+        "recency": 0.845,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +348,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
+      }
+    },
+    {
+      "story_id": "story_3b1f848002c0",
+      "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+          "title_zh": "拉取请求概述更新评论和评论",
+          "title_en": "Pull request Overview updates for comments and reviews",
+          "title_original": "Pull request Overview updates for comments and reviews",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:30:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+          "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+          "title_zh": "拉取请求概述更新评论和评论",
+          "title_en": "Pull request Overview updates for comments and reviews",
+          "title_original": "Pull request Overview updates for comments and reviews",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-04T00:30:02Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.841,
+      "importance": 0.841,
+      "importance_score": 0.841,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9834,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T00:30:02Z",
+      "latest_at": "2026-12-04T00:30:02Z",
+      "primary_item": {
+        "id": "313d4c2fd654a509977dd6dc0f3285f603cc6294",
+        "title": "拉取请求概述更新评论和评论 / Pull request Overview updates for comments and reviews",
+        "title_zh": "拉取请求概述更新评论和评论",
+        "title_en": "Pull request Overview updates for comments and reviews",
+        "title_original": "Pull request Overview updates for comments and reviews",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
@@ -400,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8371,
-      "importance": 0.8371,
-      "importance_score": 0.8371,
+      "score": 0.8321,
+      "importance": 0.8321,
+      "importance_score": 0.8321,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8726,
+        "recency": 0.845,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,94 +522,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
-      }
-    },
-    {
-      "story_id": "story_74959247511d",
-      "title": "公共预览版中的重点问题时间表 / Focused issue timeline in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "78b6fe0d4e4dfb2e8c65c788e318961007a40b9b",
-          "title": "公共预览版中的重点问题时间表 / Focused issue timeline in public preview",
-          "title_zh": "公共预览版中的重点问题时间表",
-          "title_en": "Focused issue timeline in public preview",
-          "title_original": "Focused issue timeline in public preview",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T20:26:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "78b6fe0d4e4dfb2e8c65c788e318961007a40b9b",
-          "title": "公共预览版中的重点问题时间表 / Focused issue timeline in public preview",
-          "title_zh": "公共预览版中的重点问题时间表",
-          "title_en": "Focused issue timeline in public preview",
-          "title_original": "Focused issue timeline in public preview",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-03T20:26:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8364,
-      "importance": 0.8364,
-      "importance_score": 0.8364,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9577,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-03T20:26:56Z",
-      "latest_at": "2026-12-03T20:26:56Z",
-      "primary_item": {
-        "id": "78b6fe0d4e4dfb2e8c65c788e318961007a40b9b",
-        "title": "公共预览版中的重点问题时间表 / Focused issue timeline in public preview",
-        "title_zh": "公共预览版中的重点问题时间表",
-        "title_en": "Focused issue timeline in public preview",
-        "title_original": "Focused issue timeline in public preview",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
@@ -574,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8246,
-      "importance": 0.8246,
-      "importance_score": 0.8246,
+      "score": 0.8198,
+      "importance": 0.8198,
+      "importance_score": 0.8198,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8477,
+        "recency": 0.821,
         "story_heat": 0.0
       },
       "category": "official",
@@ -609,7 +609,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
@@ -661,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.824,
-      "importance": 0.824,
-      "importance_score": 0.824,
+      "score": 0.8196,
+      "importance": 0.8196,
+      "importance_score": 0.8196,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.7665,
+        "recency": 0.7423,
         "story_heat": 0.0
       },
       "category": "official",
@@ -696,30 +696,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
-      "story_id": "story_2b107e5c4754",
-      "title": "SHA-256 Git 代码仓库现已提供公共预览版 / SHA-256 Git repositories are now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+      "story_id": "story_a2d44ec5bb33",
+      "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "72fa99916df13b4d75ef2770235fad39c9b184da",
-          "title": "SHA-256 Git 代码仓库现已提供公共预览版 / SHA-256 Git repositories are now in public preview",
-          "title_zh": "SHA-256 Git 代码仓库现已提供公共预览版",
-          "title_en": "SHA-256 Git repositories are now in public preview",
-          "title_original": "SHA-256 Git repositories are now in public preview",
+          "id": "26ba566880638d7c8e08bce305f498714ef97843",
+          "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "title_zh": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot",
+          "title_en": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "title_original": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-03T17:11:20Z",
+          "published_at": "2026-12-03T20:05:47Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -730,33 +730,33 @@
       ],
       "items": [
         {
-          "id": "72fa99916df13b4d75ef2770235fad39c9b184da",
-          "title": "SHA-256 Git 代码仓库现已提供公共预览版 / SHA-256 Git repositories are now in public preview",
-          "title_zh": "SHA-256 Git 代码仓库现已提供公共预览版",
-          "title_en": "SHA-256 Git repositories are now in public preview",
-          "title_original": "SHA-256 Git repositories are now in public preview",
+          "id": "26ba566880638d7c8e08bce305f498714ef97843",
+          "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "title_zh": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot",
+          "title_en": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "title_original": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-03T17:11:20Z",
+          "published_at": "2026-12-03T20:05:47Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8285,
-      "importance": 0.8285,
-      "importance_score": 0.8285,
+      "score": 0.8381,
+      "importance": 0.8381,
+      "importance_score": 0.8381,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9137,
+        "ai_relevance": 0.91,
+        "recency": 0.9228,
         "story_heat": 0.0
       },
       "category": "official",
@@ -765,17 +765,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-03T17:11:20Z",
-      "latest_at": "2026-12-03T17:11:20Z",
+      "earliest_at": "2026-12-03T20:05:47Z",
+      "latest_at": "2026-12-03T20:05:47Z",
       "primary_item": {
-        "id": "72fa99916df13b4d75ef2770235fad39c9b184da",
-        "title": "SHA-256 Git 代码仓库现已提供公共预览版 / SHA-256 Git repositories are now in public preview",
-        "title_zh": "SHA-256 Git 代码仓库现已提供公共预览版",
-        "title_en": "SHA-256 Git repositories are now in public preview",
-        "title_original": "SHA-256 Git repositories are now in public preview",
+        "id": "26ba566880638d7c8e08bce305f498714ef97843",
+        "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+        "title_zh": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot",
+        "title_en": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+        "title_original": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+        "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -783,7 +783,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
+      }
+    },
+    {
+      "story_id": "story_aba095a54994",
+      "title": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+      "url": "https://www.aibase.com/news/32697",
+      "primary_url": "https://www.aibase.com/news/32697",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "5b0daf56939bf35f50e5b0398c141acedaa0f790",
+          "title": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+          "title_zh": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+          "title_en": null,
+          "title_original": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32697",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T01:39:36.156406Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "5b0daf56939bf35f50e5b0398c141acedaa0f790",
+          "title": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+          "title_zh": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+          "title_en": null,
+          "title_original": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32697",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-04T01:39:36.156406Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-04T01:39:36.156406Z",
+      "latest_at": "2026-12-04T01:39:36.156406Z",
+      "primary_item": {
+        "id": "5b0daf56939bf35f50e5b0398c141acedaa0f790",
+        "title": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+        "title_zh": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+        "title_en": null,
+        "title_original": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32697",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
@@ -835,15 +921,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.828,
-      "importance": 0.828,
-      "importance_score": 0.828,
+      "score": 0.8228,
+      "importance": 0.8228,
+      "importance_score": 0.8228,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9112,
+        "recency": 0.8824,
         "story_heat": 0.0
       },
       "category": "official",
@@ -870,7 +956,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
@@ -922,15 +1008,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.816,
-      "importance": 0.816,
-      "importance_score": 0.816,
+      "score": 0.8115,
+      "importance": 0.8115,
+      "importance_score": 0.8115,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8002,
+        "recency": 0.7749,
         "story_heat": 0.0
       },
       "category": "official",
@@ -957,30 +1043,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
-      "story_id": "story_388ce240ae3b",
-      "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
-      "url": "https://www.aibase.com/news/32695",
-      "primary_url": "https://www.aibase.com/news/32695",
+      "story_id": "story_74959247511d",
+      "title": "公共预览版中的重点问题时间表 / Focused issue timeline in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "78b6fe0d4e4dfb2e8c65c788e318961007a40b9b",
+          "title": "公共预览版中的重点问题时间表 / Focused issue timeline in public preview",
+          "title_zh": "公共预览版中的重点问题时间表",
+          "title_en": "Focused issue timeline in public preview",
+          "title_original": "Focused issue timeline in public preview",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T20:26:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "78b6fe0d4e4dfb2e8c65c788e318961007a40b9b",
+          "title": "公共预览版中的重点问题时间表 / Focused issue timeline in public preview",
+          "title_zh": "公共预览版中的重点问题时间表",
+          "title_en": "Focused issue timeline in public preview",
+          "title_original": "Focused issue timeline in public preview",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T20:26:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.831,
+      "importance": 0.831,
+      "importance_score": 0.831,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9275,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T20:26:56Z",
+      "latest_at": "2026-12-03T20:26:56Z",
+      "primary_item": {
+        "id": "78b6fe0d4e4dfb2e8c65c788e318961007a40b9b",
+        "title": "公共预览版中的重点问题时间表 / Focused issue timeline in public preview",
+        "title_zh": "公共预览版中的重点问题时间表",
+        "title_en": "Focused issue timeline in public preview",
+        "title_original": "Focused issue timeline in public preview",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-04T01:43:33.138515Z"
+      }
+    },
+    {
+      "story_id": "story_a0b18e778396",
+      "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+      "url": "https://www.aibase.com/news/32701",
+      "primary_url": "https://www.aibase.com/news/32701",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "24ffcae55aff8118407190173f7ec421614c8072",
-          "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
-          "title_zh": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "id": "3855160f1a872f7556d65e7ad4f24280acbcb159",
+          "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+          "title_zh": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "title_en": null,
-          "title_original": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "title_original": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32695",
+          "url": "https://www.aibase.com/news/32701",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T09:31:19.458661Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -991,50 +1164,51 @@
       ],
       "items": [
         {
-          "id": "24ffcae55aff8118407190173f7ec421614c8072",
-          "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
-          "title_zh": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "id": "3855160f1a872f7556d65e7ad4f24280acbcb159",
+          "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+          "title_zh": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "title_en": null,
-          "title_original": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "title_original": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32695",
+          "url": "https://www.aibase.com/news/32701",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T09:31:19.458661Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7348,
-      "importance": 0.7348,
-      "importance_score": 0.7348,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8179,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-03T09:31:19.458661Z",
-      "latest_at": "2026-12-03T09:31:19.458661Z",
+      "earliest_at": "2026-12-04T01:39:36.156406Z",
+      "latest_at": "2026-12-04T01:39:36.156406Z",
       "primary_item": {
-        "id": "24ffcae55aff8118407190173f7ec421614c8072",
-        "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
-        "title_zh": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+        "id": "3855160f1a872f7556d65e7ad4f24280acbcb159",
+        "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+        "title_zh": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
         "title_en": null,
-        "title_original": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+        "title_original": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32695",
+        "url": "https://www.aibase.com/news/32701",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1042,30 +1216,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
-      "story_id": "story_947cecf4a30f",
-      "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
-      "url": "https://www.aibase.com/news/32694",
-      "primary_url": "https://www.aibase.com/news/32694",
+      "story_id": "story_556d07fedc01",
+      "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+      "url": "https://www.aibase.com/news/32705",
+      "primary_url": "https://www.aibase.com/news/32705",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "cd7d97449cb56c917f4d6fd9f0b709859111715f",
-          "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
-          "title_zh": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+          "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "title_zh": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
           "title_en": null,
-          "title_original": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+          "title_original": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32694",
+          "url": "https://www.aibase.com/news/32705",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T09:31:19.458661Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1076,50 +1250,51 @@
       ],
       "items": [
         {
-          "id": "cd7d97449cb56c917f4d6fd9f0b709859111715f",
-          "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
-          "title_zh": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+          "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+          "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+          "title_zh": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
           "title_en": null,
-          "title_original": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+          "title_original": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32694",
+          "url": "https://www.aibase.com/news/32705",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T09:31:19.458661Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7348,
-      "importance": 0.7348,
-      "importance_score": 0.7348,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8179,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-03T09:31:19.458661Z",
-      "latest_at": "2026-12-03T09:31:19.458661Z",
+      "earliest_at": "2026-12-04T01:39:36.156406Z",
+      "latest_at": "2026-12-04T01:39:36.156406Z",
       "primary_item": {
-        "id": "cd7d97449cb56c917f4d6fd9f0b709859111715f",
-        "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
-        "title_zh": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+        "id": "494eccc0c966a89e9b357bc89fe3430485db3671",
+        "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+        "title_zh": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
         "title_en": null,
-        "title_original": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+        "title_original": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32694",
+        "url": "https://www.aibase.com/news/32705",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1127,30 +1302,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
-      "story_id": "story_20d718993a90",
-      "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
-      "url": "https://www.aibase.com/news/32693",
-      "primary_url": "https://www.aibase.com/news/32693",
+      "story_id": "story_2b107e5c4754",
+      "title": "SHA-256 Git 代码仓库现已提供公共预览版 / SHA-256 Git repositories are now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "72fa99916df13b4d75ef2770235fad39c9b184da",
+          "title": "SHA-256 Git 代码仓库现已提供公共预览版 / SHA-256 Git repositories are now in public preview",
+          "title_zh": "SHA-256 Git 代码仓库现已提供公共预览版",
+          "title_en": "SHA-256 Git repositories are now in public preview",
+          "title_original": "SHA-256 Git repositories are now in public preview",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T17:11:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "72fa99916df13b4d75ef2770235fad39c9b184da",
+          "title": "SHA-256 Git 代码仓库现已提供公共预览版 / SHA-256 Git repositories are now in public preview",
+          "title_zh": "SHA-256 Git 代码仓库现已提供公共预览版",
+          "title_en": "SHA-256 Git repositories are now in public preview",
+          "title_original": "SHA-256 Git repositories are now in public preview",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-03T17:11:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8233,
+      "importance": 0.8233,
+      "importance_score": 0.8233,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8849,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-03T17:11:20Z",
+      "latest_at": "2026-12-03T17:11:20Z",
+      "primary_item": {
+        "id": "72fa99916df13b4d75ef2770235fad39c9b184da",
+        "title": "SHA-256 Git 代码仓库现已提供公共预览版 / SHA-256 Git repositories are now in public preview",
+        "title_zh": "SHA-256 Git 代码仓库现已提供公共预览版",
+        "title_en": "SHA-256 Git repositories are now in public preview",
+        "title_original": "SHA-256 Git repositories are now in public preview",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-04T01:43:33.138515Z"
+      }
+    },
+    {
+      "story_id": "story_b5a33a423211",
+      "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+      "url": "https://www.aibase.com/news/32702",
+      "primary_url": "https://www.aibase.com/news/32702",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "463bd38f9cfb5a6970f8610c0bf38502e2b95740",
-          "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
-          "title_zh": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+          "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+          "title_zh": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
           "title_en": null,
-          "title_original": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+          "title_original": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32693",
+          "url": "https://www.aibase.com/news/32702",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T09:31:19.458661Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1161,50 +1423,51 @@
       ],
       "items": [
         {
-          "id": "463bd38f9cfb5a6970f8610c0bf38502e2b95740",
-          "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
-          "title_zh": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+          "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+          "title_zh": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
           "title_en": null,
-          "title_original": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+          "title_original": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32693",
+          "url": "https://www.aibase.com/news/32702",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T09:31:19.458661Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7348,
-      "importance": 0.7348,
-      "importance_score": 0.7348,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8179,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-03T09:31:19.458661Z",
-      "latest_at": "2026-12-03T09:31:19.458661Z",
+      "earliest_at": "2026-12-04T01:39:36.156406Z",
+      "latest_at": "2026-12-04T01:39:36.156406Z",
       "primary_item": {
-        "id": "463bd38f9cfb5a6970f8610c0bf38502e2b95740",
-        "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
-        "title_zh": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+        "id": "02a144ab95064d4fe5c8b77784d1333298f26f6f",
+        "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+        "title_zh": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
         "title_en": null,
-        "title_original": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+        "title_original": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32693",
+        "url": "https://www.aibase.com/news/32702",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1212,30 +1475,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
-      "story_id": "story_6ad5b939d2fb",
-      "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
-      "url": "https://www.aibase.com/news/32691",
-      "primary_url": "https://www.aibase.com/news/32691",
+      "story_id": "story_78645c19725b",
+      "title": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
+      "url": "https://www.aibase.com/news/32700",
+      "primary_url": "https://www.aibase.com/news/32700",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "acad540475ef19792dab056c5f0173ea1c580dae",
-          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
-          "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+          "id": "40b622f82f20717fb110f54d968dce0f6dee1936",
+          "title": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
+          "title_zh": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
           "title_en": null,
-          "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+          "title_original": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32691",
+          "url": "https://www.aibase.com/news/32700",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T08:35:32.926675Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1246,50 +1509,51 @@
       ],
       "items": [
         {
-          "id": "acad540475ef19792dab056c5f0173ea1c580dae",
-          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
-          "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+          "id": "40b622f82f20717fb110f54d968dce0f6dee1936",
+          "title": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
+          "title_zh": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
           "title_en": null,
-          "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+          "title_original": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32691",
+          "url": "https://www.aibase.com/news/32700",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T08:35:32.926675Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7329,
-      "importance": 0.7329,
-      "importance_score": 0.7329,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.807,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-03T08:35:32.926675Z",
-      "latest_at": "2026-12-03T08:35:32.926675Z",
+      "earliest_at": "2026-12-04T01:39:36.156406Z",
+      "latest_at": "2026-12-04T01:39:36.156406Z",
       "primary_item": {
-        "id": "acad540475ef19792dab056c5f0173ea1c580dae",
-        "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
-        "title_zh": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+        "id": "40b622f82f20717fb110f54d968dce0f6dee1936",
+        "title": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
+        "title_zh": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
         "title_en": null,
-        "title_original": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+        "title_original": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32691",
+        "url": "https://www.aibase.com/news/32700",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1297,30 +1561,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
-      "story_id": "story_fd5da9b26e65",
-      "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
-      "url": "https://www.aibase.com/news/32689",
-      "primary_url": "https://www.aibase.com/news/32689",
+      "story_id": "story_4c472a0feb14",
+      "title": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
+      "url": "https://www.aibase.com/news/32703",
+      "primary_url": "https://www.aibase.com/news/32703",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "cf2510a38b77d2d92505b4c401febb555825823e",
-          "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
-          "title_zh": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+          "id": "13e1ae816a5b19bf20135bcbf4cdaba4e531de3e",
+          "title": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
+          "title_zh": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
           "title_en": null,
-          "title_original": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+          "title_original": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32689",
+          "url": "https://www.aibase.com/news/32703",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T07:35:10.689610Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1331,50 +1595,51 @@
       ],
       "items": [
         {
-          "id": "cf2510a38b77d2d92505b4c401febb555825823e",
-          "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
-          "title_zh": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+          "id": "13e1ae816a5b19bf20135bcbf4cdaba4e531de3e",
+          "title": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
+          "title_zh": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
           "title_en": null,
-          "title_original": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+          "title_original": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32689",
+          "url": "https://www.aibase.com/news/32703",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-03T07:35:10.689610Z",
+          "published_at": "2026-12-04T01:39:36.156406Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7308,
-      "importance": 0.7308,
-      "importance_score": 0.7308,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7954,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-03T07:35:10.689610Z",
-      "latest_at": "2026-12-03T07:35:10.689610Z",
+      "earliest_at": "2026-12-04T01:39:36.156406Z",
+      "latest_at": "2026-12-04T01:39:36.156406Z",
       "primary_item": {
-        "id": "cf2510a38b77d2d92505b4c401febb555825823e",
-        "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
-        "title_zh": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+        "id": "13e1ae816a5b19bf20135bcbf4cdaba4e531de3e",
+        "title": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
+        "title_zh": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
         "title_en": null,
-        "title_original": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+        "title_original": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32689",
+        "url": "https://www.aibase.com/news/32703",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1382,7 +1647,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     },
     {
@@ -1466,15 +1731,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6019,
-      "importance": 0.6019,
-      "importance_score": 0.6019,
+      "score": 0.5966,
+      "importance": 0.5966,
+      "importance_score": 0.5966,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.4896,
         "source_tier": 0.58,
         "ai_relevance": 0.68,
-        "recency": 0.9245,
+        "recency": 0.8953,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1499,361 +1764,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
-      }
-    },
-    {
-      "story_id": "story_57d107b1f1cf",
-      "title": "Playerdata MCP — Garmin、WHOOP 和 40 多个应用程序，全部位于 Claude 和 ChatGPT 内 / athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-      "url": "https://www.producthunt.com/products/athletedata-mcp",
-      "primary_url": "https://www.producthunt.com/products/athletedata-mcp",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "0960e6bdc7674fb26cd5e7f063df3cea79440a61",
-          "title": "Playerdata MCP — Garmin、WHOOP 和 40 多个应用程序，全部位于 Claude 和 ChatGPT 内 / athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "title_zh": "Playerdata MCP — Garmin、WHOOP 和 40 多个应用程序，全部位于 Claude 和 ChatGPT 内",
-          "title_en": "athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "title_original": "athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "summary": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/athletedata-mcp",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-30T17:14:23Z",
-          "updated_at": "2026-12-03T23:29:12Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fac923b519c013e249bfccd3a498c65fd9e17eb4",
-          "title": "athletedata MCP",
-          "title_zh": null,
-          "title_en": "athletedata MCP",
-          "title_original": "athletedata MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/athletedata-mcp",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-03T14:34:23.171000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "0960e6bdc7674fb26cd5e7f063df3cea79440a61",
-          "title": "Playerdata MCP — Garmin、WHOOP 和 40 多个应用程序，全部位于 Claude 和 ChatGPT 内 / athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "title_zh": "Playerdata MCP — Garmin、WHOOP 和 40 多个应用程序，全部位于 Claude 和 ChatGPT 内",
-          "title_en": "athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "title_original": "athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "summary": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/athletedata-mcp",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-30T17:14:23Z",
-          "updated_at": "2026-12-03T23:29:12Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fac923b519c013e249bfccd3a498c65fd9e17eb4",
-          "title": "athletedata MCP",
-          "title_zh": null,
-          "title_en": "athletedata MCP",
-          "title_original": "athletedata MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/athletedata-mcp",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-03T14:34:23.171000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-03T14:34:23.171000Z",
-      "latest_at": "2026-12-03T23:29:12Z",
-      "primary_item": {
-        "id": "0960e6bdc7674fb26cd5e7f063df3cea79440a61",
-        "title": "Playerdata MCP — Garmin、WHOOP 和 40 多个应用程序，全部位于 Claude 和 ChatGPT 内 / athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-        "title_zh": "Playerdata MCP — Garmin、WHOOP 和 40 多个应用程序，全部位于 Claude 和 ChatGPT 内",
-        "title_en": "athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-        "title_original": "athletedata MCP — Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-        "summary": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/athletedata-mcp",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
-      }
-    },
-    {
-      "story_id": "story_e86c5cff0d19",
-      "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-      "url": "https://www.aibase.com/news/32690",
-      "primary_url": "https://www.aibase.com/news/32690",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "130a9eef2c2ce6ce82deb5c8a82eb470dc346cca",
-          "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-          "title_zh": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-          "title_en": null,
-          "title_original": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32690",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T07:35:10.689610Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "130a9eef2c2ce6ce82deb5c8a82eb470dc346cca",
-          "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-          "title_zh": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-          "title_en": null,
-          "title_original": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32690",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-03T07:35:10.689610Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7308,
-      "importance": 0.7308,
-      "importance_score": 0.7308,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7954,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-03T07:35:10.689610Z",
-      "latest_at": "2026-12-03T07:35:10.689610Z",
-      "primary_item": {
-        "id": "130a9eef2c2ce6ce82deb5c8a82eb470dc346cca",
-        "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-        "title_zh": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-        "title_en": null,
-        "title_original": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32690",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
-      }
-    },
-    {
-      "story_id": "story_99c5eed31771",
-      "title": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "primary_url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "source": "axel-labs.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ec773abbbfc89829b3d7cea4f928369dd785aead",
-          "title": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-          "title_zh": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-          "title_en": null,
-          "title_original": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-          "source": "axel-labs.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-03T23:09:46.766000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0b49ded4f0e8568f7dee05c8281152758bcbe415",
-          "title": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash / Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "title_zh": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-          "title_en": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "title_original": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-03T20:30:54Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "407c1a269a09c0d9e587ed6f4f68cbcfe6970364",
-          "title": "一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash / Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "title_zh": "一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash",
-          "title_en": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "title_original": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50751970",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-03T20:30:54Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "axel-labs.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ec773abbbfc89829b3d7cea4f928369dd785aead",
-          "title": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-          "title_zh": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-          "title_en": null,
-          "title_original": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-          "source": "axel-labs.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-03T23:09:46.766000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0b49ded4f0e8568f7dee05c8281152758bcbe415",
-          "title": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash / Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "title_zh": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-          "title_en": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "title_original": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-03T20:30:54Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "407c1a269a09c0d9e587ed6f4f68cbcfe6970364",
-          "title": "一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash / Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "title_zh": "一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash",
-          "title_en": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "title_original": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50751970",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-03T20:30:54Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5701,
-      "importance": 0.5701,
-      "importance_score": 0.5701,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.996,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-03T20:30:54Z",
-      "latest_at": "2026-12-03T23:09:46.766000Z",
-      "primary_item": {
-        "id": "ec773abbbfc89829b3d7cea4f928369dd785aead",
-        "title": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-        "title_zh": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-        "title_en": null,
-        "title_original": "在一张 RTX 4090 上运行未经修改的 748B DeepSeek-v4.1-Flash",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-        "source": "axel-labs.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-03T23:30:34.347023Z"
+        "scored_at": "2026-12-04T01:43:33.138515Z"
       }
     }
   ]
