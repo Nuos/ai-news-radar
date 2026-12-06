@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T23:22:02.309244Z",
+  "generated_at": "2026-12-06T02:26:21.840098Z",
   "ok": true,
   "active_count": 2,
   "providers": [
@@ -14,17 +14,17 @@
   ],
   "incidents": [
     {
-      "id": "01M944191D1M1Z7RX5S060K8Y5",
+      "id": "01M94FTRJS73YW2AP7XEB4WSES",
       "provider": "OpenAI",
-      "title": "Elevated errors in ChatGPT conversations",
-      "title_zh": "ChatGPT conversations 错误率升高",
-      "status": "monitoring",
+      "title": "Delayed sign-in verification in ChatGPT",
+      "title_zh": "Delayed sign-in verification in ChatGPT",
+      "status": "identified",
       "impact": "minor",
-      "started_at": "2026-12-05T22:08:45Z",
-      "updated_at": "2026-12-05T22:25:43Z",
-      "message": "Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.",
+      "started_at": "2026-12-06T01:34:55Z",
+      "updated_at": "2026-12-06T01:34:55Z",
+      "message": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive. We are working on implementing a mitigation.",
       "affected_components": [],
-      "url": "https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5"
+      "url": "https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES"
     },
     {
       "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
