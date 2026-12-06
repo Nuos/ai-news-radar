@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T17:21:21.659447Z",
+  "generated_at": "2026-12-06T21:21:20.812162Z",
   "window_hours": 24,
-  "total_items": 13,
+  "total_items": 12,
   "items": [
     {
       "story_id": "story_0c88124d548b",
@@ -45,10 +45,10 @@
         },
         {
           "id": "92df82ea2fc044e064c6dd1f3b1ebf66e1595c42",
-          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-          "title_zh": null,
-          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”有一天被年化 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "title_zh": "OpenAI 首席财务官透露“30 亿美元的广告运行率”有一天被年化",
+          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50784182",
@@ -101,10 +101,10 @@
         },
         {
           "id": "92df82ea2fc044e064c6dd1f3b1ebf66e1595c42",
-          "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-          "title_zh": null,
-          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”有一天被年化 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "title_zh": "OpenAI 首席财务官透露“30 亿美元的广告运行率”有一天被年化",
+          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://news.ycombinator.com/item?id=50784182",
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5693,
-      "importance": 0.5693,
-      "importance_score": 0.5693,
+      "score": 0.5592,
+      "importance": 0.5592,
+      "importance_score": 0.5592,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9914,
+        "recency": 0.9358,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -151,7 +151,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
+      }
+    },
+    {
+      "story_id": "story_2172ab55af45",
+      "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "primary_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "hy.tencent.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "title_en": null,
+          "title_original": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "hy.tencent.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:45:34.679000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c71219a5448a45bb3497ed13440a95ad49f5d246",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Making open-source models reliable research assistants for mathematicians",
+          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "title_en": "Making open-source models reliable research assistants for mathematicians",
+          "title_original": "Making open-source models reliable research assistants for mathematicians",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T16:04:41Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "fa365caa938229bdf73591a0669b2431addbc253",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "title_en": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "title_original": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T16:04:41Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hy.tencent.ai"
+      ],
+      "items": [
+        {
+          "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "title_en": null,
+          "title_original": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "hy.tencent.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T16:45:34.679000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c71219a5448a45bb3497ed13440a95ad49f5d246",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Making open-source models reliable research assistants for mathematicians",
+          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "title_en": "Making open-source models reliable research assistants for mathematicians",
+          "title_original": "Making open-source models reliable research assistants for mathematicians",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T16:04:41Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "fa365caa938229bdf73591a0669b2431addbc253",
+          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "title_en": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "title_original": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T16:04:41Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5592,
+      "importance": 0.5592,
+      "importance_score": 0.5592,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9358,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T16:04:41Z",
+      "latest_at": "2026-12-06T16:45:34.679000Z",
+      "primary_item": {
+        "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
+        "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+        "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+        "title_en": null,
+        "title_original": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "source": "hy.tencent.ai",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
@@ -179,7 +330,7 @@
           "recency_basis": null
         },
         {
-          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "id": "8f3737d401ce654145023090d78c3a472461e495",
           "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
           "title_zh": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
           "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
@@ -187,9 +338,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-06T02:30:00Z",
           "updated_at": null,
           "recency_basis": null
@@ -213,7 +364,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "hazyresearch.stanford.edu"
       ],
@@ -235,7 +386,7 @@
           "recency_basis": null
         },
         {
-          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "id": "8f3737d401ce654145023090d78c3a472461e495",
           "title": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
           "title_zh": "Plato 的 Key-a 旋转和全局尺度让 LLM 能够使用他人的表征",
           "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
@@ -243,9 +394,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-06T02:30:00Z",
           "updated_at": null,
           "recency_basis": null
@@ -269,15 +420,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5686,
-      "importance": 0.5686,
-      "importance_score": 0.5686,
+      "score": 0.5586,
+      "importance": 0.5586,
+      "importance_score": 0.5586,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9877,
+        "recency": 0.9322,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -302,7 +453,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
@@ -347,8 +498,8 @@
         },
         {
           "id": "53789c3d428a490e1e3eaacd10b104c71dd9158f",
-          "title": "LLM UI Smells and How to Avoid Them",
-          "title_zh": null,
+          "title": "LLM UI 气味以及如何避免它们 / LLM UI Smells and How to Avoid Them",
+          "title_zh": "LLM UI 气味以及如何避免它们",
           "title_en": "LLM UI Smells and How to Avoid Them",
           "title_original": "LLM UI Smells and How to Avoid Them",
           "summary": null,
@@ -403,8 +554,8 @@
         },
         {
           "id": "53789c3d428a490e1e3eaacd10b104c71dd9158f",
-          "title": "LLM UI Smells and How to Avoid Them",
-          "title_zh": null,
+          "title": "LLM UI 气味以及如何避免它们 / LLM UI Smells and How to Avoid Them",
+          "title_zh": "LLM UI 气味以及如何避免它们",
           "title_en": "LLM UI Smells and How to Avoid Them",
           "title_original": "LLM UI Smells and How to Avoid Them",
           "summary": null,
@@ -420,15 +571,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5652,
-      "importance": 0.5652,
-      "importance_score": 0.5652,
+      "score": 0.5554,
+      "importance": 0.5554,
+      "importance_score": 0.5554,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9688,
+        "recency": 0.9144,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -453,7 +604,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
@@ -571,15 +722,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5619,
-      "importance": 0.5619,
-      "importance_score": 0.5619,
+      "score": 0.5523,
+      "importance": 0.5523,
+      "importance_score": 0.5523,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9503,
+        "recency": 0.8969,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -604,46 +755,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
-      "story_id": "story_728b6e503f33",
-      "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "primary_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "source": "hy.tencent.ai",
-      "source_name": "Buzzing",
+      "story_id": "story_d9db15d46091",
+      "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "primary_url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
-          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-          "title_en": null,
-          "title_original": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+          "title_en": "Learnings from running an LLM honeypot network",
+          "title_original": "Learnings from running an LLM honeypot network",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "source": "hy.tencent.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T16:45:34.679000Z",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T20:02:17Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "fa365caa938229bdf73591a0669b2431addbc253",
-          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Tencent solves 65 unsolved math problems with open-weight models and traces",
-          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-          "title_en": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-          "title_original": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "id": "792b3c0510db12806df80b0b006b9a1d3abb426a",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+          "title_en": "Learnings from running an LLM honeypot network",
+          "title_original": "Learnings from running an LLM honeypot network",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-06T16:04:41Z",
+          "url": "https://news.ycombinator.com/item?id=50787125",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T20:02:17Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -651,78 +802,78 @@
       "source_count": 2,
       "source_names": [
         "Hacker News",
-        "hy.tencent.ai"
+        "hackernews"
       ],
       "items": [
         {
-          "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
-          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-          "title_en": null,
-          "title_original": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+          "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+          "title_en": "Learnings from running an LLM honeypot network",
+          "title_original": "Learnings from running an LLM honeypot network",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "source": "hy.tencent.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-06T16:45:34.679000Z",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T20:02:17Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "fa365caa938229bdf73591a0669b2431addbc253",
-          "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 / Tencent solves 65 unsolved math problems with open-weight models and traces",
-          "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-          "title_en": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-          "title_original": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "id": "792b3c0510db12806df80b0b006b9a1d3abb426a",
+          "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+          "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+          "title_en": "Learnings from running an LLM honeypot network",
+          "title_original": "Learnings from running an LLM honeypot network",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-06T16:04:41Z",
+          "url": "https://news.ycombinator.com/item?id=50787125",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T20:02:17Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5443,
-      "importance": 0.5443,
-      "importance_score": 0.5443,
+      "score": 0.5424,
+      "importance": 0.5424,
+      "importance_score": 0.5424,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9914,
+        "recency": 0.9812,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-06T16:04:41Z",
-      "latest_at": "2026-12-06T16:45:34.679000Z",
+      "earliest_at": "2026-12-06T20:02:17Z",
+      "latest_at": "2026-12-06T20:02:17Z",
       "primary_item": {
-        "id": "57d08b6804a7b83631c4906a317c7c35786e6565",
-        "title": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-        "title_zh": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
-        "title_en": null,
-        "title_original": "腾讯利用开放权重模型和推理轨迹解决了65道未解数学题",
+        "id": "b85d25217fcc4f9b714120ca72e3619e127eda31",
+        "title": "从运行 LLM 蜜罐网络中学到的知识 / Learnings from running an LLM honeypot network",
+        "title_zh": "从运行 LLM 蜜罐网络中学到的知识",
+        "title_en": "Learnings from running an LLM honeypot network",
+        "title_original": "Learnings from running an LLM honeypot network",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-        "source": "hy.tencent.ai",
-        "source_name": "Buzzing"
+        "url": "https://vectoral.com/blog/llm-honeypot-network",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
@@ -840,15 +991,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5415,
-      "importance": 0.5415,
-      "importance_score": 0.5415,
+      "score": 0.533,
+      "importance": 0.533,
+      "importance_score": 0.533,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.837,
+        "recency": 0.79,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -873,460 +1024,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
-      }
-    },
-    {
-      "story_id": "story_397ec9b1205d",
-      "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "primary_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "source": "latinamericanpost.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "daee8c3b85a6da090865d09bbbb4651fd9c8444b",
-          "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "title_zh": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "title_en": null,
-          "title_original": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "source": "latinamericanpost.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T23:25:36.658000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "cfb72956f6d834200da863f25c53197204197c75",
-          "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "title_zh": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "title_en": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "title_original": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T21:20:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "d57040e857d89115e7f6a922f9518a43901d95e5",
-          "title": "巴西向谷歌支付 YouTube 虚假人工智能医生的账单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "title_zh": "巴西向谷歌支付 YouTube 虚假人工智能医生的账单",
-          "title_en": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "title_original": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50777949",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T21:20:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "latinamericanpost.com"
-      ],
-      "items": [
-        {
-          "id": "daee8c3b85a6da090865d09bbbb4651fd9c8444b",
-          "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "title_zh": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "title_en": null,
-          "title_original": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "source": "latinamericanpost.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T23:25:36.658000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "cfb72956f6d834200da863f25c53197204197c75",
-          "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "title_zh": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-          "title_en": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "title_original": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T21:20:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "d57040e857d89115e7f6a922f9518a43901d95e5",
-          "title": "巴西向谷歌支付 YouTube 虚假人工智能医生的账单 / Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "title_zh": "巴西向谷歌支付 YouTube 虚假人工智能医生的账单",
-          "title_en": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "title_original": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50777949",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T21:20:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5297,
-      "importance": 0.5297,
-      "importance_score": 0.5297,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7719,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T21:20:56Z",
-      "latest_at": "2026-12-05T23:25:36.658000Z",
-      "primary_item": {
-        "id": "daee8c3b85a6da090865d09bbbb4651fd9c8444b",
-        "title": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-        "title_zh": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-        "title_en": null,
-        "title_original": "巴西向 Google 开出 YouTube 虚假 AI 医生的账单",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-        "source": "latinamericanpost.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
-      }
-    },
-    {
-      "story_id": "story_60ff7eabdf35",
-      "title": "Anthropic 未能践行其理想",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "primary_url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "www.lesswrong.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fede175fe9e704160745a339d6a102f691ddcb25",
-          "title": "Anthropic 未能践行其理想",
-          "title_zh": "Anthropic 未能践行其理想",
-          "title_en": null,
-          "title_original": "Anthropic 未能践行其理想",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "www.lesswrong.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T21:49:31.776000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e17efe79ad0c2cb40442e07b44a7a4de20a8f4e1",
-          "title": "Anthropic 未能践行其理想 / Anthropic is not living up to its ideals",
-          "title_zh": "Anthropic 未能践行其理想",
-          "title_en": "Anthropic is not living up to its ideals",
-          "title_original": "Anthropic is not living up to its ideals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T20:43:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "bd99e749334b692b6238a34bceac5e82707ad746",
-          "title": "Anthropic 并没有实现它的理想 / Anthropic is not living up to its ideals",
-          "title_zh": "Anthropic 并没有实现它的理想",
-          "title_en": "Anthropic is not living up to its ideals",
-          "title_original": "Anthropic is not living up to its ideals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50777628",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T20:43:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.lesswrong.com"
-      ],
-      "items": [
-        {
-          "id": "fede175fe9e704160745a339d6a102f691ddcb25",
-          "title": "Anthropic 未能践行其理想",
-          "title_zh": "Anthropic 未能践行其理想",
-          "title_en": null,
-          "title_original": "Anthropic 未能践行其理想",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "www.lesswrong.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T21:49:31.776000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e17efe79ad0c2cb40442e07b44a7a4de20a8f4e1",
-          "title": "Anthropic 未能践行其理想 / Anthropic is not living up to its ideals",
-          "title_zh": "Anthropic 未能践行其理想",
-          "title_en": "Anthropic is not living up to its ideals",
-          "title_original": "Anthropic is not living up to its ideals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T20:43:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "bd99e749334b692b6238a34bceac5e82707ad746",
-          "title": "Anthropic 并没有实现它的理想 / Anthropic is not living up to its ideals",
-          "title_zh": "Anthropic 并没有实现它的理想",
-          "title_en": "Anthropic is not living up to its ideals",
-          "title_original": "Anthropic is not living up to its ideals",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50777628",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T20:43:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5266,
-      "importance": 0.5266,
-      "importance_score": 0.5266,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7542,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T20:43:01Z",
-      "latest_at": "2026-12-05T21:49:31.776000Z",
-      "primary_item": {
-        "id": "fede175fe9e704160745a339d6a102f691ddcb25",
-        "title": "Anthropic 未能践行其理想",
-        "title_zh": "Anthropic 未能践行其理想",
-        "title_en": null,
-        "title_original": "Anthropic 未能践行其理想",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-        "source": "www.lesswrong.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
-      }
-    },
-    {
-      "story_id": "story_0bf301bbe00a",
-      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "www.anthropic.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_en": null,
-          "title_original": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T18:21:43.224000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T17:22:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
-          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
-          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50775641",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T17:22:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.anthropic.com"
-      ],
-      "items": [
-        {
-          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_en": null,
-          "title_original": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T18:21:43.224000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5050a9c61ff566cb7daa5354279cddabf7bfa736",
-          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T17:22:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
-          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
-          "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "title_original": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50775641",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T17:22:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5199,
-      "importance": 0.5199,
-      "importance_score": 0.5199,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7175,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T17:22:31Z",
-      "latest_at": "2026-12-05T18:21:43.224000Z",
-      "primary_item": {
-        "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
-        "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-        "title_zh": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-        "title_en": null,
-        "title_original": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "source": "www.anthropic.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
@@ -1354,7 +1052,7 @@
           "recency_basis": null
         },
         {
-          "id": "061f9ed3f1914345850347d434b0dc080fdea4d9",
+          "id": "1f40deb8a093d2a22254e5bbab1d32e2dfc96241",
           "title": "MAI Transcribe 2.5：语音识别的新前沿 / MAI Transcribe 2.5: The new frontier of speech recognition",
           "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
           "title_en": "MAI Transcribe 2.5: The new frontier of speech recognition",
@@ -1362,9 +1060,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-06T04:03:56Z",
           "updated_at": null,
           "recency_basis": null
@@ -1372,7 +1070,7 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "microsoft.ai"
       ],
       "items": [
@@ -1393,7 +1091,7 @@
           "recency_basis": null
         },
         {
-          "id": "061f9ed3f1914345850347d434b0dc080fdea4d9",
+          "id": "1f40deb8a093d2a22254e5bbab1d32e2dfc96241",
           "title": "MAI Transcribe 2.5：语音识别的新前沿 / MAI Transcribe 2.5: The new frontier of speech recognition",
           "title_zh": "MAI Transcribe 2.5：语音识别的新前沿",
           "title_en": "MAI Transcribe 2.5: The new frontier of speech recognition",
@@ -1401,9 +1099,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-06T04:03:56Z",
           "updated_at": null,
           "recency_basis": null
@@ -1411,15 +1109,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5194,
-      "importance": 0.5194,
-      "importance_score": 0.5194,
+      "score": 0.5108,
+      "importance": 0.5108,
+      "importance_score": 0.5108,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8532,
+        "recency": 0.8053,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1444,7 +1142,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
@@ -1452,11 +1150,11 @@
       "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
       "url": "https://openexecutive.ai",
       "primary_url": "https://openexecutive.ai",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "8de8c75c871fc8a22b328642769482b251834c22",
+          "id": "04575b2e4bb11258512d00ec638d4ae04aa66e81",
           "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
           "title_zh": "是时候用人工智能取代管理者了？",
           "title_en": "Time to Replace the Managers with AI?",
@@ -1464,9 +1162,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openexecutive.ai",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-06T03:58:28Z",
           "updated_at": null,
           "recency_basis": null
@@ -1490,12 +1188,12 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews"
       ],
       "items": [
         {
-          "id": "8de8c75c871fc8a22b328642769482b251834c22",
+          "id": "04575b2e4bb11258512d00ec638d4ae04aa66e81",
           "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
           "title_zh": "是时候用人工智能取代管理者了？",
           "title_en": "Time to Replace the Managers with AI?",
@@ -1503,9 +1201,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://openexecutive.ai",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-06T03:58:28Z",
           "updated_at": null,
           "recency_basis": null
@@ -1529,15 +1227,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5142,
-      "importance": 0.5142,
-      "importance_score": 0.5142,
+      "score": 0.5058,
+      "importance": 0.5058,
+      "importance_score": 0.5058,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8243,
+        "recency": 0.778,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1547,7 +1245,7 @@
       "earliest_at": "2026-12-06T03:58:28Z",
       "latest_at": "2026-12-06T03:58:28Z",
       "primary_item": {
-        "id": "8de8c75c871fc8a22b328642769482b251834c22",
+        "id": "04575b2e4bb11258512d00ec638d4ae04aa66e81",
         "title": "是时候用人工智能取代管理者了？ / Time to Replace the Managers with AI?",
         "title_zh": "是时候用人工智能取代管理者了？",
         "title_en": "Time to Replace the Managers with AI?",
@@ -1555,6 +1253,124 @@
         "summary": null,
         "recommend_reason_zh": null,
         "url": "https://openexecutive.ai",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T21:25:10.135544Z"
+      }
+    },
+    {
+      "story_id": "story_8d4895ad4a84",
+      "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
+          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+          "title_zh": "Gemini API 中的对话中系统指令",
+          "title_en": "Mid-conversation system instructions in the Gemini API",
+          "title_original": "Mid-conversation system instructions in the Gemini API",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T17:08:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9e8c550a480d480c6f12d202b1e446562ddc9ecf",
+          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+          "title_zh": "Gemini API 中的对话中系统指令",
+          "title_en": "Mid-conversation system instructions in the Gemini API",
+          "title_original": "Mid-conversation system instructions in the Gemini API",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50785466",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T17:08:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
+          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+          "title_zh": "Gemini API 中的对话中系统指令",
+          "title_en": "Mid-conversation system instructions in the Gemini API",
+          "title_original": "Mid-conversation system instructions in the Gemini API",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-06T17:08:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9e8c550a480d480c6f12d202b1e446562ddc9ecf",
+          "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+          "title_zh": "Gemini API 中的对话中系统指令",
+          "title_en": "Mid-conversation system instructions in the Gemini API",
+          "title_original": "Mid-conversation system instructions in the Gemini API",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50785466",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T17:08:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5352,
+      "importance": 0.5352,
+      "importance_score": 0.5352,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.941,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T17:08:35Z",
+      "latest_at": "2026-12-06T17:08:35Z",
+      "primary_item": {
+        "id": "e8d23a576a6f86cfe56a5637c83a5c2c2d75d790",
+        "title": "Gemini API 中的对话中系统指令 / Mid-conversation system instructions in the Gemini API",
+        "title_zh": "Gemini API 中的对话中系统指令",
+        "title_en": "Mid-conversation system instructions in the Gemini API",
+        "title_original": "Mid-conversation system instructions in the Gemini API",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -1562,7 +1378,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
@@ -1647,15 +1463,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5012,
-      "importance": 0.5012,
-      "importance_score": 0.5012,
+      "score": 0.4936,
+      "importance": 0.4936,
+      "importance_score": 0.4936,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7523,
+        "recency": 0.7101,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1677,10 +1493,10 @@
         "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     },
     {
@@ -1765,15 +1581,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5028,
-      "importance": 0.5028,
-      "importance_score": 0.5028,
+      "score": 0.4951,
+      "importance": 0.4951,
+      "importance_score": 0.4951,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7613,
+        "recency": 0.7186,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1795,10 +1611,10 @@
         "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T17:32:02.470892Z"
+        "scored_at": "2026-12-06T21:25:10.135544Z"
       }
     }
   ]
