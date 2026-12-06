@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T02:26:21.840098Z",
+  "generated_at": "2026-12-06T05:22:05.352954Z",
   "window_hours": 24,
-  "total_items": 17,
+  "total_items": 19,
   "items": [
     {
       "story_id": "story_744a5f079271",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8199,
-      "importance": 0.8199,
-      "importance_score": 0.8199,
+      "score": 0.8141,
+      "importance": 0.8141,
+      "importance_score": 0.8141,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7774,
+        "recency": 0.7452,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -111,7 +111,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-04T15:09:11Z",
-          "updated_at": "2026-12-06T02:00:19Z",
+          "updated_at": "2026-12-06T04:18:21Z",
           "recency_basis": "updated_at"
         },
         {
@@ -150,7 +150,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-04T15:09:11Z",
-          "updated_at": "2026-12-06T02:00:19Z",
+          "updated_at": "2026-12-06T04:18:21Z",
           "recency_basis": "updated_at"
         },
         {
@@ -172,15 +172,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5931,
-      "importance": 0.5931,
-      "importance_score": 0.5931,
+      "score": 0.5915,
+      "importance": 0.5915,
+      "importance_score": 0.5915,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9938,
+        "recency": 0.9848,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -188,7 +188,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-05T13:55:36.598000Z",
-      "latest_at": "2026-12-06T02:00:19Z",
+      "latest_at": "2026-12-06T04:18:21Z",
       "primary_item": {
         "id": "1950aa8d1e3146a7e01357c7986088e14ed3b293",
         "title": "ROOTKey MCP — 根据您的权限将任何 AI 助手连接到 ROOTKey / ROOTKey MCP — Connect any AI assistant to ROOTKey, with your permissions",
@@ -205,7 +205,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
+      }
+    },
+    {
+      "story_id": "story_b525febc9671",
+      "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "primary_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "oleksgorpynich.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": null,
+          "title_original": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "oleksgorpynich.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T05:01:57.049000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T23:13:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
+          "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50778976",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T23:13:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "oleksgorpynich.com"
+      ],
+      "items": [
+        {
+          "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": null,
+          "title_original": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "oleksgorpynich.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T05:01:57.049000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
+          "title": "我给 Claude 一架价值 100 美元的无人机和一些指令 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T23:13:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
+          "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
+          "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
+          "title_en": "I gave Claude a $100 drone and some instructions",
+          "title_original": "I gave Claude a $100 drone and some instructions",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50778976",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T23:13:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5699,
+      "importance": 0.5699,
+      "importance_score": 0.5699,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9952,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T23:13:03Z",
+      "latest_at": "2026-12-06T05:01:57.049000Z",
+      "primary_item": {
+        "id": "7aaab2e0d17286f04f966c2c0add78c11aca90c6",
+        "title": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+        "title_zh": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+        "title_en": null,
+        "title_original": "我给 Claude 一架价值 100 美元的无人机和一些指令",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "source": "oleksgorpynich.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -323,15 +474,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5706,
-      "importance": 0.5706,
-      "importance_score": 0.5706,
+      "score": 0.5631,
+      "importance": 0.5631,
+      "importance_score": 0.5631,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9988,
+        "recency": 0.9575,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -356,7 +507,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -474,15 +625,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5645,
-      "importance": 0.5645,
-      "importance_score": 0.5645,
+      "score": 0.5573,
+      "importance": 0.5573,
+      "importance_score": 0.5573,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9648,
+        "recency": 0.9249,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -507,7 +658,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -625,15 +776,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5631,
-      "importance": 0.5631,
-      "importance_score": 0.5631,
+      "score": 0.556,
+      "importance": 0.556,
+      "importance_score": 0.556,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9574,
+        "recency": 0.9178,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -658,7 +809,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
+      }
+    },
+    {
+      "story_id": "story_e9a136ad91f2",
+      "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "primary_url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
+          "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "title_zh": null,
+          "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
+          "title": "Alisahryar1 / 免费Claude代码 / Alishahryar1 /      free-claude-code",
+          "title_zh": "Alisahryar1 / 免费Claude代码",
+          "title_en": "Alishahryar1 /      free-claude-code",
+          "title_original": "Alishahryar1 /      free-claude-code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T11:25:35.757000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
+          "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "title_zh": null,
+          "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
+          "title": "Alisahryar1 / 免费Claude代码 / Alishahryar1 /      free-claude-code",
+          "title_zh": "Alisahryar1 / 免费Claude代码",
+          "title_en": "Alishahryar1 /      free-claude-code",
+          "title_original": "Alishahryar1 /      free-claude-code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T11:25:35.757000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.553,
+      "importance": 0.553,
+      "importance_score": 0.553,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.7711,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T11:22:04.652334Z",
+      "latest_at": "2026-12-05T11:25:35.757000Z",
+      "primary_item": {
+        "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
+        "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "title_zh": null,
+        "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -776,15 +1045,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5592,
-      "importance": 0.5592,
-      "importance_score": 0.5592,
+      "score": 0.5522,
+      "importance": 0.5522,
+      "importance_score": 0.5522,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9355,
+        "recency": 0.8968,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -809,125 +1078,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
-      }
-    },
-    {
-      "story_id": "story_e9a136ad91f2",
-      "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "primary_url": "https://github.com/Alishahryar1/free-claude-code",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
-          "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "title_zh": null,
-          "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
-          "title": "Alisahryar1 / 免费Claude代码 / Alishahryar1 /      free-claude-code",
-          "title_zh": "Alisahryar1 / 免费Claude代码",
-          "title_en": "Alishahryar1 /      free-claude-code",
-          "title_original": "Alishahryar1 /      free-claude-code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T11:25:35.757000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
-          "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "title_zh": null,
-          "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
-          "title": "Alisahryar1 / 免费Claude代码 / Alishahryar1 /      free-claude-code",
-          "title_zh": "Alisahryar1 / 免费Claude代码",
-          "title_en": "Alishahryar1 /      free-claude-code",
-          "title_original": "Alishahryar1 /      free-claude-code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/Alishahryar1/free-claude-code",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T11:25:35.757000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.559,
-      "importance": 0.559,
-      "importance_score": 0.559,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.8044,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T11:22:04.652334Z",
-      "latest_at": "2026-12-05T11:25:35.757000Z",
-      "primary_item": {
-        "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
-        "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-        "title_zh": null,
-        "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-        "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-        "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/Alishahryar1/free-claude-code",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -1045,15 +1196,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5585,
-      "importance": 0.5585,
-      "importance_score": 0.5585,
+      "score": 0.5516,
+      "importance": 0.5516,
+      "importance_score": 0.5516,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9319,
+        "recency": 0.8933,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1078,7 +1229,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -1196,15 +1347,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.551,
-      "importance": 0.551,
-      "importance_score": 0.551,
+      "score": 0.5443,
+      "importance": 0.5443,
+      "importance_score": 0.5443,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8899,
+        "recency": 0.8531,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1229,46 +1380,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
-      "story_id": "story_b525febc9671",
-      "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "primary_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "story_id": "story_ebd86271e444",
+      "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "primary_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
-          "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-          "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
-          "title_en": "I gave Claude a $100 drone and some instructions",
-          "title_original": "I gave Claude a $100 drone and some instructions",
+          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-05T23:13:03Z",
+          "published_at": "2026-12-06T02:30:00Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
-          "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-          "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
-          "title_en": "I gave Claude a $100 drone and some instructions",
-          "title_original": "I gave Claude a $100 drone and some instructions",
+          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
+          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50778976",
+          "url": "https://news.ycombinator.com/item?id=50780294",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-05T23:13:03Z",
+          "published_at": "2026-12-06T02:30:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1280,66 +1431,66 @@
       ],
       "items": [
         {
-          "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
-          "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-          "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
-          "title_en": "I gave Claude a $100 drone and some instructions",
-          "title_original": "I gave Claude a $100 drone and some instructions",
+          "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-05T23:13:03Z",
+          "published_at": "2026-12-06T02:30:00Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "218b9013c9a359f34aa5544c91c9bbb9a49548b9",
-          "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-          "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
-          "title_en": "I gave Claude a $100 drone and some instructions",
-          "title_original": "I gave Claude a $100 drone and some instructions",
+          "id": "3bc8f211a7b7a676a082c573181dc451252876d4",
+          "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+          "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50778976",
+          "url": "https://news.ycombinator.com/item?id=50780294",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-05T23:13:03Z",
+          "published_at": "2026-12-06T02:30:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5376,
-      "importance": 0.5376,
-      "importance_score": 0.5376,
+      "score": 0.5385,
+      "importance": 0.5385,
+      "importance_score": 0.5385,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9545,
+        "recency": 0.9594,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T23:13:03Z",
-      "latest_at": "2026-12-05T23:13:03Z",
+      "earliest_at": "2026-12-06T02:30:00Z",
+      "latest_at": "2026-12-06T02:30:00Z",
       "primary_item": {
-        "id": "c3d776415f76a32f47375843acefd3cf6123fc56",
-        "title": "我给了Claude一架 100 美元的无人机和一些说明 / I gave Claude a $100 drone and some instructions",
-        "title_zh": "我给了Claude一架 100 美元的无人机和一些说明",
-        "title_en": "I gave Claude a $100 drone and some instructions",
-        "title_original": "I gave Claude a $100 drone and some instructions",
+        "id": "c359bdd116c15ef6ec8c4082f71cd3a16b785c35",
+        "title": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示 / Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "title_zh": "柏拉图的关键——旋转和全局尺度让LLM可以使用其他人的表示",
+        "title_en": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "title_original": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -1347,7 +1498,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -1432,15 +1583,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.559,
-      "importance": 0.559,
-      "importance_score": 0.559,
+      "score": 0.553,
+      "importance": 0.553,
+      "importance_score": 0.553,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8044,
+        "recency": 0.7711,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1465,7 +1616,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -1550,15 +1701,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.526,
-      "importance": 0.526,
-      "importance_score": 0.526,
+      "score": 0.5193,
+      "importance": 0.5193,
+      "importance_score": 0.5193,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8899,
+        "recency": 0.8531,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1583,7 +1734,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -1668,15 +1819,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5223,
-      "importance": 0.5223,
-      "importance_score": 0.5223,
+      "score": 0.5159,
+      "importance": 0.5159,
+      "importance_score": 0.5159,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8696,
+        "recency": 0.8336,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1701,7 +1852,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -1786,15 +1937,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5196,
-      "importance": 0.5196,
-      "importance_score": 0.5196,
+      "score": 0.5133,
+      "importance": 0.5133,
+      "importance_score": 0.5133,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8547,
+        "recency": 0.8193,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1819,46 +1970,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
-      "story_id": "story_e128d77964f2",
-      "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "primary_url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "story_id": "story_8e2b9460e3b1",
+      "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "9106aad04da2dc8eec0599e87349413016889440",
-          "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-          "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
-          "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-          "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "id": "4143e70a05e3aaab2a46090bb59b1b71d72f4333",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-05T22:28:18Z",
+          "published_at": "2026-12-06T00:06:27Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "efee57d32863c8a0c1b41d8645ce1a7dc877f59b",
-          "title": "“我比你更了解”：评估无声指令覆盖 / “I know better than you”: Evaluating silent instruction overrides",
-          "title_zh": "“我比你更了解”：评估无声指令覆盖",
-          "title_en": "“I know better than you”: Evaluating silent instruction overrides",
-          "title_original": "“I know better than you”: Evaluating silent instruction overrides",
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T22:28:18Z",
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T00:06:27Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1866,70 +2017,70 @@
       "source_count": 2,
       "source_names": [
         "Hacker News",
-        "Hacker News · 24h最热"
+        "hackernews"
       ],
       "items": [
         {
-          "id": "9106aad04da2dc8eec0599e87349413016889440",
-          "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-          "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
-          "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-          "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "id": "4143e70a05e3aaab2a46090bb59b1b71d72f4333",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-05T22:28:18Z",
+          "published_at": "2026-12-06T00:06:27Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "efee57d32863c8a0c1b41d8645ce1a7dc877f59b",
-          "title": "“我比你更了解”：评估无声指令覆盖 / “I know better than you”: Evaluating silent instruction overrides",
-          "title_zh": "“我比你更了解”：评估无声指令覆盖",
-          "title_en": "“I know better than you”: Evaluating silent instruction overrides",
-          "title_original": "“I know better than you”: Evaluating silent instruction overrides",
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-05T22:28:18Z",
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T00:06:27Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5358,
-      "importance": 0.5358,
-      "importance_score": 0.5358,
+      "score": 0.5326,
+      "importance": 0.5326,
+      "importance_score": 0.5326,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9443,
+        "recency": 0.9268,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-05T22:28:18Z",
-      "latest_at": "2026-12-05T22:28:18Z",
+      "earliest_at": "2026-12-06T00:06:27Z",
+      "latest_at": "2026-12-06T00:06:27Z",
       "primary_item": {
-        "id": "9106aad04da2dc8eec0599e87349413016889440",
-        "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-        "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
-        "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-        "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "id": "4143e70a05e3aaab2a46090bb59b1b71d72f4333",
+        "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+        "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+        "url": "https://ghollbeck.github.io/claude-coke-blog",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -1937,7 +2088,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -2022,15 +2173,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5128,
-      "importance": 0.5128,
-      "importance_score": 0.5128,
+      "score": 0.5067,
+      "importance": 0.5067,
+      "importance_score": 0.5067,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8168,
+        "recency": 0.783,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2055,7 +2206,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
+      }
+    },
+    {
+      "story_id": "story_e128d77964f2",
+      "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "primary_url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "9106aad04da2dc8eec0599e87349413016889440",
+          "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
+          "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T22:28:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "efee57d32863c8a0c1b41d8645ce1a7dc877f59b",
+          "title": "“我比你更了解”：评估无声指令覆盖 / “I know better than you”: Evaluating silent instruction overrides",
+          "title_zh": "“我比你更了解”：评估无声指令覆盖",
+          "title_en": "“I know better than you”: Evaluating silent instruction overrides",
+          "title_original": "“I know better than you”: Evaluating silent instruction overrides",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T22:28:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "9106aad04da2dc8eec0599e87349413016889440",
+          "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
+          "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T22:28:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "efee57d32863c8a0c1b41d8645ce1a7dc877f59b",
+          "title": "“我比你更了解”：评估无声指令覆盖 / “I know better than you”: Evaluating silent instruction overrides",
+          "title_zh": "“我比你更了解”：评估无声指令覆盖",
+          "title_en": "“I know better than you”: Evaluating silent instruction overrides",
+          "title_original": "“I know better than you”: Evaluating silent instruction overrides",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T22:28:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5287,
+      "importance": 0.5287,
+      "importance_score": 0.5287,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9052,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T22:28:18Z",
+      "latest_at": "2026-12-05T22:28:18Z",
+      "primary_item": {
+        "id": "9106aad04da2dc8eec0599e87349413016889440",
+        "title": "“我比你更了解”：评估静默指令覆盖 – 15 个模型 / \"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "title_zh": "“我比你更了解”：评估静默指令覆盖 – 15 个模型",
+        "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "title_original": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     },
     {
@@ -2140,15 +2409,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5338,
-      "importance": 0.5338,
-      "importance_score": 0.5338,
+      "score": 0.5268,
+      "importance": 0.5268,
+      "importance_score": 0.5268,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9332,
+        "recency": 0.8945,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2173,7 +2442,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T02:30:17.831218Z"
+        "scored_at": "2026-12-06T05:25:45.841756Z"
       }
     }
   ]
