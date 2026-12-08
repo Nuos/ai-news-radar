@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-08T11:21:59.767812Z",
+  "generated_at": "2026-12-08T14:23:22.450957Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
   "total_events": 11,
   "events": [
-    {
-      "story_id": "story_e72cdab5e984",
-      "item_id": "c9f8cc74491d849d640bae4d87d29d3ba33e53ae",
-      "merged_into": "story_e72cdab5e984",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_e72cdab5e984",
-      "item_id": "0c8305943d78ef0c76a2e8e4621024d54fae96e2",
-      "merged_into": "story_e72cdab5e984",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
     {
       "story_id": "story_f01388d4d4d0",
       "item_id": "6c1d2fc8301c091acd08b6728ed101af4022e103",
@@ -53,13 +39,6 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_a9a68465444a",
-      "item_id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
-      "merged_into": "story_a9a68465444a",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
       "story_id": "story_28aa8639bcbb",
       "item_id": "526fffc11b98c1b79709a5c8ec9c0c5e41cf5cf9",
       "merged_into": "story_28aa8639bcbb",
@@ -77,6 +56,27 @@
       "story_id": "story_8e653ad90d7a",
       "item_id": "39067d6e400028574d6636ec69812ea029a2bf93",
       "merged_into": "story_8e653ad90d7a",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_e6a235db22c9",
+      "item_id": "efdca8afab8d1d445fabec87c4bdf10dbd2a743f",
+      "merged_into": "story_e6a235db22c9",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_053c4e3243d7",
+      "item_id": "2a6c30aecfb0eaa59783d39a4f85d0a228f8e391",
+      "merged_into": "story_053c4e3243d7",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_2604374e7ca6",
+      "item_id": "1b73c91117ee4bcbce584cad4b34b0ddfb7b8e90",
+      "merged_into": "story_2604374e7ca6",
       "reason": "canonical_url",
       "similarity": 1.0
     }
