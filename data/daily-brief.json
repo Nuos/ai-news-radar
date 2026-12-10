@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-10T14:27:56.316071Z",
+  "generated_at": "2026-12-10T17:25:40.331394Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_0fdc2cecc1b6",
+      "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+          "title_en": "Training the next Olmo with Google Cloud TPUs",
+          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T15:05:52Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+          "title_en": "Training the next Olmo with Google Cloud TPUs",
+          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T15:05:52Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.86,
+      "importance": 0.86,
+      "importance_score": 0.86,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.9669,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T15:05:52Z",
+      "latest_at": "2026-12-10T15:05:52Z",
+      "primary_item": {
+        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+        "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+        "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+        "title_en": "Training the next Olmo with Google Cloud TPUs",
+        "title_original": "Training the next Olmo with Google Cloud TPUs",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T17:29:35.456580Z"
+      }
+    },
     {
       "story_id": "story_385024218f7b",
       "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划 / Try your Google AI Ultra plan in eligible coding agents",
@@ -118,15 +205,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8569,
-      "importance": 0.8569,
-      "importance_score": 0.8569,
+      "score": 0.851,
+      "importance": 0.851,
+      "importance_score": 0.851,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7941,
+        "recency": 0.7608,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,117 +241,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
-      "story_id": "story_c16cef9f93e2",
-      "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "primary_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T09:18:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T09:18:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8531,
-      "importance": 0.8531,
-      "importance_score": 0.8531,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.9281,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T09:18:08Z",
-      "latest_at": "2026-12-10T09:18:08Z",
-      "primary_item": {
-        "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-        "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-        "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
-      }
-    },
-    {
-      "story_id": "story_f79bc0480dbb",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "primary_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "story_id": "story_f7ef01fbb340",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "primary_url": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-          "title": "Honoring human rights defenders",
+          "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
+          "title": "Investing in San Francisco",
           "title_zh": null,
-          "title_en": "Honoring human rights defenders",
-          "title_original": "Honoring human rights defenders",
+          "title_en": "Investing in San Francisco",
+          "title_original": "Investing in San Francisco",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T14:00:00Z",
+          "published_at": "2026-12-10T15:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -275,33 +275,33 @@
       ],
       "items": [
         {
-          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-          "title": "Honoring human rights defenders",
+          "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
+          "title": "Investing in San Francisco",
           "title_zh": null,
-          "title_en": "Honoring human rights defenders",
-          "title_original": "Honoring human rights defenders",
+          "title_en": "Investing in San Francisco",
+          "title_original": "Investing in San Francisco",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T14:00:00Z",
+          "published_at": "2026-12-10T15:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8508,
-      "importance": 0.8508,
-      "importance_score": 0.8508,
+      "score": 0.8458,
+      "importance": 0.8458,
+      "importance_score": 0.8458,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9933,
+        "recency": 0.9655,
         "story_heat": 0.0
       },
       "category": "official",
@@ -310,17 +310,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T14:00:00Z",
-      "latest_at": "2026-12-10T14:00:00Z",
+      "earliest_at": "2026-12-10T15:00:00Z",
+      "latest_at": "2026-12-10T15:00:00Z",
       "primary_item": {
-        "id": "d9aafcb67a333f25e998c709880340e27d826b37",
-        "title": "Honoring human rights defenders",
+        "id": "e4100296cf76b9a09940d1c6c3447c6e8ec18b00",
+        "title": "Investing in San Francisco",
         "title_zh": null,
-        "title_en": "Honoring human rights defenders",
-        "title_original": "Honoring human rights defenders",
+        "title_en": "Investing in San Francisco",
+        "title_original": "Investing in San Francisco",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/honoring-human-rights-defenders",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -328,30 +328,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
-      "story_id": "story_bf04376ac929",
-      "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "primary_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "story_id": "story_7f73efe555b4",
+      "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "primary_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
       "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "936af501cac55a25b259cef12be4e9177a299143",
-          "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
-          "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+          "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
+          "title_zh": "准确、可靠的真实世界音频转录",
+          "title_en": "Accurate, robust transcription for real-world audio",
+          "title_original": "Accurate, robust transcription for real-world audio",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
           "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T13:59:25Z",
+          "published_at": "2026-12-10T17:06:40Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -362,33 +362,33 @@
       ],
       "items": [
         {
-          "id": "936af501cac55a25b259cef12be4e9177a299143",
-          "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
-          "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+          "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
+          "title_zh": "准确、可靠的真实世界音频转录",
+          "title_en": "Accurate, robust transcription for real-world audio",
+          "title_original": "Accurate, robust transcription for real-world audio",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
           "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T13:59:25Z",
+          "published_at": "2026-12-10T17:06:40Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8428,
-      "importance": 0.8428,
-      "importance_score": 0.8428,
+      "score": 0.8432,
+      "importance": 0.8432,
+      "importance_score": 0.8432,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9932,
+        "recency": 0.9954,
         "story_heat": 0.0
       },
       "category": "official",
@@ -397,17 +397,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T13:59:25Z",
-      "latest_at": "2026-12-10T13:59:25Z",
+      "earliest_at": "2026-12-10T17:06:40Z",
+      "latest_at": "2026-12-10T17:06:40Z",
       "primary_item": {
-        "id": "936af501cac55a25b259cef12be4e9177a299143",
-        "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
-        "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
-        "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-        "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "id": "a9a529dcd98650f7f568cdb5d3e7c3adfd13029e",
+        "title": "准确、可靠的真实世界音频转录 / Accurate, robust transcription for real-world audio",
+        "title_zh": "准确、可靠的真实世界音频转录",
+        "title_en": "Accurate, robust transcription for real-world audio",
+        "title_original": "Accurate, robust transcription for real-world audio",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
         "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       },
@@ -415,7 +415,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
@@ -467,15 +467,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8333,
-      "importance": 0.8333,
-      "importance_score": 0.8333,
+      "score": 0.8265,
+      "importance": 0.8265,
+      "importance_score": 0.8265,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8959,
+        "recency": 0.8583,
         "story_heat": 0.0
       },
       "category": "official",
@@ -502,7 +502,268 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
+      }
+    },
+    {
+      "story_id": "story_c16cef9f93e2",
+      "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "primary_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T09:18:08Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T09:18:08Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8461,
+      "importance": 0.8461,
+      "importance_score": 0.8461,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.8893,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T09:18:08Z",
+      "latest_at": "2026-12-10T09:18:08Z",
+      "primary_item": {
+        "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+        "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+        "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T17:29:35.456580Z"
+      }
+    },
+    {
+      "story_id": "story_f79bc0480dbb",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "primary_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
+          "title": "Honoring human rights defenders",
+          "title_zh": null,
+          "title_en": "Honoring human rights defenders",
+          "title_original": "Honoring human rights defenders",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T14:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "d9aafcb67a333f25e998c709880340e27d826b37",
+          "title": "Honoring human rights defenders",
+          "title_zh": null,
+          "title_en": "Honoring human rights defenders",
+          "title_original": "Honoring human rights defenders",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T14:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8433,
+      "importance": 0.8433,
+      "importance_score": 0.8433,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9517,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T14:00:00Z",
+      "latest_at": "2026-12-10T14:00:00Z",
+      "primary_item": {
+        "id": "d9aafcb67a333f25e998c709880340e27d826b37",
+        "title": "Honoring human rights defenders",
+        "title_zh": null,
+        "title_en": "Honoring human rights defenders",
+        "title_original": "Honoring human rights defenders",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/honoring-human-rights-defenders",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T17:29:35.456580Z"
+      }
+    },
+    {
+      "story_id": "story_101398fc3852",
+      "title": "Playground 正在扩展到世界上更多的国家和语言。 / Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "151c38fad1bdc68b4f7e069f99c53054aea6bbaf",
+          "title": "Playground 正在扩展到世界上更多的国家和语言。 / Playground is expanding to more countries and languages around the world.",
+          "title_zh": "Playground 正在扩展到世界上更多的国家和语言。",
+          "title_en": "Playground is expanding to more countries and languages around the world.",
+          "title_original": "Playground is expanding to more countries and languages around the world.",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "151c38fad1bdc68b4f7e069f99c53054aea6bbaf",
+          "title": "Playground 正在扩展到世界上更多的国家和语言。 / Playground is expanding to more countries and languages around the world.",
+          "title_zh": "Playground 正在扩展到世界上更多的国家和语言。",
+          "title_en": "Playground is expanding to more countries and languages around the world.",
+          "title_original": "Playground is expanding to more countries and languages around the world.",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8429,
+      "importance": 0.8429,
+      "importance_score": 0.8429,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9938,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T17:00:00Z",
+      "latest_at": "2026-12-10T17:00:00Z",
+      "primary_item": {
+        "id": "151c38fad1bdc68b4f7e069f99c53054aea6bbaf",
+        "title": "Playground 正在扩展到世界上更多的国家和语言。 / Playground is expanding to more countries and languages around the world.",
+        "title_zh": "Playground 正在扩展到世界上更多的国家和语言。",
+        "title_en": "Playground is expanding to more countries and languages around the world.",
+        "title_original": "Playground is expanding to more countries and languages around the world.",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
@@ -554,15 +815,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8135,
-      "importance": 0.8135,
-      "importance_score": 0.8135,
+      "score": 0.8072,
+      "importance": 0.8072,
+      "importance_score": 0.8072,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8306,
+        "recency": 0.7958,
         "story_heat": 0.0
       },
       "category": "official",
@@ -589,67 +850,67 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
-      "story_id": "story_2e690900f462",
-      "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "primary_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "source": "Hugging Face Blog",
+      "story_id": "story_bf04376ac929",
+      "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "primary_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
-          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
-          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "id": "936af501cac55a25b259cef12be4e9177a299143",
+          "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
+          "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-          "source": "Hugging Face Blog",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
+          "published_at": "2026-12-10T13:59:25Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
-          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
-          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "id": "936af501cac55a25b259cef12be4e9177a299143",
+          "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
+          "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-          "source": "Hugging Face Blog",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
+          "published_at": "2026-12-10T13:59:25Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8361,
-      "importance": 0.8361,
-      "importance_score": 0.8361,
+      "score": 0.8353,
+      "importance": 0.8353,
+      "importance_score": 0.8353,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.8115,
+        "ai_relevance": 0.87,
+        "recency": 0.9516,
         "story_heat": 0.0
       },
       "category": "official",
@@ -658,25 +919,112 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T00:00:00Z",
-      "latest_at": "2026-12-10T00:00:00Z",
+      "earliest_at": "2026-12-10T13:59:25Z",
+      "latest_at": "2026-12-10T13:59:25Z",
       "primary_item": {
-        "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
-        "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-        "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
-        "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-        "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "id": "936af501cac55a25b259cef12be4e9177a299143",
+        "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
+        "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-        "source": "Hugging Face Blog",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+        "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
+      }
+    },
+    {
+      "story_id": "story_39e1b97e0bb1",
+      "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c457909b242ca7a031434430dfca3c79cce4f5ab",
+          "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
+          "title_zh": "SynthID 检测器的新更新",
+          "title_en": "New updates to SynthID Detector",
+          "title_original": "New updates to SynthID Detector",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "c457909b242ca7a031434430dfca3c79cce4f5ab",
+          "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
+          "title_zh": "SynthID 检测器的新更新",
+          "title_en": "New updates to SynthID Detector",
+          "title_original": "New updates to SynthID Detector",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8429,
+      "importance": 0.8429,
+      "importance_score": 0.8429,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9938,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T17:00:00Z",
+      "latest_at": "2026-12-10T17:00:00Z",
+      "primary_item": {
+        "id": "c457909b242ca7a031434430dfca3c79cce4f5ab",
+        "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
+        "title_zh": "SynthID 检测器的新更新",
+        "title_en": "New updates to SynthID Detector",
+        "title_original": "New updates to SynthID Detector",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
@@ -728,15 +1076,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8151,
-      "importance": 0.8151,
-      "importance_score": 0.8151,
+      "score": 0.8092,
+      "importance": 0.8092,
+      "importance_score": 0.8092,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7953,
+        "recency": 0.762,
         "story_heat": 0.0
       },
       "category": "official",
@@ -763,67 +1111,67 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
-      "story_id": "story_546526d906a3",
-      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "primary_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI News",
+      "story_id": "story_2e690900f462",
+      "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "primary_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
-          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source": "OpenAI News",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T18:00:00Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
-          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source": "OpenAI News",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T18:00:00Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8059,
-      "importance": 0.8059,
-      "importance_score": 0.8059,
+      "score": 0.83,
+      "importance": 0.83,
+      "importance_score": 0.83,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7441,
+        "ai_relevance": 1.0,
+        "recency": 0.7775,
         "story_heat": 0.0
       },
       "category": "official",
@@ -832,25 +1180,25 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T18:00:00Z",
-      "latest_at": "2026-12-09T18:00:00Z",
+      "earliest_at": "2026-12-10T00:00:00Z",
+      "latest_at": "2026-12-10T00:00:00Z",
       "primary_item": {
-        "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-        "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
-        "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+        "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+        "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-        "source": "OpenAI News",
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
@@ -902,15 +1250,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7989,
-      "importance": 0.7989,
-      "importance_score": 0.7989,
+      "score": 0.7933,
+      "importance": 0.7933,
+      "importance_score": 0.7933,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7495,
+        "recency": 0.7181,
         "story_heat": 0.0
       },
       "category": "official",
@@ -937,30 +1285,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
-      "story_id": "story_554860ae2956",
-      "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "story_id": "story_d16a2d465dc1",
+      "title": "我们与农业局合作支持美国农民 / Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "primary_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
       "source": "Google AI Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-          "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
-          "title_en": "We’re co-designing an AI research assistant for policymakers.",
-          "title_original": "We’re co-designing an AI research assistant for policymakers.",
+          "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
+          "title": "我们与农业局合作支持美国农民 / Our work with the Farm Bureau to support U.S. farmers",
+          "title_zh": "我们与农业局合作支持美国农民",
+          "title_en": "Our work with the Farm Bureau to support U.S. farmers",
+          "title_original": "Our work with the Farm Bureau to support U.S. farmers",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:00:00Z",
+          "published_at": "2026-12-10T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -971,33 +1319,33 @@
       ],
       "items": [
         {
-          "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-          "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
-          "title_en": "We’re co-designing an AI research assistant for policymakers.",
-          "title_original": "We’re co-designing an AI research assistant for policymakers.",
+          "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
+          "title": "我们与农业局合作支持美国农民 / Our work with the Farm Bureau to support U.S. farmers",
+          "title_zh": "我们与农业局合作支持美国农民",
+          "title_en": "Our work with the Farm Bureau to support U.S. farmers",
+          "title_original": "Our work with the Farm Bureau to support U.S. farmers",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
           "source": "Google AI Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:00:00Z",
+          "published_at": "2026-12-10T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.796,
-      "importance": 0.796,
-      "importance_score": 0.796,
+      "score": 0.8403,
+      "importance": 0.8403,
+      "importance_score": 0.8403,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7335,
+        "recency": 0.9796,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1006,17 +1354,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T17:00:00Z",
-      "latest_at": "2026-12-09T17:00:00Z",
+      "earliest_at": "2026-12-10T16:00:00Z",
+      "latest_at": "2026-12-10T16:00:00Z",
       "primary_item": {
-        "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-        "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-        "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
-        "title_en": "We’re co-designing an AI research assistant for policymakers.",
-        "title_original": "We’re co-designing an AI research assistant for policymakers.",
+        "id": "fc069b1dc7c0aa3981d262c9a362cfecbb0424dc",
+        "title": "我们与农业局合作支持美国农民 / Our work with the Farm Bureau to support U.S. farmers",
+        "title_zh": "我们与农业局合作支持美国农民",
+        "title_en": "Our work with the Farm Bureau to support U.S. farmers",
+        "title_original": "Our work with the Farm Bureau to support U.S. farmers",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
         "source": "Google AI Blog",
         "source_name": "Official AI Updates"
       },
@@ -1024,94 +1372,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
-      }
-    },
-    {
-      "story_id": "story_59b8c8d3ebb1",
-      "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "primary_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T19:14:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T19:14:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8164,
-      "importance": 0.8164,
-      "importance_score": 0.8164,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7577,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T19:14:53Z",
-      "latest_at": "2026-12-09T19:14:53Z",
-      "primary_item": {
-        "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-        "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-        "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
@@ -1163,21 +1424,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9303,
+        "recency": 0.8914,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-10T09:27:53.610360Z",
       "latest_at": "2026-12-10T09:27:53.610360Z",
@@ -1197,30 +1457,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
-      "story_id": "story_ad172e4f17dc",
-      "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "primary_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "story_id": "story_546526d906a3",
+      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "primary_url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-          "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_zh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
+          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T16:00:00Z",
+          "published_at": "2026-12-09T18:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1231,33 +1491,33 @@
       ],
       "items": [
         {
-          "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-          "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_zh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
+          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T16:00:00Z",
+          "published_at": "2026-12-09T18:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8021,
-      "importance": 0.8021,
-      "importance_score": 0.8021,
+      "score": 0.8003,
+      "importance": 0.8003,
+      "importance_score": 0.8003,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7229,
+        "recency": 0.713,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1266,17 +1526,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T16:00:00Z",
-      "latest_at": "2026-12-09T16:00:00Z",
+      "earliest_at": "2026-12-09T18:00:00Z",
+      "latest_at": "2026-12-09T18:00:00Z",
       "primary_item": {
-        "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-        "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
-        "title_zh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-        "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
+        "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+        "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -1284,67 +1544,67 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
-      "story_id": "story_19376923b3ff",
-      "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-      "primary_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-      "source": "GitHub AI & ML",
+      "story_id": "story_5ae0b6d62dac",
+      "title": "Phonon TTS 现在支持 15 种语言 / Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "primary_url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-          "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
-          "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
-          "title_en": "12 years of the GitHub Security Bug Bounty program",
-          "title_original": "12 years of the GitHub Security Bug Bounty program",
+          "id": "c0ba3e8d0674181e070d8b8db6a1604fdcaf1587",
+          "title": "Phonon TTS 现在支持 15 种语言 / Phonon TTS now speaks 15 languages",
+          "title_zh": "Phonon TTS 现在支持 15 种语言",
+          "title_en": "Phonon TTS now speaks 15 languages",
+          "title_original": "Phonon TTS now speaks 15 languages",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-          "source": "GitHub AI & ML",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:01:50Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub AI & ML"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-          "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
-          "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
-          "title_en": "12 years of the GitHub Security Bug Bounty program",
-          "title_original": "12 years of the GitHub Security Bug Bounty program",
+          "id": "c0ba3e8d0674181e070d8b8db6a1604fdcaf1587",
+          "title": "Phonon TTS 现在支持 15 种语言 / Phonon TTS now speaks 15 languages",
+          "title_zh": "Phonon TTS 现在支持 15 种语言",
+          "title_en": "Phonon TTS now speaks 15 languages",
+          "title_original": "Phonon TTS now speaks 15 languages",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-          "source": "GitHub AI & ML",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:01:50Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7961,
-      "importance": 0.7961,
-      "importance_score": 0.7961,
+      "score": 0.82,
+      "importance": 0.82,
+      "importance_score": 0.82,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7338,
+        "ai_relevance": 0.95,
+        "recency": 0.7775,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1353,25 +1613,25 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T17:01:50Z",
-      "latest_at": "2026-12-09T17:01:50Z",
+      "earliest_at": "2026-12-10T00:00:00Z",
+      "latest_at": "2026-12-10T00:00:00Z",
       "primary_item": {
-        "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-        "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
-        "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
-        "title_en": "12 years of the GitHub Security Bug Bounty program",
-        "title_original": "12 years of the GitHub Security Bug Bounty program",
+        "id": "c0ba3e8d0674181e070d8b8db6a1604fdcaf1587",
+        "title": "Phonon TTS 现在支持 15 种语言 / Phonon TTS now speaks 15 languages",
+        "title_zh": "Phonon TTS 现在支持 15 种语言",
+        "title_en": "Phonon TTS now speaks 15 languages",
+        "title_original": "Phonon TTS now speaks 15 languages",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-        "source": "GitHub AI & ML",
+        "url": "https://huggingface.co/blog/phonon-15-languages",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
@@ -1423,21 +1683,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9303,
+        "recency": 0.8914,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-10T09:27:53.610360Z",
       "latest_at": "2026-12-10T09:27:53.610360Z",
@@ -1457,30 +1716,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     },
     {
-      "story_id": "story_97f61073bbcb",
-      "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "primary_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "story_id": "story_86ebfce58fd5",
+      "title": "通过开放模型加速 Color 的测试版开发 / Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "primary_url": "https://huggingface.co/blog/color-speech",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "id": "dc32ff68cb9e087d55202e2e7e8f73e2c5ae659a",
+          "title": "通过开放模型加速 Color 的测试版开发 / Accelerating Color’s beta development with open models",
+          "title_zh": "通过开放模型加速 Color 的测试版开发",
+          "title_en": "Accelerating Color’s beta development with open models",
+          "title_original": "Accelerating Color’s beta development with open models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "url": "https://huggingface.co/blog/color-speech",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:04:49Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1491,33 +1750,33 @@
       ],
       "items": [
         {
-          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "id": "dc32ff68cb9e087d55202e2e7e8f73e2c5ae659a",
+          "title": "通过开放模型加速 Color 的测试版开发 / Accelerating Color’s beta development with open models",
+          "title_zh": "通过开放模型加速 Color 的测试版开发",
+          "title_en": "Accelerating Color’s beta development with open models",
+          "title_original": "Accelerating Color’s beta development with open models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "url": "https://huggingface.co/blog/color-speech",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:04:49Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8122,
-      "importance": 0.8122,
-      "importance_score": 0.8122,
+      "score": 0.82,
+      "importance": 0.82,
+      "importance_score": 0.82,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7343,
+        "recency": 0.7775,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1526,17 +1785,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T17:04:49Z",
-      "latest_at": "2026-12-09T17:04:49Z",
+      "earliest_at": "2026-12-10T00:00:00Z",
+      "latest_at": "2026-12-10T00:00:00Z",
       "primary_item": {
-        "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-        "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-        "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "id": "dc32ff68cb9e087d55202e2e7e8f73e2c5ae659a",
+        "title": "通过开放模型加速 Color 的测试版开发 / Accelerating Color’s beta development with open models",
+        "title_zh": "通过开放模型加速 Color 的测试版开发",
+        "title_en": "Accelerating Color’s beta development with open models",
+        "title_original": "Accelerating Color’s beta development with open models",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "url": "https://huggingface.co/blog/color-speech",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -1544,265 +1803,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
-      }
-    },
-    {
-      "story_id": "story_225e4f5d092d",
-      "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-      "url": "https://www.aibase.com/news/32828",
-      "primary_url": "https://www.aibase.com/news/32828",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
-          "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-          "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-          "title_en": null,
-          "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32828",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:31:40.642473Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
-          "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-          "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-          "title_en": null,
-          "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32828",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:31:40.642473Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7528,
-      "importance": 0.7528,
-      "importance_score": 0.7528,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9178,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T08:31:40.642473Z",
-      "latest_at": "2026-12-10T08:31:40.642473Z",
-      "primary_item": {
-        "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
-        "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-        "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-        "title_en": null,
-        "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32828",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
-      }
-    },
-    {
-      "story_id": "story_fd7c8ffa72c1",
-      "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-      "url": "https://www.aibase.com/news/32829",
-      "primary_url": "https://www.aibase.com/news/32829",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
-          "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "title_en": null,
-          "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32829",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:31:40.642473Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
-          "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "title_en": null,
-          "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32829",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:31:40.642473Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7528,
-      "importance": 0.7528,
-      "importance_score": 0.7528,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9178,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T08:31:40.642473Z",
-      "latest_at": "2026-12-10T08:31:40.642473Z",
-      "primary_item": {
-        "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
-        "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-        "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-        "title_en": null,
-        "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32829",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
-      }
-    },
-    {
-      "story_id": "story_35aa81e204a3",
-      "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-      "url": "https://www.aibase.com/news/32825",
-      "primary_url": "https://www.aibase.com/news/32825",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_en": null,
-          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32825",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T07:28:24.392063Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_en": null,
-          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32825",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T07:28:24.392063Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.904,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T07:28:24.392063Z",
-      "latest_at": "2026-12-10T07:28:24.392063Z",
-      "primary_item": {
-        "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-        "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-        "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-        "title_en": null,
-        "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32825",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T14:32:02.409905Z"
+        "scored_at": "2026-12-10T17:29:35.456580Z"
       }
     }
   ]
