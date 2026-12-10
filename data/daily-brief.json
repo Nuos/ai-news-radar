@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:30:36.112855Z",
+  "generated_at": "2026-12-10T02:33:09.174856Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8863,
-      "importance": 0.8863,
-      "importance_score": 0.8863,
+      "score": 0.8838,
+      "importance": 0.8838,
+      "importance_score": 0.8838,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9575,
+        "recency": 0.9432,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,7 +154,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -206,15 +206,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8446,
-      "importance": 0.8446,
-      "importance_score": 0.8446,
+      "score": 0.842,
+      "importance": 0.842,
+      "importance_score": 0.842,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9589,
+        "recency": 0.9446,
         "story_heat": 0.0
       },
       "category": "official",
@@ -241,7 +241,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -293,15 +293,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8444,
-      "importance": 0.8444,
-      "importance_score": 0.8444,
+      "score": 0.842,
+      "importance": 0.842,
+      "importance_score": 0.842,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9135,
+        "recency": 0.8999,
         "story_heat": 0.0
       },
       "category": "official",
@@ -328,7 +328,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
+      }
+    },
+    {
+      "story_id": "story_76efe2af63bd",
+      "title": "GitHub 可用性报告：2026 年 11 月 / GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+      "primary_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7720242dbb147b8d3125e856760144263bff1b2f",
+          "title": "GitHub 可用性报告：2026 年 11 月 / GitHub availability report: November 2026",
+          "title_zh": "GitHub 可用性报告：2026 年 11 月",
+          "title_en": "GitHub availability report: November 2026",
+          "title_original": "GitHub availability report: November 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T01:36:41Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "7720242dbb147b8d3125e856760144263bff1b2f",
+          "title": "GitHub 可用性报告：2026 年 11 月 / GitHub availability report: November 2026",
+          "title_zh": "GitHub 可用性报告：2026 年 11 月",
+          "title_en": "GitHub availability report: November 2026",
+          "title_original": "GitHub availability report: November 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T01:36:41Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8416,
+      "importance": 0.8416,
+      "importance_score": 0.8416,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9865,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T01:36:41Z",
+      "latest_at": "2026-12-10T01:36:41Z",
+      "primary_item": {
+        "id": "7720242dbb147b8d3125e856760144263bff1b2f",
+        "title": "GitHub 可用性报告：2026 年 11 月 / GitHub availability report: November 2026",
+        "title_zh": "GitHub 可用性报告：2026 年 11 月",
+        "title_en": "GitHub availability report: November 2026",
+        "title_original": "GitHub availability report: November 2026",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -413,15 +500,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8388,
-      "importance": 0.8388,
-      "importance_score": 0.8388,
+      "score": 0.8367,
+      "importance": 0.8367,
+      "importance_score": 0.8367,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7879,
+        "recency": 0.7761,
         "story_heat": 0.25
       },
       "category": "official",
@@ -449,94 +536,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
-      }
-    },
-    {
-      "story_id": "story_e40d6fe2b2b0",
-      "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-          "title_zh": "从算法到量子计算的创意编码",
-          "title_en": "Creative coding from algoraves to quantum computing",
-          "title_original": "Creative coding from algoraves to quantum computing",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T18:29:37Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-          "title_zh": "从算法到量子计算的创意编码",
-          "title_en": "Creative coding from algoraves to quantum computing",
-          "title_original": "Creative coding from algoraves to quantum computing",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T18:29:37Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8267,
-      "importance": 0.8267,
-      "importance_score": 0.8267,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9036,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T18:29:37Z",
-      "latest_at": "2026-12-09T18:29:37Z",
-      "primary_item": {
-        "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-        "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-        "title_zh": "从算法到量子计算的创意编码",
-        "title_en": "Creative coding from algoraves to quantum computing",
-        "title_original": "Creative coding from algoraves to quantum computing",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -588,15 +588,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8394,
-      "importance": 0.8394,
-      "importance_score": 0.8394,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8854,
+        "recency": 0.8722,
         "story_heat": 0.0
       },
       "category": "official",
@@ -623,7 +623,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -675,15 +675,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8335,
-      "importance": 0.8335,
-      "importance_score": 0.8335,
+      "score": 0.8311,
+      "importance": 0.8311,
+      "importance_score": 0.8311,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8972,
+        "recency": 0.8838,
         "story_heat": 0.0
       },
       "category": "official",
@@ -710,30 +710,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
-      "story_id": "story_19376923b3ff",
-      "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-      "primary_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "story_id": "story_e40d6fe2b2b0",
+      "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
       "source": "GitHub AI & ML",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-          "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
-          "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
-          "title_en": "12 years of the GitHub Security Bug Bounty program",
-          "title_original": "12 years of the GitHub Security Bug Bounty program",
+          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+          "title_zh": "从算法到量子计算的创意编码",
+          "title_en": "Creative coding from algoraves to quantum computing",
+          "title_original": "Creative coding from algoraves to quantum computing",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:01:50Z",
+          "published_at": "2026-12-09T18:29:37Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -744,33 +744,33 @@
       ],
       "items": [
         {
-          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-          "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
-          "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
-          "title_en": "12 years of the GitHub Security Bug Bounty program",
-          "title_original": "12 years of the GitHub Security Bug Bounty program",
+          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+          "title_zh": "从算法到量子计算的创意编码",
+          "title_en": "Creative coding from algoraves to quantum computing",
+          "title_original": "Creative coding from algoraves to quantum computing",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:01:50Z",
+          "published_at": "2026-12-09T18:29:37Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8233,
-      "importance": 0.8233,
-      "importance_score": 0.8233,
+      "score": 0.8242,
+      "importance": 0.8242,
+      "importance_score": 0.8242,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8848,
+        "recency": 0.8901,
         "story_heat": 0.0
       },
       "category": "official",
@@ -779,17 +779,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T17:01:50Z",
-      "latest_at": "2026-12-09T17:01:50Z",
+      "earliest_at": "2026-12-09T18:29:37Z",
+      "latest_at": "2026-12-09T18:29:37Z",
       "primary_item": {
-        "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-        "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
-        "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
-        "title_en": "12 years of the GitHub Security Bug Bounty program",
-        "title_original": "12 years of the GitHub Security Bug Bounty program",
+        "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+        "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+        "title_zh": "从算法到量子计算的创意编码",
+        "title_en": "Creative coding from algoraves to quantum computing",
+        "title_original": "Creative coding from algoraves to quantum computing",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
         "source": "GitHub AI & ML",
         "source_name": "Official AI Updates"
       },
@@ -797,7 +797,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -849,15 +849,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8232,
-      "importance": 0.8232,
-      "importance_score": 0.8232,
+      "score": 0.8208,
+      "importance": 0.8208,
+      "importance_score": 0.8208,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8844,
+        "recency": 0.8711,
         "story_heat": 0.0
       },
       "category": "official",
@@ -884,7 +884,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
+      }
+    },
+    {
+      "story_id": "story_cb634fc399ec",
+      "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+      "url": "https://www.aibase.com/news/32816",
+      "primary_url": "https://www.aibase.com/news/32816",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+          "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "title_en": null,
+          "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32816",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+          "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "title_en": null,
+          "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32816",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T02:33:09.174856Z",
+      "latest_at": "2026-12-10T02:33:09.174856Z",
+      "primary_item": {
+        "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+        "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+        "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+        "title_en": null,
+        "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32816",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -936,15 +1022,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8289,
-      "importance": 0.8289,
-      "importance_score": 0.8289,
+      "score": 0.8266,
+      "importance": 0.8266,
+      "importance_score": 0.8266,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8717,
+        "recency": 0.8587,
         "story_heat": 0.0
       },
       "category": "official",
@@ -971,7 +1057,438 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
+      }
+    },
+    {
+      "story_id": "story_19376923b3ff",
+      "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "primary_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
+          "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
+          "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
+          "title_en": "12 years of the GitHub Security Bug Bounty program",
+          "title_original": "12 years of the GitHub Security Bug Bounty program",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T17:01:50Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
+          "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
+          "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
+          "title_en": "12 years of the GitHub Security Bug Bounty program",
+          "title_original": "12 years of the GitHub Security Bug Bounty program",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T17:01:50Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8209,
+      "importance": 0.8209,
+      "importance_score": 0.8209,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8715,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T17:01:50Z",
+      "latest_at": "2026-12-09T17:01:50Z",
+      "primary_item": {
+        "id": "2471d84bc784ffad437852852e91cfab943dd4df",
+        "title": "GitHub 安全漏洞赏金计划已持续 12 年 / 12 years of the GitHub Security Bug Bounty program",
+        "title_zh": "GitHub 安全漏洞赏金计划已持续 12 年",
+        "title_en": "12 years of the GitHub Security Bug Bounty program",
+        "title_original": "12 years of the GitHub Security Bug Bounty program",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T02:37:02.626841Z"
+      }
+    },
+    {
+      "story_id": "story_3cb4d7fce8ce",
+      "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+      "url": "https://www.aibase.com/news/32813",
+      "primary_url": "https://www.aibase.com/news/32813",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
+          "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "title_zh": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "title_en": null,
+          "title_original": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32813",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
+          "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "title_zh": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "title_en": null,
+          "title_original": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32813",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T02:33:09.174856Z",
+      "latest_at": "2026-12-10T02:33:09.174856Z",
+      "primary_item": {
+        "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
+        "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+        "title_zh": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+        "title_en": null,
+        "title_original": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32813",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T02:37:02.626841Z"
+      }
+    },
+    {
+      "story_id": "story_adcd4f1ba2dc",
+      "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+      "url": "https://www.aibase.com/news/32814",
+      "primary_url": "https://www.aibase.com/news/32814",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
+          "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "title_zh": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "title_en": null,
+          "title_original": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32814",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
+          "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "title_zh": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "title_en": null,
+          "title_original": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32814",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T02:33:09.174856Z",
+      "latest_at": "2026-12-10T02:33:09.174856Z",
+      "primary_item": {
+        "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
+        "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+        "title_zh": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+        "title_en": null,
+        "title_original": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32814",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T02:37:02.626841Z"
+      }
+    },
+    {
+      "story_id": "story_be40a355d16a",
+      "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+      "url": "https://www.aibase.com/news/32815",
+      "primary_url": "https://www.aibase.com/news/32815",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "79935e04749f94b5f8255dc260213a12b894f621",
+          "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "title_zh": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "title_en": null,
+          "title_original": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32815",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "79935e04749f94b5f8255dc260213a12b894f621",
+          "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "title_zh": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "title_en": null,
+          "title_original": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32815",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T02:33:09.174856Z",
+      "latest_at": "2026-12-10T02:33:09.174856Z",
+      "primary_item": {
+        "id": "79935e04749f94b5f8255dc260213a12b894f621",
+        "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+        "title_zh": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+        "title_en": null,
+        "title_original": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32815",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T02:37:02.626841Z"
+      }
+    },
+    {
+      "story_id": "story_73fcda5be361",
+      "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+      "url": "https://www.aibase.com/news/32817",
+      "primary_url": "https://www.aibase.com/news/32817",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+          "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "title_en": null,
+          "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32817",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+          "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "title_en": null,
+          "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32817",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T02:33:09.174856Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T02:33:09.174856Z",
+      "latest_at": "2026-12-10T02:33:09.174856Z",
+      "primary_item": {
+        "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+        "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+        "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+        "title_en": null,
+        "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32817",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -1023,15 +1540,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7649,
+      "importance": 0.7649,
+      "importance_score": 0.7649,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9851,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1057,7 +1574,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
+      }
+    },
+    {
+      "story_id": "story_045dd64e11d1",
+      "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "primary_url": "https://www.producthunt.com/products/switch-11",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
+          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
+          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "summary": "Your AI agents are now teammates in Slack or Teams",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/switch-11",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-09T19:28:51Z",
+          "updated_at": "2026-12-10T02:36:30Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
+          "title": "Switch AI",
+          "title_zh": null,
+          "title_en": "Switch AI",
+          "title_original": "Switch AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/switch-11",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-09T14:19:03.661000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
+          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
+          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "summary": "Your AI agents are now teammates in Slack or Teams",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/switch-11",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-09T19:28:51Z",
+          "updated_at": "2026-12-10T02:36:30Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
+          "title": "Switch AI",
+          "title_zh": null,
+          "title_en": "Switch AI",
+          "title_original": "Switch AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/switch-11",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-09T14:19:03.661000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-09T14:19:03.661000Z",
+      "latest_at": "2026-12-10T02:36:30Z",
+      "primary_item": {
+        "id": "4def5a7e0d039f20a898734cfef035679c53236b",
+        "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
+        "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
+        "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+        "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+        "summary": "Your AI agents are now teammates in Slack or Teams",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/switch-11",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
@@ -1109,15 +1744,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7649,
+      "importance": 0.7649,
+      "importance_score": 0.7649,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9851,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1143,461 +1778,116 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     },
     {
-      "story_id": "story_82939ab4176a",
-      "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-      "url": "https://www.aibase.com/news/32810",
-      "primary_url": "https://www.aibase.com/news/32810",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "09233303980fa8ca70667e1ac77b31dcc14c662a",
-          "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "title_zh": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "title_en": null,
-          "title_original": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32810",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "09233303980fa8ca70667e1ac77b31dcc14c662a",
-          "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "title_zh": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "title_en": null,
-          "title_original": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32810",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T01:30:36.112855Z",
-      "latest_at": "2026-12-10T01:30:36.112855Z",
-      "primary_item": {
-        "id": "09233303980fa8ca70667e1ac77b31dcc14c662a",
-        "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-        "title_zh": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-        "title_en": null,
-        "title_original": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32810",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
-      }
-    },
-    {
-      "story_id": "story_9170080f0352",
-      "title": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-      "url": "https://www.aibase.com/news/32808",
-      "primary_url": "https://www.aibase.com/news/32808",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8ac3909bcf42039c8a8967c015176c24cb3cc81c",
-          "title": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "title_zh": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "title_en": null,
-          "title_original": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32808",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8ac3909bcf42039c8a8967c015176c24cb3cc81c",
-          "title": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "title_zh": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "title_en": null,
-          "title_original": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32808",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T01:30:36.112855Z",
-      "latest_at": "2026-12-10T01:30:36.112855Z",
-      "primary_item": {
-        "id": "8ac3909bcf42039c8a8967c015176c24cb3cc81c",
-        "title": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-        "title_zh": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-        "title_en": null,
-        "title_original": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32808",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
-      }
-    },
-    {
-      "story_id": "story_2e39c0f48698",
-      "title": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-      "url": "https://www.aibase.com/news/32805",
-      "primary_url": "https://www.aibase.com/news/32805",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "065bdbe15b354cd69fa7ff3d223cb30dd42986ae",
-          "title": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-          "title_zh": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-          "title_en": null,
-          "title_original": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32805",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "065bdbe15b354cd69fa7ff3d223cb30dd42986ae",
-          "title": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-          "title_zh": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-          "title_en": null,
-          "title_original": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32805",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T01:30:36.112855Z",
-      "latest_at": "2026-12-10T01:30:36.112855Z",
-      "primary_item": {
-        "id": "065bdbe15b354cd69fa7ff3d223cb30dd42986ae",
-        "title": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-        "title_zh": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-        "title_en": null,
-        "title_original": "纽约州放大招！霍楚尔拟借 AI 推动超 500 项改革，砍掉电报通知等奇葩规定",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32805",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
-      }
-    },
-    {
-      "story_id": "story_176d11b9bf66",
-      "title": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-      "url": "https://www.aibase.com/news/32811",
-      "primary_url": "https://www.aibase.com/news/32811",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "796a5a04c09c43443c86613907201daa2dafe1c1",
-          "title": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-          "title_zh": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-          "title_en": null,
-          "title_original": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32811",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "796a5a04c09c43443c86613907201daa2dafe1c1",
-          "title": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-          "title_zh": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-          "title_en": null,
-          "title_original": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32811",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T01:30:36.112855Z",
-      "latest_at": "2026-12-10T01:30:36.112855Z",
-      "primary_item": {
-        "id": "796a5a04c09c43443c86613907201daa2dafe1c1",
-        "title": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-        "title_zh": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-        "title_en": null,
-        "title_original": "谷歌开放企业AI智能体多模型生态，接入Claude与OpenAI重构办公入口竞争",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32811",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
-      }
-    },
-    {
-      "story_id": "story_045dd64e11d1",
-      "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-      "url": "https://www.producthunt.com/products/switch-11",
-      "primary_url": "https://www.producthunt.com/products/switch-11",
+      "story_id": "story_b0869cff89d9",
+      "title": "Cora by Canva — Canva 的 AI 代理，可构建整个项目，完全可编辑 / Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+      "url": "https://www.producthunt.com/products/canva",
+      "primary_url": "https://www.producthunt.com/products/canva",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "summary": "Your AI agents are now teammates in Slack or Teams",
+          "id": "35f37db5fa356a09af1dfa7c8f10ba310821464a",
+          "title": "Cora by Canva — Canva 的 AI 代理，可构建整个项目，完全可编辑 / Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+          "title_zh": "Cora by Canva — Canva 的 AI 代理，可构建整个项目，完全可编辑",
+          "title_en": "Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+          "title_original": "Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+          "summary": "Canva's AI agent that builds whole projects, fully editable",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
+          "url": "https://www.producthunt.com/products/canva",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-11-09T19:28:51Z",
-          "updated_at": "2026-12-10T01:31:29Z",
+          "published_at": "2026-12-08T21:09:47Z",
+          "updated_at": "2026-12-10T01:51:33Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
-          "title": "Switch AI",
-          "title_zh": null,
-          "title_en": "Switch AI",
-          "title_original": "Switch AI",
-          "summary": null,
+          "id": "b340ddd453ecf64cdd8df3a0f150512b13d1f776",
+          "title": "Canva Cora — Canva 的 AI 代理，可构建整个项目，完全可编辑 / Canva Cora — Canva's AI agent that builds whole projects, fully editable",
+          "title_zh": "Canva Cora — Canva 的 AI 代理，可构建整个项目，完全可编辑",
+          "title_en": "Canva Cora — Canva's AI agent that builds whole projects, fully editable",
+          "title_original": "Canva Cora — Canva's AI agent that builds whole projects, fully editable",
+          "summary": "Canva's AI agent that builds whole projects, fully editable",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T14:19:03.661000Z",
-          "updated_at": null,
-          "recency_basis": null
+          "url": "https://www.producthunt.com/products/canva",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-08T21:09:47Z",
+          "updated_at": "2026-12-09T11:17:08Z",
+          "recency_basis": "updated_at"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "Product Hunt"
       ],
       "items": [
         {
-          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "summary": "Your AI agents are now teammates in Slack or Teams",
+          "id": "35f37db5fa356a09af1dfa7c8f10ba310821464a",
+          "title": "Cora by Canva — Canva 的 AI 代理，可构建整个项目，完全可编辑 / Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+          "title_zh": "Cora by Canva — Canva 的 AI 代理，可构建整个项目，完全可编辑",
+          "title_en": "Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+          "title_original": "Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+          "summary": "Canva's AI agent that builds whole projects, fully editable",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
+          "url": "https://www.producthunt.com/products/canva",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-11-09T19:28:51Z",
-          "updated_at": "2026-12-10T01:31:29Z",
+          "published_at": "2026-12-08T21:09:47Z",
+          "updated_at": "2026-12-10T01:51:33Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
-          "title": "Switch AI",
-          "title_zh": null,
-          "title_en": "Switch AI",
-          "title_original": "Switch AI",
-          "summary": null,
+          "id": "b340ddd453ecf64cdd8df3a0f150512b13d1f776",
+          "title": "Canva Cora — Canva 的 AI 代理，可构建整个项目，完全可编辑 / Canva Cora — Canva's AI agent that builds whole projects, fully editable",
+          "title_zh": "Canva Cora — Canva 的 AI 代理，可构建整个项目，完全可编辑",
+          "title_en": "Canva Cora — Canva's AI agent that builds whole projects, fully editable",
+          "title_original": "Canva Cora — Canva's AI agent that builds whole projects, fully editable",
+          "summary": "Canva's AI agent that builds whole projects, fully editable",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T14:19:03.661000Z",
-          "updated_at": null,
-          "recency_basis": null
+          "url": "https://www.producthunt.com/products/canva",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-08T21:09:47Z",
+          "updated_at": "2026-12-09T11:17:08Z",
+          "recency_basis": "updated_at"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5924,
+      "importance": 0.5924,
+      "importance_score": 0.5924,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.99,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-09T14:19:03.661000Z",
-      "latest_at": "2026-12-10T01:31:29Z",
+      "earliest_at": "2026-12-09T11:17:08Z",
+      "latest_at": "2026-12-10T01:51:33Z",
       "primary_item": {
-        "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-        "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-        "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "summary": "Your AI agents are now teammates in Slack or Teams",
+        "id": "35f37db5fa356a09af1dfa7c8f10ba310821464a",
+        "title": "Cora by Canva — Canva 的 AI 代理，可构建整个项目，完全可编辑 / Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+        "title_zh": "Cora by Canva — Canva 的 AI 代理，可构建整个项目，完全可编辑",
+        "title_en": "Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+        "title_original": "Cora by Canva — Canva's AI agent that builds whole projects, fully editable",
+        "summary": "Canva's AI agent that builds whole projects, fully editable",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/switch-11",
+        "url": "https://www.producthunt.com/products/canva",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1605,329 +1895,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
-      }
-    },
-    {
-      "story_id": "story_cf882a53bbbc",
-      "title": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-      "url": "https://www.aibase.com/news/32806",
-      "primary_url": "https://www.aibase.com/news/32806",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "1fb554cc6e438a9189b556b5ce0cc15db9dcc201",
-          "title": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-          "title_zh": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-          "title_en": null,
-          "title_original": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32806",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "1fb554cc6e438a9189b556b5ce0cc15db9dcc201",
-          "title": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-          "title_zh": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-          "title_en": null,
-          "title_original": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32806",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T01:30:36.112855Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T01:30:36.112855Z",
-      "latest_at": "2026-12-10T01:30:36.112855Z",
-      "primary_item": {
-        "id": "1fb554cc6e438a9189b556b5ce0cc15db9dcc201",
-        "title": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-        "title_zh": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-        "title_en": null,
-        "title_original": "连续两年登顶!ChatGPT领跑苹果2026年度榜单，AI入口之战白热化",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32806",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
-      }
-    },
-    {
-      "story_id": "story_fd2784a651af",
-      "title": "切换到 Claude — 每个 Claude 帐户都会立即打开，并具有实时使用限制 / Switch for Claude — Every Claude account open at once, with live usage limits",
-      "url": "https://www.producthunt.com/products/switch-for-claude",
-      "primary_url": "https://www.producthunt.com/products/switch-for-claude",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "e64a0ed2cb76d347326c465188113fd318441de8",
-          "title": "切换到 Claude — 每个 Claude 帐户都会立即打开，并具有实时使用限制 / Switch for Claude — Every Claude account open at once, with live usage limits",
-          "title_zh": "切换到 Claude — 每个 Claude 帐户都会立即打开，并具有实时使用限制",
-          "title_en": "Switch for Claude — Every Claude account open at once, with live usage limits",
-          "title_original": "Switch for Claude — Every Claude account open at once, with live usage limits",
-          "summary": "Every Claude account open at once, with live usage limits",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-for-claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-18T16:03:47Z",
-          "updated_at": "2026-12-10T00:35:04Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "265ad0255c28ce8d73930cbe55a99b318fbfa809",
-          "title": "Switch for Claude",
-          "title_zh": null,
-          "title_en": "Switch for Claude",
-          "title_original": "Switch for Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-for-claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T17:01:18.295000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "e64a0ed2cb76d347326c465188113fd318441de8",
-          "title": "切换到 Claude — 每个 Claude 帐户都会立即打开，并具有实时使用限制 / Switch for Claude — Every Claude account open at once, with live usage limits",
-          "title_zh": "切换到 Claude — 每个 Claude 帐户都会立即打开，并具有实时使用限制",
-          "title_en": "Switch for Claude — Every Claude account open at once, with live usage limits",
-          "title_original": "Switch for Claude — Every Claude account open at once, with live usage limits",
-          "summary": "Every Claude account open at once, with live usage limits",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-for-claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-18T16:03:47Z",
-          "updated_at": "2026-12-10T00:35:04Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "265ad0255c28ce8d73930cbe55a99b318fbfa809",
-          "title": "Switch for Claude",
-          "title_zh": null,
-          "title_en": "Switch for Claude",
-          "title_original": "Switch for Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-for-claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T17:01:18.295000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5918,
-      "importance": 0.5918,
-      "importance_score": 0.5918,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9867,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-09T17:01:18.295000Z",
-      "latest_at": "2026-12-10T00:35:04Z",
-      "primary_item": {
-        "id": "e64a0ed2cb76d347326c465188113fd318441de8",
-        "title": "切换到 Claude — 每个 Claude 帐户都会立即打开，并具有实时使用限制 / Switch for Claude — Every Claude account open at once, with live usage limits",
-        "title_zh": "切换到 Claude — 每个 Claude 帐户都会立即打开，并具有实时使用限制",
-        "title_en": "Switch for Claude — Every Claude account open at once, with live usage limits",
-        "title_original": "Switch for Claude — Every Claude account open at once, with live usage limits",
-        "summary": "Every Claude account open at once, with live usage limits",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/switch-for-claude",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
-      }
-    },
-    {
-      "story_id": "story_5762962c2d5e",
-      "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "primary_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "54c7ddf320891552aa3c98eca87752a1b0161f92",
-          "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "title_zh": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "title_en": null,
-          "title_original": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e23c64c3b3d12ffbeaa3a0da14a99a1ccc7428bc",
-          "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. / XiaomingX /      ai-money-maker-handbook",
-          "title_zh": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "title_en": "XiaomingX /      ai-money-maker-handbook",
-          "title_original": "XiaomingX /      ai-money-maker-handbook",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T11:10:28.675000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "54c7ddf320891552aa3c98eca87752a1b0161f92",
-          "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "title_zh": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "title_en": null,
-          "title_original": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e23c64c3b3d12ffbeaa3a0da14a99a1ccc7428bc",
-          "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. / XiaomingX /      ai-money-maker-handbook",
-          "title_zh": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-          "title_en": "XiaomingX /      ai-money-maker-handbook",
-          "title_original": "XiaomingX /      ai-money-maker-handbook",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T11:10:28.675000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5611,
-      "importance": 0.5611,
-      "importance_score": 0.5611,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.816,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-09T11:10:28.675000Z",
-      "latest_at": "2026-12-09T11:25:44.806575Z",
-      "primary_item": {
-        "id": "54c7ddf320891552aa3c98eca87752a1b0161f92",
-        "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-        "title_zh": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-        "title_en": null,
-        "title_original": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-        "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T01:34:27.545269Z"
+        "scored_at": "2026-12-10T02:37:02.626841Z"
       }
     }
   ]
