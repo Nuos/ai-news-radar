@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 09:27:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 11:25:10 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>Codex CLI 0.176.1</title>
@@ -16,12 +16,12 @@
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models</title>
-<link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+<title>从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
+<link>https://huggingface.co/blog/hf-s3ream</link>
+<guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot</title>
@@ -64,12 +64,12 @@
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs</title>
-<link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+<title>Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models</title>
+<link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
@@ -96,6 +96,14 @@
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
+<title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
+<link>https://www.aibase.com/news/32859</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32859</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 11 Dec 2026 11:25:10 +0000</pubDate>
+</item>
+<item>
 <title>AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell</title>
 <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
 <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
@@ -104,12 +112,12 @@
 <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
 </item>
 <item>
-<title>缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome</title>
-<link>https://www.aibase.com/news/32856</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32856</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 11 Dec 2026 08:29:47 +0000</pubDate>
+<title>使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs</title>
+<link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available</title>
@@ -136,9 +144,9 @@
 <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频</title>
-<link>https://www.aibase.com/news/32857</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32857</guid>
+<title>缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome</title>
+<link>https://www.aibase.com/news/32856</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32856</guid>
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Fri, 11 Dec 2026 08:29:47 +0000</pubDate>
@@ -152,20 +160,12 @@
 <pubDate>Thu, 10 Dec 2026 19:43:04 +0000</pubDate>
 </item>
 <item>
-<title>字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度</title>
-<link>https://www.aibase.com/news/32855</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32855</guid>
+<title>阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频</title>
+<link>https://www.aibase.com/news/32857</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32857</guid>
 <description>AIbase</description>
 <category>行业动态</category>
-<pubDate>Fri, 11 Dec 2026 07:27:22 +0000</pubDate>
-</item>
-<item>
-<title>问题工件现在普遍可用 / Issue artifacts are now generally available</title>
-<link>https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 18:37:50 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 08:29:47 +0000</pubDate>
 </item>
 </channel>
 </rss>
