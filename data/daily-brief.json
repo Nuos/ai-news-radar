@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:31:02.000662Z",
+  "generated_at": "2026-12-13T05:25:25.556609Z",
   "window_hours": 24,
   "total_items": 9,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8364,
-      "importance": 0.8364,
-      "importance_score": 0.8364,
+      "score": 0.8297,
+      "importance": 0.8297,
+      "importance_score": 0.8297,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9135,
+        "recency": 0.8759,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
+        "scored_at": "2026-12-13T05:29:10.742919Z"
+      }
+    },
+    {
+      "story_id": "story_0be647fca2b4",
+      "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+      "source": "Daily Digest",
+      "source_name": "AI HubToday",
+      "sources": [
+        {
+          "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+          "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-13T04:29:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Daily Digest"
+      ],
+      "items": [
+        {
+          "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+          "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-13T04:29:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7652,
+      "importance": 0.7652,
+      "importance_score": 0.7652,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9867,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-13T04:29:36Z",
+      "latest_at": "2026-12-13T04:29:36Z",
+      "primary_item": {
+        "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+        "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+        "title_zh": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+        "title_en": null,
+        "title_original": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+        "source": "Daily Digest",
+        "source_name": "AI HubToday"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-13T05:29:10.742919Z"
       }
     },
     {
@@ -205,15 +291,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6642,
-      "importance": 0.6642,
-      "importance_score": 0.6642,
+      "score": 0.6577,
+      "importance": 0.6577,
+      "importance_score": 0.6577,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.8775,
+        "recency": 0.8414,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -238,7 +324,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
+        "scored_at": "2026-12-13T05:29:10.742919Z"
+      }
+    },
+    {
+      "story_id": "story_9d3761ec6cef",
+      "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
+          "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
+          "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "summary": "OpenAI's new flagship that sees, hears and works for hours",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-11T21:25:35Z",
+          "updated_at": "2026-12-13T05:06:29Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
+          "title": "GPT-6.3 Astra",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra",
+          "title_original": "GPT-6.3 Astra",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T14:00:49.471000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
+          "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
+          "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+          "summary": "OpenAI's new flagship that sees, hears and works for hours",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-11T21:25:35Z",
+          "updated_at": "2026-12-13T05:06:29Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
+          "title": "GPT-6.3 Astra",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra",
+          "title_original": "GPT-6.3 Astra",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T14:00:49.471000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5934,
+      "importance": 0.5934,
+      "importance_score": 0.5934,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9955,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T14:00:49.471000Z",
+      "latest_at": "2026-12-13T05:06:29Z",
+      "primary_item": {
+        "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
+        "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+        "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
+        "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+        "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
+        "summary": "OpenAI's new flagship that sees, hears and works for hours",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/openai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-13T05:29:10.742919Z"
       }
     },
     {
@@ -356,15 +560,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5667,
-      "importance": 0.5667,
-      "importance_score": 0.5667,
+      "score": 0.5595,
+      "importance": 0.5595,
+      "importance_score": 0.5595,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9773,
+        "recency": 0.9371,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -389,7 +593,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
+        "scored_at": "2026-12-13T05:29:10.742919Z"
       }
     },
     {
@@ -507,15 +711,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.564,
-      "importance": 0.564,
-      "importance_score": 0.564,
+      "score": 0.5569,
+      "importance": 0.5569,
+      "importance_score": 0.5569,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9624,
+        "recency": 0.9228,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -540,7 +744,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
+        "scored_at": "2026-12-13T05:29:10.742919Z"
       }
     },
     {
@@ -625,15 +829,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5589,
-      "importance": 0.5589,
-      "importance_score": 0.5589,
+      "score": 0.5529,
+      "importance": 0.5529,
+      "importance_score": 0.5529,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8037,
+        "recency": 0.7707,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -658,7 +862,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
+        "scored_at": "2026-12-13T05:29:10.742919Z"
       }
     },
     {
@@ -809,15 +1013,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5587,
-      "importance": 0.5587,
-      "importance_score": 0.5587,
+      "score": 0.5528,
+      "importance": 0.5528,
+      "importance_score": 0.5528,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7938,
+        "recency": 0.7612,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -842,125 +1046,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
-      }
-    },
-    {
-      "story_id": "story_6d1ac41c88a5",
-      "title": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址 / Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "1af963dc8cbffa103713bae3882b9e9415e6f5f7",
-          "title": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址 / Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "title_zh": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址",
-          "title_en": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "title_original": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "summary": "Give your ChatGPT agent its own email address",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-09T10:31:35Z",
-          "updated_at": "2026-12-12T03:11:46Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
-          "title": "GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra",
-          "title_original": "GPT-6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T14:00:49.471000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "1af963dc8cbffa103713bae3882b9e9415e6f5f7",
-          "title": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址 / Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "title_zh": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址",
-          "title_en": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "title_original": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-          "summary": "Give your ChatGPT agent its own email address",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-09T10:31:35Z",
-          "updated_at": "2026-12-12T03:11:46Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
-          "title": "GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra",
-          "title_original": "GPT-6.3 Astra",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T14:00:49.471000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5427,
-      "importance": 0.5427,
-      "importance_score": 0.5427,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.7141,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T03:11:46Z",
-      "latest_at": "2026-12-12T14:00:49.471000Z",
-      "primary_item": {
-        "id": "1af963dc8cbffa103713bae3882b9e9415e6f5f7",
-        "title": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址 / Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-        "title_zh": "Dotmail by OpenAI — 为您的 ChatGPT 代理提供自己的电子邮件地址",
-        "title_en": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-        "title_original": "Dotmail by OpenAI — Give your ChatGPT agent its own email address",
-        "summary": "Give your ChatGPT agent its own email address",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
+        "scored_at": "2026-12-13T05:29:10.742919Z"
       }
     },
     {
@@ -1045,15 +1131,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5268,
-      "importance": 0.5268,
-      "importance_score": 0.5268,
+      "score": 0.5202,
+      "importance": 0.5202,
+      "importance_score": 0.5202,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8944,
+        "recency": 0.8577,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1078,125 +1164,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
-      }
-    },
-    {
-      "story_id": "story_c44923154451",
-      "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-      "url": "https://rdui.app",
-      "primary_url": "https://rdui.app",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "37b7037f793c95fd26a0b8394065baa9a1e902af",
-          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://rdui.app",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T03:38:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4ccf55cb14b1df8bde33e30389e9665480a007eb",
-          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50862399",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T03:38:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "37b7037f793c95fd26a0b8394065baa9a1e902af",
-          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://rdui.app",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T03:38:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4ccf55cb14b1df8bde33e30389e9665480a007eb",
-          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50862399",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T03:38:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4952,
-      "importance": 0.4952,
-      "importance_score": 0.4952,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7187,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T03:38:42Z",
-      "latest_at": "2026-12-12T03:38:42Z",
-      "primary_item": {
-        "id": "37b7037f793c95fd26a0b8394065baa9a1e902af",
-        "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-        "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
-        "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-        "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://rdui.app",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-13T02:34:48.601406Z"
+        "scored_at": "2026-12-13T05:29:10.742919Z"
       }
     }
   ]
