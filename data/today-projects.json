@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:32:37.053739Z",
+  "generated_at": "2026-12-13T11:27:11.077685Z",
   "date": "2026-12-13",
   "total_items": 4,
   "items": [
@@ -15,7 +15,35 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-13T08:28:59.253244Z"
+      "observed_at": "2026-12-13T11:23:30.100231Z"
+    },
+    {
+      "id": "project_eb66c34e41d9",
+      "project_name": "Gemini Transcribe 1 & Live 1",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "summary": "Google's speech-to-text for live calls and long recordings",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「Google's speech-to-text for live calls and long recordings」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Google's speech-to-text for live calls and long recordings\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-10T17:12:43Z",
+      "updated_at": "2026-12-13T11:26:20Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-13T11:27:02.675220Z"
+    },
+    {
+      "id": "project_dbd5adafc407",
+      "project_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "ponytail让AI代理像最懒的资深开发者那样思考，信奉最好的代码是没写过的代码，适合想减少冗余实现的你打开体验。",
+      "recommend_reason_en": "DietrichGebert/ponytail makes your AI agent think like a lazy senior developer who values not writing code, so it is worth opening for a minimalist coding mindset.",
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-13T11:23:30.100231Z"
     },
     {
       "id": "project_51955a69b5a3",
@@ -27,37 +55,9 @@
       "recommend_reason_zh": "体验它主打的「Google's open health AI model that runs on a phone」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Google's open health AI model that runs on a phone\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-03T17:10:40Z",
-      "updated_at": "2026-12-13T08:28:37Z",
+      "updated_at": "2026-12-13T11:26:14Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-13T08:32:28.642870Z"
-    },
-    {
-      "id": "project_27841687e7bc",
-      "project_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "site_id": "github_trending",
-      "site_name": "GitHub Trending",
-      "recommend_reason_zh": "看看这个开源项目的「AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企…」能力，判断能否用到你手头的任务中。",
-      "recommend_reason_en": null,
-      "published_at": null,
-      "updated_at": null,
-      "recency_basis": null,
-      "observed_at": "2026-12-13T08:28:59.253244Z"
-    },
-    {
-      "id": "project_b88ba7f03f8c",
-      "project_name": "ArtifactKit",
-      "url": "https://www.producthunt.com/products/artifactkit",
-      "summary": "One home for the artifacts you make with any AI agent",
-      "site_id": "producthunt",
-      "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「One home for the artifacts you make with any AI agent」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"One home for the artifacts you make with any AI agent\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-04T11:51:13Z",
-      "updated_at": "2026-12-13T08:16:40Z",
-      "recency_basis": "updated_at",
-      "observed_at": "2026-12-13T08:32:28.642870Z"
+      "observed_at": "2026-12-13T11:27:02.675220Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 12,
-      "duration_ms": 988,
+      "duration_ms": 1060,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 49,
-      "duration_ms": 71,
+      "item_count": 50,
+      "duration_ms": 191,
       "error": null
     }
   ]
