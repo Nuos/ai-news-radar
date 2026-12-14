@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-14T09:35:41.152946Z",
+  "generated_at": "2026-12-14T11:30:03.582437Z",
   "date": "2026-12-14",
   "total_items": 4,
   "items": [
+    {
+      "id": "project_8898dc1fb352",
+      "project_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "用一段自己的素材试试 AI 视频剪辑，看看能否减少手工操作。",
+      "recommend_reason_en": "Try its AI video editing on your own footage and see whether it cuts down manual work.",
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-14T11:26:18.009119Z"
+    },
+    {
+      "id": "project_c5efc0d92ffd",
+      "project_name": "Voyager",
+      "url": "https://www.producthunt.com/products/voyager-8",
+      "summary": "The AI studio for video, animation, music and 3D",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「The AI studio for video, animation, music and 3D」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"The AI studio for video, animation, music and 3D\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T17:21:52Z",
+      "updated_at": "2026-12-14T11:29:20Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-14T11:29:51.542430Z"
+    },
     {
       "id": "project_c4764ac37ccd",
       "project_name": "mksglu/context-mode",
@@ -15,49 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-14T09:31:54.009112Z"
+      "observed_at": "2026-12-14T11:26:18.009119Z"
     },
     {
-      "id": "project_a8b8cefd0517",
-      "project_name": "Doc2Doodle",
-      "url": "https://www.producthunt.com/products/doc2doodle",
-      "summary": "Turn any document into an AI explainer video in minutes",
+      "id": "project_c53eefc3e68c",
+      "project_name": "Oey! by VoiceTaking",
+      "url": "https://www.producthunt.com/products/voicetaking",
+      "summary": "Meeting notes with AI buddies, plus a one-line journal",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Turn any document into an AI explainer video in minutes」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Turn any document into an AI explainer video in minutes\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-12T09:11:08Z",
-      "updated_at": "2026-12-14T09:35:00Z",
+      "recommend_reason_zh": "体验它主打的「Meeting notes with AI buddies, plus a one-line journal」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Meeting notes with AI buddies, plus a one-line journal\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-13T03:45:22Z",
+      "updated_at": "2026-12-14T11:29:39Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-14T09:35:30.852477Z"
-    },
-    {
-      "id": "project_dbd5adafc407",
-      "project_name": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "site_id": "github_trending",
-      "site_name": "GitHub Trending",
-      "recommend_reason_zh": "ponytail让AI代理像最懒的资深开发者那样思考，信奉最好的代码是没写过的代码，适合想减少冗余实现的你打开体验。",
-      "recommend_reason_en": "DietrichGebert/ponytail makes your AI agent think like a lazy senior developer who values not writing code, so it is worth opening for a minimalist coding mindset.",
-      "published_at": null,
-      "updated_at": null,
-      "recency_basis": null,
-      "observed_at": "2026-12-14T09:31:54.009112Z"
-    },
-    {
-      "id": "project_7d784ed8cba0",
-      "project_name": "CodeRabbit v2 Review Harness",
-      "url": "https://www.producthunt.com/products/coderabbit",
-      "summary": "Pay-per-review AI code checks with deeper codebase tracing",
-      "site_id": "producthunt",
-      "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Pay-per-review AI code checks with deeper codebase tracing」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Pay-per-review AI code checks with deeper codebase tracing\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-08T15:29:23Z",
-      "updated_at": "2026-12-14T09:30:37Z",
-      "recency_basis": "updated_at",
-      "observed_at": "2026-12-14T09:35:30.852477Z"
+      "observed_at": "2026-12-14T11:29:51.542430Z"
     }
   ],
   "sources": [
@@ -65,8 +65,8 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 12,
-      "duration_ms": 300,
+      "item_count": 13,
+      "duration_ms": 1273,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 171,
+      "duration_ms": 96,
       "error": null
     }
   ]
