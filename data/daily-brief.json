@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:24:29.547863Z",
+  "generated_at": "2026-12-15T01:28:28.406581Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8885,
-      "importance": 0.8885,
-      "importance_score": 0.8885,
+      "score": 0.8836,
+      "importance": 0.8836,
+      "importance_score": 0.8836,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9249,
+        "recency": 0.8977,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,7 +154,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -206,15 +206,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8559,
-      "importance": 0.8559,
-      "importance_score": 0.8559,
+      "score": 0.8508,
+      "importance": 0.8508,
+      "importance_score": 0.8508,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9775,
+        "recency": 0.9487,
         "story_heat": 0.0
       },
       "category": "official",
@@ -241,7 +241,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -293,15 +293,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8358,
-      "importance": 0.8358,
-      "importance_score": 0.8358,
+      "score": 0.8307,
+      "importance": 0.8307,
+      "importance_score": 0.8307,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9544,
+        "recency": 0.9264,
         "story_heat": 0.0
       },
       "category": "official",
@@ -328,94 +328,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
-      }
-    },
-    {
-      "story_id": "story_4682101ef5bf",
-      "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "2b888eba37149995506846392b5fa23e0076d267",
-          "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-          "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-          "title_en": "Skydive in the ChatGPT desktop app for Mac",
-          "title_original": "Skydive in the ChatGPT desktop app for Mac",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "2b888eba37149995506846392b5fa23e0076d267",
-          "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-          "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-          "title_en": "Skydive in the ChatGPT desktop app for Mac",
-          "title_original": "Skydive in the ChatGPT desktop app for Mac",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8184,
-      "importance": 0.8184,
-      "importance_score": 0.8184,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.7132,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
-      "primary_item": {
-        "id": "2b888eba37149995506846392b5fa23e0076d267",
-        "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-        "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-        "title_en": "Skydive in the ChatGPT desktop app for Mac",
-        "title_original": "Skydive in the ChatGPT desktop app for Mac",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -467,15 +380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8434,
-      "importance": 0.8434,
-      "importance_score": 0.8434,
+      "score": 0.8383,
+      "importance": 0.8383,
+      "importance_score": 0.8383,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.952,
+        "recency": 0.924,
         "story_heat": 0.0
       },
       "category": "official",
@@ -502,7 +415,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -554,15 +467,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8314,
-      "importance": 0.8314,
-      "importance_score": 0.8314,
+      "score": 0.8265,
+      "importance": 0.8265,
+      "importance_score": 0.8265,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9301,
+        "recency": 0.9027,
         "story_heat": 0.0
       },
       "category": "official",
@@ -589,94 +502,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
-      }
-    },
-    {
-      "story_id": "story_efc6b6dd5e58",
-      "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-          "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-          "title_zh": "聊天和工作现在集中在一处",
-          "title_en": "Chat and Work are now in one place",
-          "title_original": "Chat and Work are now in one place",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-          "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-          "title_zh": "聊天和工作现在集中在一处",
-          "title_en": "Chat and Work are now in one place",
-          "title_original": "Chat and Work are now in one place",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8144,
-      "importance": 0.8144,
-      "importance_score": 0.8144,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7132,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
-      "primary_item": {
-        "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-        "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-        "title_zh": "聊天和工作现在集中在一处",
-        "title_en": "Chat and Work are now in one place",
-        "title_original": "Chat and Work are now in one place",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -728,15 +554,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8385,
-      "importance": 0.8385,
-      "importance_score": 0.8385,
+      "score": 0.8336,
+      "importance": 0.8336,
+      "importance_score": 0.8336,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9249,
+        "recency": 0.8977,
         "story_heat": 0.0
       },
       "category": "official",
@@ -763,30 +589,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
-      "story_id": "story_2d13bad573f4",
-      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-      "url": "https://www.aibase.com/news/32886",
-      "primary_url": "https://www.aibase.com/news/32886",
+      "story_id": "story_6a64ff5acd1d",
+      "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+      "url": "https://www.aibase.com/news/32893",
+      "primary_url": "https://www.aibase.com/news/32893",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
           "title_en": null,
-          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32886",
+          "url": "https://www.aibase.com/news/32893",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T09:31:54.009112Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -797,50 +623,51 @@
       ],
       "items": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
           "title_en": null,
-          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32886",
+          "url": "https://www.aibase.com/news/32893",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T09:31:54.009112Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7349,
-      "importance": 0.7349,
-      "importance_score": 0.7349,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8184,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T09:31:54.009112Z",
-      "latest_at": "2026-12-14T09:31:54.009112Z",
+      "earliest_at": "2026-12-15T01:28:28.406581Z",
+      "latest_at": "2026-12-15T01:28:28.406581Z",
       "primary_item": {
-        "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-        "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-        "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+        "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
         "title_en": null,
-        "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32886",
+        "url": "https://www.aibase.com/news/32893",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -848,7 +675,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
+      }
+    },
+    {
+      "story_id": "story_49f1afbe05e1",
+      "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+      "url": "https://www.aibase.com/news/32894",
+      "primary_url": "https://www.aibase.com/news/32894",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6570f808726fbff00cf123548e4378a837c075d0",
+          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_en": null,
+          "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32894",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:28:28.406581Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6570f808726fbff00cf123548e4378a837c075d0",
+          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_en": null,
+          "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32894",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:28:28.406581Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T01:28:28.406581Z",
+      "latest_at": "2026-12-15T01:28:28.406581Z",
+      "primary_item": {
+        "id": "6570f808726fbff00cf123548e4378a837c075d0",
+        "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "title_en": null,
+        "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32894",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -900,15 +813,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8247,
-      "importance": 0.8247,
-      "importance_score": 0.8247,
+      "score": 0.8202,
+      "importance": 0.8202,
+      "importance_score": 0.8202,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8481,
+        "recency": 0.8232,
         "story_heat": 0.0
       },
       "category": "official",
@@ -935,30 +848,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
-      "story_id": "story_90e3aaac201d",
-      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-      "url": "https://www.aibase.com/news/32885",
-      "primary_url": "https://www.aibase.com/news/32885",
+      "story_id": "story_4b8243f9607c",
+      "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+      "url": "https://www.aibase.com/news/32889",
+      "primary_url": "https://www.aibase.com/news/32889",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+          "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+          "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "title_en": null,
-          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32885",
+          "url": "https://www.aibase.com/news/32889",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T09:31:54.009112Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -969,168 +882,82 @@
       ],
       "items": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+          "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+          "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "title_en": null,
-          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32885",
+          "url": "https://www.aibase.com/news/32889",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T09:31:54.009112Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7349,
-      "importance": 0.7349,
-      "importance_score": 0.7349,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8184,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-14T09:31:54.009112Z",
-      "latest_at": "2026-12-14T09:31:54.009112Z",
-      "primary_item": {
-        "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-        "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "title_en": null,
-        "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32885",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
-      }
-    },
-    {
-      "story_id": "story_d97581ab6fb3",
-      "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "primary_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "62a24274a19a59b6e443880c17d053146c69123f",
-          "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-          "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "62a24274a19a59b6e443880c17d053146c69123f",
-          "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-          "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8084,
-      "importance": 0.8084,
-      "importance_score": 0.8084,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7132,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
+      "earliest_at": "2026-12-15T01:28:28.406581Z",
+      "latest_at": "2026-12-15T01:28:28.406581Z",
       "primary_item": {
-        "id": "62a24274a19a59b6e443880c17d053146c69123f",
-        "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-        "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-        "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+        "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+        "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+        "title_en": null,
+        "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/32889",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
-      "story_id": "story_03af7810b76d",
-      "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-      "url": "https://www.aibase.com/news/32883",
-      "primary_url": "https://www.aibase.com/news/32883",
+      "story_id": "story_86f25b3d10a3",
+      "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+      "url": "https://www.aibase.com/news/32890",
+      "primary_url": "https://www.aibase.com/news/32890",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "id": "c9f885c60702421cf273281098f593489d0e1524",
+          "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "title_en": null,
-          "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32883",
+          "url": "https://www.aibase.com/news/32890",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:32:23.666607Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1141,50 +968,51 @@
       ],
       "items": [
         {
-          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "id": "c9f885c60702421cf273281098f593489d0e1524",
+          "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "title_en": null,
-          "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32883",
+          "url": "https://www.aibase.com/news/32890",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:32:23.666607Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8068,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T08:32:23.666607Z",
-      "latest_at": "2026-12-14T08:32:23.666607Z",
+      "earliest_at": "2026-12-15T01:28:28.406581Z",
+      "latest_at": "2026-12-15T01:28:28.406581Z",
       "primary_item": {
-        "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-        "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-        "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "id": "c9f885c60702421cf273281098f593489d0e1524",
+        "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+        "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
         "title_en": null,
-        "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32883",
+        "url": "https://www.aibase.com/news/32890",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1192,30 +1020,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
-      "story_id": "story_223fe231049e",
-      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-      "url": "https://www.aibase.com/news/32882",
-      "primary_url": "https://www.aibase.com/news/32882",
+      "story_id": "story_4ef1369cf5ff",
+      "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+      "url": "https://www.aibase.com/news/32891",
+      "primary_url": "https://www.aibase.com/news/32891",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-          "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+          "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
           "title_en": null,
-          "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32882",
+          "url": "https://www.aibase.com/news/32891",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:32:23.666607Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1226,50 +1054,51 @@
       ],
       "items": [
         {
-          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-          "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+          "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
           "title_en": null,
-          "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32882",
+          "url": "https://www.aibase.com/news/32891",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:32:23.666607Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7328,
-      "importance": 0.7328,
-      "importance_score": 0.7328,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8068,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T08:32:23.666607Z",
-      "latest_at": "2026-12-14T08:32:23.666607Z",
+      "earliest_at": "2026-12-15T01:28:28.406581Z",
+      "latest_at": "2026-12-15T01:28:28.406581Z",
       "primary_item": {
-        "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-        "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-        "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+        "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+        "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
         "title_en": null,
-        "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32882",
+        "url": "https://www.aibase.com/news/32891",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1277,30 +1106,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
-      "story_id": "story_ac3dfe6657f3",
-      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-      "url": "https://www.aibase.com/news/32881",
-      "primary_url": "https://www.aibase.com/news/32881",
+      "story_id": "story_951689421925",
+      "title": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+      "url": "https://www.aibase.com/news/32888",
+      "primary_url": "https://www.aibase.com/news/32888",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "id": "a5820cf71ec1046b39a8da562b688fc570dbe4f3",
+          "title": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+          "title_zh": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
           "title_en": null,
-          "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_original": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32881",
+          "url": "https://www.aibase.com/news/32888",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T07:38:17.848200Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1311,50 +1140,51 @@
       ],
       "items": [
         {
-          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "id": "a5820cf71ec1046b39a8da562b688fc570dbe4f3",
+          "title": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+          "title_zh": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
           "title_en": null,
-          "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_original": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32881",
+          "url": "https://www.aibase.com/news/32888",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T07:38:17.848200Z",
+          "published_at": "2026-12-15T01:28:28.406581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7309,
-      "importance": 0.7309,
-      "importance_score": 0.7309,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7963,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T07:38:17.848200Z",
-      "latest_at": "2026-12-14T07:38:17.848200Z",
+      "earliest_at": "2026-12-15T01:28:28.406581Z",
+      "latest_at": "2026-12-15T01:28:28.406581Z",
       "primary_item": {
-        "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-        "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-        "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "id": "a5820cf71ec1046b39a8da562b688fc570dbe4f3",
+        "title": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
+        "title_zh": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
         "title_en": null,
-        "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "title_original": "微软医疗 AI 语音模型交出亮眼成绩单：成本暴降 83%、术语准度飙升 20%",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32881",
+        "url": "https://www.aibase.com/news/32888",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1362,7 +1192,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
+      }
+    },
+    {
+      "story_id": "story_44d04339125a",
+      "title": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+      "url": "https://www.aibase.com/news/32892",
+      "primary_url": "https://www.aibase.com/news/32892",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "4688882e6700464c2472ef77ba32489be6f7fd6e",
+          "title": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "title_zh": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "title_en": null,
+          "title_original": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32892",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:28:28.406581Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "4688882e6700464c2472ef77ba32489be6f7fd6e",
+          "title": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "title_zh": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "title_en": null,
+          "title_original": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32892",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:28:28.406581Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T01:28:28.406581Z",
+      "latest_at": "2026-12-15T01:28:28.406581Z",
+      "primary_item": {
+        "id": "4688882e6700464c2472ef77ba32489be6f7fd6e",
+        "title": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+        "title_zh": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+        "title_en": null,
+        "title_original": "资金已备至2030年，甲骨文用6380亿美元RPO回应AI泡沫质疑",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32892",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -1447,15 +1363,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5891,
-      "importance": 0.5891,
-      "importance_score": 0.5891,
+      "score": 0.5839,
+      "importance": 0.5839,
+      "importance_score": 0.5839,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9715,
+        "recency": 0.9429,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1480,92 +1396,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
-      }
-    },
-    {
-      "story_id": "story_0892fe5d1bf0",
-      "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-      "url": "https://www.aibase.com/news/32878",
-      "primary_url": "https://www.aibase.com/news/32878",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "title_en": null,
-          "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32878",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T06:49:04.434774Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "title_en": null,
-          "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32878",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T06:49:04.434774Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7293,
-      "importance": 0.7293,
-      "importance_score": 0.7293,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.787,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-14T06:49:04.434774Z",
-      "latest_at": "2026-12-14T06:49:04.434774Z",
-      "primary_item": {
-        "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-        "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-        "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-        "title_en": null,
-        "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32878",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -1650,15 +1481,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5656,
-      "importance": 0.5656,
-      "importance_score": 0.5656,
+      "score": 0.5612,
+      "importance": 0.5612,
+      "importance_score": 0.5612,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8413,
+        "recency": 0.8165,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1683,7 +1514,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
+      }
+    },
+    {
+      "story_id": "story_7400d0957953",
+      "title": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+      "url": "https://www.aibase.com/news/32887",
+      "primary_url": "https://www.aibase.com/news/32887",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a5abc40a892031bd1b0b0560b3dff68f6e1e4844",
+          "title": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "title_zh": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "title_en": null,
+          "title_original": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32887",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:28:28.406581Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a5abc40a892031bd1b0b0560b3dff68f6e1e4844",
+          "title": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "title_zh": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "title_en": null,
+          "title_original": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32887",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T01:28:28.406581Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T01:28:28.406581Z",
+      "latest_at": "2026-12-15T01:28:28.406581Z",
+      "primary_item": {
+        "id": "a5abc40a892031bd1b0b0560b3dff68f6e1e4844",
+        "title": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+        "title_zh": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+        "title_en": null,
+        "title_original": "韩国“全民 AI”今日上线：主打本土自研与免费开放，性能号称达付费 AI 九成",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32887",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -1801,15 +1718,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5598,
-      "importance": 0.5598,
-      "importance_score": 0.5598,
+      "score": 0.5548,
+      "importance": 0.5548,
+      "importance_score": 0.5548,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.939,
+        "recency": 0.9114,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1834,7 +1751,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     },
     {
@@ -1985,15 +1902,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5515,
-      "importance": 0.5515,
-      "importance_score": 0.5515,
+      "score": 0.5475,
+      "importance": 0.5475,
+      "importance_score": 0.5475,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.754,
+        "recency": 0.7319,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -2018,7 +1935,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:28:23.389438Z"
+        "scored_at": "2026-12-15T01:32:21.375442Z"
+      }
+    },
+    {
+      "story_id": "story_431e290f9d37",
+      "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "primary_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "55ecee986e1be5597809c96ba8752df4e60efe00",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+          "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:41:50Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ce2856cda178255b333efa8e4b5eec5b31811e99",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+          "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50899404",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T00:41:50Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "55ecee986e1be5597809c96ba8752df4e60efe00",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+          "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:41:50Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ce2856cda178255b333efa8e4b5eec5b31811e99",
+          "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+          "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50899404",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T00:41:50Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5438,
+      "importance": 0.5438,
+      "importance_score": 0.5438,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9888,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T00:41:50Z",
+      "latest_at": "2026-12-15T00:41:50Z",
+      "primary_item": {
+        "id": "55ecee986e1be5597809c96ba8752df4e60efe00",
+        "title": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽 / GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+        "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "title_original": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T01:32:21.375442Z"
       }
     }
   ]
