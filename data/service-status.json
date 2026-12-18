@@ -1,18 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T02:24:24.645568Z",
+  "generated_at": "2026-12-18T03:22:40.372302Z",
   "ok": true,
-  "active_count": 1,
+  "active_count": 2,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 1
+      "active_count": 2
     }
   ],
   "incidents": [
+    {
+      "id": "01MA3JF2R6SXKN7GE5E1319J6Q",
+      "provider": "OpenAI",
+      "title": "Elevated errors with ChatGPT Work conversations",
+      "title_zh": "Elevated errors with ChatGPT Work conversations",
+      "status": "identified",
+      "impact": "none",
+      "started_at": "2026-12-18T03:17:25Z",
+      "updated_at": "2026-12-18T03:17:25Z",
+      "message": "We identified an issue that caused some users to experience errors or timeouts during ChatGPT Work conversations.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q"
+    },
     {
       "id": "01MA37A2APHTRAC9CNQQN6MNJP",
       "provider": "OpenAI",
