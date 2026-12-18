@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-18T17:21:20.459254Z",
+  "generated_at": "2026-12-18T21:21:26.695004Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 21,
+  "total_events": 18,
   "events": [
-    {
-      "story_id": "story_28786d7ab2bd",
-      "item_id": "fc5a1f6c240613700e4745a71d8860aa3ea2bd72",
-      "merged_into": "story_28786d7ab2bd",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_d2b5ac25c3c9",
-      "item_id": "8843e02169952c99bab7a22fd51bb6f0d6f631bf",
-      "merged_into": "story_d2b5ac25c3c9",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
     {
       "story_id": "story_c86d38324a2b",
       "item_id": "52f740c4a1d478b6a7c84acb92c761758a479f65",
@@ -39,23 +25,9 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_a7e9985aacbd",
-      "item_id": "55f3ee6de68d3728c5063241caffc58b2e804ec3",
-      "merged_into": "story_a7e9985aacbd",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_a7e9985aacbd",
+      "story_id": "story_0870e044abbf",
       "item_id": "210193bd5e15a4535ca1215180e7301c094bda99",
-      "merged_into": "story_a7e9985aacbd",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_a7e9985aacbd",
-      "item_id": "da5466ec1cf35c3c8753b71be2a5380223e6b015",
-      "merged_into": "story_a7e9985aacbd",
+      "merged_into": "story_0870e044abbf",
       "reason": "canonical_url",
       "similarity": 1.0
     },
@@ -64,13 +36,6 @@
       "item_id": "29bea83d98f3d0d42c10f1ee2f24d28ebce4e66a",
       "merged_into": "story_9e3e8a103f4a",
       "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_a791497bf046",
-      "item_id": "1c6b08c49e19862109f9aaa45bc9542b5ec58f75",
-      "merged_into": "story_a791497bf046",
-      "reason": "canonical_url",
       "similarity": 1.0
     },
     {
@@ -85,13 +50,6 @@
       "item_id": "5fd10b43ed76cabb2fa70dcba622032aa7f44b86",
       "merged_into": "story_f0d1f789f852",
       "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_a791497bf046",
-      "item_id": "7f979d1c6466a83e76a5f89a6e28ed74a73e2085",
-      "merged_into": "story_a791497bf046",
-      "reason": "canonical_url",
       "similarity": 1.0
     },
     {
@@ -130,6 +88,13 @@
       "similarity": 1.0
     },
     {
+      "story_id": "story_9081cc1821e9",
+      "item_id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
+      "merged_into": "story_9081cc1821e9",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
       "story_id": "story_72733d8622e7",
       "item_id": "2e816d5dcb376b5d91e73cb54351f4d94e5473f0",
       "merged_into": "story_72733d8622e7",
@@ -137,16 +102,30 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_c46bb8900659",
-      "item_id": "c00e5251ac1aa8e938e3dc22d0528ed560ebc5d7",
-      "merged_into": "story_c46bb8900659",
+      "story_id": "story_b576b8f6f237",
+      "item_id": "0b3416a6598103c24b5e4fa97f88b42899ec5394",
+      "merged_into": "story_b576b8f6f237",
       "reason": "canonical_url",
       "similarity": 1.0
     },
     {
-      "story_id": "story_b576b8f6f237",
-      "item_id": "0b3416a6598103c24b5e4fa97f88b42899ec5394",
-      "merged_into": "story_b576b8f6f237",
+      "story_id": "story_e41b6b37f239",
+      "item_id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
+      "merged_into": "story_e41b6b37f239",
+      "reason": "title_similarity",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_6d115f6cdfc1",
+      "item_id": "79195d49109f78fb22ddad92aa6d84362084185c",
+      "merged_into": "story_6d115f6cdfc1",
+      "reason": "title_similarity",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_c46bb8900659",
+      "item_id": "c00e5251ac1aa8e938e3dc22d0528ed560ebc5d7",
+      "merged_into": "story_c46bb8900659",
       "reason": "canonical_url",
       "similarity": 1.0
     }
