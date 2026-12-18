@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-18T11:21:48.258415Z",
+  "generated_at": "2026-12-18T14:22:25.080694Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_185e99471056",
+      "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
+          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
+          "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+          "title_en": "Separate policy for Copilot in GitHub Mobile",
+          "title_original": "Separate policy for Copilot in GitHub Mobile",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T13:32:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
+          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
+          "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+          "title_en": "Separate policy for Copilot in GitHub Mobile",
+          "title_original": "Separate policy for Copilot in GitHub Mobile",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T13:32:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8499,
+      "importance": 0.8499,
+      "importance_score": 0.8499,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9881,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T13:32:36Z",
+      "latest_at": "2026-12-18T13:32:36Z",
+      "primary_item": {
+        "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
+        "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
+        "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
+        "title_en": "Separate policy for Copilot in GitHub Mobile",
+        "title_original": "Separate policy for Copilot in GitHub Mobile",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-18T14:26:26.327924Z"
+      }
+    },
     {
       "story_id": "story_d7fd1369124f",
       "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -52,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8522,
-      "importance": 0.8522,
-      "importance_score": 0.8522,
+      "score": 0.8452,
+      "importance": 0.8452,
+      "importance_score": 0.8452,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.9123,
+        "recency": 0.8734,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,94 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
-      }
-    },
-    {
-      "story_id": "story_7ae9faac1bb6",
-      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
-          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-          "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
-          "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
-          "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:58:37Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
-          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-          "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
-          "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
-          "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:58:37Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8269,
-      "importance": 0.8269,
-      "importance_score": 0.8269,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8607,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T00:58:37Z",
-      "latest_at": "2026-12-18T00:58:37Z",
-      "primary_item": {
-        "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
-        "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
-        "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
-        "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
-        "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8238,
-      "importance": 0.8238,
-      "importance_score": 0.8238,
+      "score": 0.8174,
+      "importance": 0.8174,
+      "importance_score": 0.8174,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8434,
+        "recency": 0.8075,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
+      }
+    },
+    {
+      "story_id": "story_77543f6498a1",
+      "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "primary_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "bb3b81fc8878408953a227409becb506ded315a0",
+          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
+          "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+          "title_en": "AI Scan adds alerts for weak and classical cryptography",
+          "title_original": "AI Scan adds alerts for weak and classical cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T13:37:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "bb3b81fc8878408953a227409becb506ded315a0",
+          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
+          "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+          "title_en": "AI Scan adds alerts for weak and classical cryptography",
+          "title_original": "AI Scan adds alerts for weak and classical cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T13:37:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8421,
+      "importance": 0.8421,
+      "importance_score": 0.8421,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9892,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T13:37:18Z",
+      "latest_at": "2026-12-18T13:37:18Z",
+      "primary_item": {
+        "id": "bb3b81fc8878408953a227409becb506ded315a0",
+        "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
+        "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
+        "title_en": "AI Scan adds alerts for weak and classical cryptography",
+        "title_original": "AI Scan adds alerts for weak and classical cryptography",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -313,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8101,
-      "importance": 0.8101,
-      "importance_score": 0.8101,
+      "score": 0.8042,
+      "importance": 0.8042,
+      "importance_score": 0.8042,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7671,
+        "recency": 0.7344,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +435,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
+      }
+    },
+    {
+      "story_id": "story_12ef49769c18",
+      "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "primary_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
+          "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "title_zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码",
+          "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "title_original": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
+          "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "title_zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码",
+          "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "title_original": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8263,
+      "importance": 0.8263,
+      "importance_score": 0.8263,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8126,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:00:00Z",
+      "latest_at": "2026-12-18T00:00:00Z",
+      "primary_item": {
+        "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
+        "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "title_zh": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码",
+        "title_en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "title_original": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -400,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8021,
-      "importance": 0.8021,
-      "importance_score": 0.8021,
+      "score": 0.7962,
+      "importance": 0.7962,
+      "importance_score": 0.7962,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7671,
+        "recency": 0.7344,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,7 +609,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -487,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.831,
-      "importance": 0.831,
-      "importance_score": 0.831,
+      "score": 0.8249,
+      "importance": 0.8249,
+      "importance_score": 0.8249,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.7942,
+        "recency": 0.7604,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,30 +696,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
-      "story_id": "story_1bf3282ff6c9",
-      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "story_id": "story_7ae9faac1bb6",
+      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
-          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
-          "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
-          "title_en": "GitHub Copilot app versions now available in the usage metrics API",
-          "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+          "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+          "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
+          "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-18T00:46:43Z",
+          "published_at": "2026-12-18T00:58:37Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -556,33 +730,33 @@
       ],
       "items": [
         {
-          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
-          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
-          "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
-          "title_en": "GitHub Copilot app versions now available in the usage metrics API",
-          "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+          "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+          "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
+          "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-18T00:46:43Z",
+          "published_at": "2026-12-18T00:58:37Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8265,
-      "importance": 0.8265,
-      "importance_score": 0.8265,
+      "score": 0.8203,
+      "importance": 0.8203,
+      "importance_score": 0.8203,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8583,
+        "recency": 0.8241,
         "story_heat": 0.0
       },
       "category": "official",
@@ -591,17 +765,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-18T00:46:43Z",
-      "latest_at": "2026-12-18T00:46:43Z",
+      "earliest_at": "2026-12-18T00:58:37Z",
+      "latest_at": "2026-12-18T00:58:37Z",
       "primary_item": {
-        "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
-        "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
-        "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
-        "title_en": "GitHub Copilot app versions now available in the usage metrics API",
-        "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+        "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+        "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+        "title_zh": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+        "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
+        "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+        "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -609,181 +783,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
-      }
-    },
-    {
-      "story_id": "story_397d1b11bc2b",
-      "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8302,
-      "importance": 0.8302,
-      "importance_score": 0.8302,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8347,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T22:51:03Z",
-      "latest_at": "2026-12-17T22:51:03Z",
-      "primary_item": {
-        "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-        "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-        "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
-      }
-    },
-    {
-      "story_id": "story_dd39ce7dde47",
-      "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "45767615b3c7134359bdba389bedb14324303132",
-          "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
-          "title_zh": "2026 年艺术家教给我们哪些创意工具",
-          "title_en": "What artists taught us about creative tools in 2026",
-          "title_original": "What artists taught us about creative tools in 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "45767615b3c7134359bdba389bedb14324303132",
-          "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
-          "title_zh": "2026 年艺术家教给我们哪些创意工具",
-          "title_en": "What artists taught us about creative tools in 2026",
-          "title_original": "What artists taught us about creative tools in 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7962,
-      "importance": 0.7962,
-      "importance_score": 0.7962,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7345,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T14:00:00Z",
-      "latest_at": "2026-12-17T14:00:00Z",
-      "primary_item": {
-        "id": "45767615b3c7134359bdba389bedb14324303132",
-        "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
-        "title_zh": "2026 年艺术家教给我们哪些创意工具",
-        "title_en": "What artists taught us about creative tools in 2026",
-        "title_original": "What artists taught us about creative tools in 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -835,15 +835,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
+      "score": 0.7551,
+      "importance": 0.7551,
+      "importance_score": 0.7551,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9717,
+        "recency": 0.9304,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -869,30 +869,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
-      "story_id": "story_f2227a9044d3",
-      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "story_id": "story_397d1b11bc2b",
+      "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
+          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T22:51:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
+          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T22:51:03Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8239,
+      "importance": 0.8239,
+      "importance_score": 0.8239,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7992,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T22:51:03Z",
+      "latest_at": "2026-12-17T22:51:03Z",
+      "primary_item": {
+        "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+        "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
+        "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-18T14:26:26.327924Z"
+      }
+    },
+    {
+      "story_id": "story_1bf3282ff6c9",
+      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
-          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
-          "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
-          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
-          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+          "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
+          "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+          "title_original": "GitHub Copilot app versions now available in the usage metrics API",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T21:38:38Z",
+          "published_at": "2026-12-18T00:46:43Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -903,33 +990,33 @@
       ],
       "items": [
         {
-          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
-          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
-          "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
-          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
-          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+          "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
+          "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+          "title_original": "GitHub Copilot app versions now available in the usage metrics API",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T21:38:38Z",
+          "published_at": "2026-12-18T00:46:43Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8196,
-      "importance": 0.8196,
-      "importance_score": 0.8196,
+      "score": 0.8199,
+      "importance": 0.8199,
+      "importance_score": 0.8199,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8203,
+        "recency": 0.8217,
         "story_heat": 0.0
       },
       "category": "official",
@@ -938,17 +1025,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T21:38:38Z",
-      "latest_at": "2026-12-17T21:38:38Z",
+      "earliest_at": "2026-12-18T00:46:43Z",
+      "latest_at": "2026-12-18T00:46:43Z",
       "primary_item": {
-        "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
-        "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
-        "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
-        "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
-        "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
+        "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+        "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+        "title_zh": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
+        "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+        "title_original": "GitHub Copilot app versions now available in the usage metrics API",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+        "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -956,7 +1043,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -1008,15 +1095,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
+      "score": 0.7551,
+      "importance": 0.7551,
+      "importance_score": 0.7551,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9717,
+        "recency": 0.9304,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1042,181 +1129,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
-      }
-    },
-    {
-      "story_id": "story_d3933bba18d0",
-      "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "primary_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
-          "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "title_zh": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
-          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T17:52:43Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
-          "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "title_zh": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
-          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T17:52:43Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8198,
-      "importance": 0.8198,
-      "importance_score": 0.8198,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7769,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T17:52:43Z",
-      "latest_at": "2026-12-17T17:52:43Z",
-      "primary_item": {
-        "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
-        "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "title_zh": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
-        "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
-      }
-    },
-    {
-      "story_id": "story_214b1e9ba7cf",
-      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "title_zh": "使用点文件在云中自定义 GitHub Copilot",
-          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T17:45:23Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "title_zh": "使用点文件在云中自定义 GitHub Copilot",
-          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T17:45:23Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8176,
-      "importance": 0.8176,
-      "importance_score": 0.8176,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.7755,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T17:45:23Z",
-      "latest_at": "2026-12-17T17:45:23Z",
-      "primary_item": {
-        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-        "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-        "title_zh": "使用点文件在云中自定义 GitHub Copilot",
-        "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-        "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -1268,15 +1181,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
+      "score": 0.7551,
+      "importance": 0.7551,
+      "importance_score": 0.7551,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9717,
+        "recency": 0.9304,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1302,30 +1215,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
-      "story_id": "story_c8477fc54656",
-      "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
-      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "story_id": "story_d3933bba18d0",
+      "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "primary_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
+          "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_zh": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
+          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:52:43Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
+          "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_zh": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
+          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:52:43Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8139,
+      "importance": 0.8139,
+      "importance_score": 0.8139,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7438,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T17:52:43Z",
+      "latest_at": "2026-12-17T17:52:43Z",
+      "primary_item": {
+        "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
+        "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "title_zh": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
+        "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-18T14:26:26.327924Z"
+      }
+    },
+    {
+      "story_id": "story_f2227a9044d3",
+      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
-          "title_zh": "重新运行检查并管理拉取请求中的评论",
-          "title_en": "Rerun checks and manage reviews from pull request Overview",
-          "title_original": "Rerun checks and manage reviews from pull request Overview",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+          "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
+          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T20:17:50Z",
+          "published_at": "2026-12-17T21:38:38Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1336,33 +1336,33 @@
       ],
       "items": [
         {
-          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
-          "title_zh": "重新运行检查并管理拉取请求中的评论",
-          "title_en": "Rerun checks and manage reviews from pull request Overview",
-          "title_original": "Rerun checks and manage reviews from pull request Overview",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+          "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
+          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T20:17:50Z",
+          "published_at": "2026-12-17T21:38:38Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8088,
-      "importance": 0.8088,
-      "importance_score": 0.8088,
+      "score": 0.8134,
+      "importance": 0.8134,
+      "importance_score": 0.8134,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8045,
+        "ai_relevance": 0.91,
+        "recency": 0.7854,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1371,17 +1371,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T20:17:50Z",
-      "latest_at": "2026-12-17T20:17:50Z",
+      "earliest_at": "2026-12-17T21:38:38Z",
+      "latest_at": "2026-12-17T21:38:38Z",
       "primary_item": {
-        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-        "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
-        "title_zh": "重新运行检查并管理拉取请求中的评论",
-        "title_en": "Rerun checks and manage reviews from pull request Overview",
-        "title_original": "Rerun checks and manage reviews from pull request Overview",
+        "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+        "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+        "title_zh": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
+        "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+        "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -1389,7 +1389,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -1441,15 +1441,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9579,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1475,30 +1475,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
-      "story_id": "story_1e65795ca4b3",
-      "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "story_id": "story_214b1e9ba7cf",
+      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-          "title_zh": "秘密风险评估现在显示企业公开泄密",
-          "title_en": "Secret risk assessments now show enterprise public leaks",
-          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "title_zh": "使用点文件在云中自定义 GitHub Copilot",
+          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:46:51Z",
+          "published_at": "2026-12-17T17:45:23Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1509,33 +1509,33 @@
       ],
       "items": [
         {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-          "title_zh": "秘密风险评估现在显示企业公开泄密",
-          "title_en": "Secret risk assessments now show enterprise public leaks",
-          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "title_zh": "使用点文件在云中自定义 GitHub Copilot",
+          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:46:51Z",
+          "published_at": "2026-12-17T17:45:23Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8016,
-      "importance": 0.8016,
-      "importance_score": 0.8016,
+      "score": 0.8117,
+      "importance": 0.8117,
+      "importance_score": 0.8117,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7646,
+        "ai_relevance": 0.94,
+        "recency": 0.7425,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1544,17 +1544,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T16:46:51Z",
-      "latest_at": "2026-12-17T16:46:51Z",
+      "earliest_at": "2026-12-17T17:45:23Z",
+      "latest_at": "2026-12-17T17:45:23Z",
       "primary_item": {
-        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-        "title": "秘密风险评估现在显示企业公开泄密 / Secret risk assessments now show enterprise public leaks",
-        "title_zh": "秘密风险评估现在显示企业公开泄密",
-        "title_en": "Secret risk assessments now show enterprise public leaks",
-        "title_original": "Secret risk assessments now show enterprise public leaks",
+        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+        "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+        "title_zh": "使用点文件在云中自定义 GitHub Copilot",
+        "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+        "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -1562,7 +1562,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
@@ -1614,15 +1614,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9579,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1648,30 +1648,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     },
     {
-      "story_id": "story_f9a38e10a1b1",
-      "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "story_id": "story_c8477fc54656",
+      "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-          "title_zh": "启用之前，GitHub 代码质量会检查计费",
-          "title_en": "GitHub Code Quality checks billing before you enable it",
-          "title_original": "GitHub Code Quality checks billing before you enable it",
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+          "title_zh": "重新运行检查并管理拉取请求中的评论",
+          "title_en": "Rerun checks and manage reviews from pull request Overview",
+          "title_original": "Rerun checks and manage reviews from pull request Overview",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:20:31Z",
+          "published_at": "2026-12-17T20:17:50Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1682,33 +1682,33 @@
       ],
       "items": [
         {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-          "title_zh": "启用之前，GitHub 代码质量会检查计费",
-          "title_en": "GitHub Code Quality checks billing before you enable it",
-          "title_original": "GitHub Code Quality checks billing before you enable it",
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+          "title_zh": "重新运行检查并管理拉取请求中的评论",
+          "title_en": "Rerun checks and manage reviews from pull request Overview",
+          "title_original": "Rerun checks and manage reviews from pull request Overview",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:20:31Z",
+          "published_at": "2026-12-17T20:17:50Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8008,
-      "importance": 0.8008,
-      "importance_score": 0.8008,
+      "score": 0.8026,
+      "importance": 0.8026,
+      "importance_score": 0.8026,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7598,
+        "recency": 0.7703,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1717,17 +1717,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T16:20:31Z",
-      "latest_at": "2026-12-17T16:20:31Z",
+      "earliest_at": "2026-12-17T20:17:50Z",
+      "latest_at": "2026-12-17T20:17:50Z",
       "primary_item": {
-        "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-        "title": "启用之前，GitHub 代码质量会检查计费 / GitHub Code Quality checks billing before you enable it",
-        "title_zh": "启用之前，GitHub 代码质量会检查计费",
-        "title_en": "GitHub Code Quality checks billing before you enable it",
-        "title_original": "GitHub Code Quality checks billing before you enable it",
+        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+        "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+        "title_zh": "重新运行检查并管理拉取请求中的评论",
+        "title_en": "Rerun checks and manage reviews from pull request Overview",
+        "title_original": "Rerun checks and manage reviews from pull request Overview",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -1735,7 +1735,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T11:25:47.784031Z"
+        "scored_at": "2026-12-18T14:26:26.327924Z"
       }
     }
   ]
