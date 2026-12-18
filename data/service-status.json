@@ -1,31 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T03:22:40.372302Z",
+  "generated_at": "2026-12-18T05:21:51.612917Z",
   "ok": true,
-  "active_count": 2,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 2
+      "active_count": 1
     }
   ],
   "incidents": [
-    {
-      "id": "01MA3JF2R6SXKN7GE5E1319J6Q",
-      "provider": "OpenAI",
-      "title": "Elevated errors with ChatGPT Work conversations",
-      "title_zh": "Elevated errors with ChatGPT Work conversations",
-      "status": "identified",
-      "impact": "none",
-      "started_at": "2026-12-18T03:17:25Z",
-      "updated_at": "2026-12-18T03:17:25Z",
-      "message": "We identified an issue that caused some users to experience errors or timeouts during ChatGPT Work conversations.",
-      "affected_components": [],
-      "url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q"
-    },
     {
       "id": "01MA37A2APHTRAC9CNQQN6MNJP",
       "provider": "OpenAI",
@@ -34,8 +21,8 @@
       "status": "monitoring",
       "impact": "none",
       "started_at": "2026-12-18T00:02:26Z",
-      "updated_at": "2026-12-18T02:16:33Z",
-      "message": "New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption. Response times may be longer than usual. We will provide further updates as more information becomes available.",
+      "updated_at": "2026-12-18T04:06:59Z",
+      "message": "New support requests continue to be processed. We are working to identify and recover requests affected by the earlier disruption. Some customers may experience longer response times than usual. We will provide further updates as our recovery efforts progress.",
       "affected_components": [],
       "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
     }
