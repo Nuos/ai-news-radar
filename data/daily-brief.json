@@ -1,45 +1,163 @@
 {
-  "generated_at": "2026-12-20T11:21:28.193942Z",
+  "generated_at": "2026-12-20T14:23:07.406784Z",
   "window_hours": 24,
-  "total_items": 12,
+  "total_items": 14,
   "items": [
     {
-      "story_id": "story_3414631f57bb",
-      "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "primary_url": "https://www.producthunt.com/products/deepseek",
+      "story_id": "story_b660647a339f",
+      "title": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "primary_url": "https://github.com/SnailSploit/Claude-Red",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "b525ad2928ef4acdf0e879411b54404dc99cb313",
+          "title": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "title_zh": null,
+          "title_en": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "title_original": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "70c1c8fea9408c3e66a33b3b82332d3d38ef00c5",
+          "title": "SnailSploit / Claude-雷德 / SnailSploit /      Claude-Red",
+          "title_zh": "SnailSploit / Claude-雷德",
+          "title_en": "SnailSploit /      Claude-Red",
+          "title_original": "SnailSploit /      Claude-Red",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T14:09:32.398000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "b525ad2928ef4acdf0e879411b54404dc99cb313",
+          "title": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "title_zh": null,
+          "title_en": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "title_original": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "70c1c8fea9408c3e66a33b3b82332d3d38ef00c5",
+          "title": "SnailSploit / Claude-雷德 / SnailSploit /      Claude-Red",
+          "title_zh": "SnailSploit / Claude-雷德",
+          "title_en": "SnailSploit /      Claude-Red",
+          "title_original": "SnailSploit /      Claude-Red",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T14:09:32.398000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T14:09:32.398000Z",
+      "latest_at": "2026-12-20T14:23:07.406784Z",
+      "primary_item": {
+        "id": "b525ad2928ef4acdf0e879411b54404dc99cb313",
+        "title": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "title_zh": null,
+        "title_en": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "title_original": "SnailSploit/Claude-Red — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/SnailSploit/Claude-Red",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_f47a7648848f",
+      "title": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
+      "url": "https://www.producthunt.com/products/morgen",
+      "primary_url": "https://www.producthunt.com/products/morgen",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
-          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
-          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "id": "8fccad9076ffc1c4dd33005af91a35fbddcbf0d5",
+          "title": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
+          "title_zh": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天",
+          "title_en": "Morgen MCP — Plan your day by asking Claude or ChatGPT",
+          "title_original": "Morgen MCP — Plan your day by asking Claude or ChatGPT",
+          "summary": "Plan your day by asking Claude or ChatGPT",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/deepseek",
+          "url": "https://www.producthunt.com/products/morgen",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-14T12:34:12Z",
-          "updated_at": "2026-12-20T10:45:29Z",
+          "published_at": "2026-12-10T09:50:29Z",
+          "updated_at": "2026-12-20T14:19:15Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
-          "title": "DeepSeek-V4.1-Flash-1214",
+          "id": "7c97b8ec7a5c11aa868acb0bb9c4348ced58b07e",
+          "title": "Morgen MCP",
           "title_zh": null,
-          "title_en": "DeepSeek-V4.1-Flash-1214",
-          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "title_en": "Morgen MCP",
+          "title_original": "Morgen MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/deepseek",
+          "url": "https://www.producthunt.com/products/morgen",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-19T14:24:49.622000Z",
+          "published_at": "2026-12-20T14:07:09.976000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -51,66 +169,66 @@
       ],
       "items": [
         {
-          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
-          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
-          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "id": "8fccad9076ffc1c4dd33005af91a35fbddcbf0d5",
+          "title": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
+          "title_zh": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天",
+          "title_en": "Morgen MCP — Plan your day by asking Claude or ChatGPT",
+          "title_original": "Morgen MCP — Plan your day by asking Claude or ChatGPT",
+          "summary": "Plan your day by asking Claude or ChatGPT",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/deepseek",
+          "url": "https://www.producthunt.com/products/morgen",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-14T12:34:12Z",
-          "updated_at": "2026-12-20T10:45:29Z",
+          "published_at": "2026-12-10T09:50:29Z",
+          "updated_at": "2026-12-20T14:19:15Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
-          "title": "DeepSeek-V4.1-Flash-1214",
+          "id": "7c97b8ec7a5c11aa868acb0bb9c4348ced58b07e",
+          "title": "Morgen MCP",
           "title_zh": null,
-          "title_en": "DeepSeek-V4.1-Flash-1214",
-          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "title_en": "Morgen MCP",
+          "title_original": "Morgen MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/deepseek",
+          "url": "https://www.producthunt.com/products/morgen",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-19T14:24:49.622000Z",
+          "published_at": "2026-12-20T14:07:09.976000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5926,
-      "importance": 0.5926,
-      "importance_score": 0.5926,
+      "score": 0.594,
+      "importance": 0.594,
+      "importance_score": 0.594,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9914,
+        "recency": 0.9991,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-19T14:24:49.622000Z",
-      "latest_at": "2026-12-20T10:45:29Z",
+      "earliest_at": "2026-12-20T14:07:09.976000Z",
+      "latest_at": "2026-12-20T14:19:15Z",
       "primary_item": {
-        "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
-        "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-        "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
-        "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-        "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
-        "summary": "Open-weight 1M-context model with parallel tool execution",
+        "id": "8fccad9076ffc1c4dd33005af91a35fbddcbf0d5",
+        "title": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天 / Morgen MCP — Plan your day by asking Claude or ChatGPT",
+        "title_zh": "Morgen MCP — 通过询问 Claude 或 ChatGPT 来计划您的一天",
+        "title_en": "Morgen MCP — Plan your day by asking Claude or ChatGPT",
+        "title_original": "Morgen MCP — Plan your day by asking Claude or ChatGPT",
+        "summary": "Plan your day by asking Claude or ChatGPT",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/deepseek",
+        "url": "https://www.producthunt.com/products/morgen",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -118,7 +236,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
+        "scored_at": "2026-12-20T14:26:58.086736Z"
       }
     },
     {
@@ -301,15 +419,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5785,
-      "importance": 0.5785,
-      "importance_score": 0.5785,
+      "score": 0.5726,
+      "importance": 0.5726,
+      "importance_score": 0.5726,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7648,
+        "recency": 0.7321,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -334,7 +452,276 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_3414631f57bb",
+      "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "primary_url": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-20T11:44:17Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:24:49.622000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-20T11:44:17Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:24:49.622000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5874,
+      "importance": 0.5874,
+      "importance_score": 0.5874,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9625,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T14:24:49.622000Z",
+      "latest_at": "2026-12-20T11:44:17Z",
+      "primary_item": {
+        "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+        "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+        "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "summary": "Open-weight 1M-context model with parallel tool execution",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/deepseek",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_cd94c7690d4b",
+      "title": "阻止 Anthropic 访问你的网站",
+      "url": "https://github.com/LEXUGE/robotic",
+      "primary_url": "https://github.com/LEXUGE/robotic",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
+          "title": "阻止 Anthropic 访问你的网站",
+          "title_zh": "阻止 Anthropic 访问你的网站",
+          "title_en": null,
+          "title_original": "阻止 Anthropic 访问你的网站",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T13:19:37.424000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "56509f5605699de5b6d82048a120e497fd44974e",
+          "title": "阻止 Anthropic 访问你的网站 / Block Anthropic traffic from your websites",
+          "title_zh": "阻止 Anthropic 访问你的网站",
+          "title_en": "Block Anthropic traffic from your websites",
+          "title_original": "Block Anthropic traffic from your websites",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T12:37:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "00013746f20d8f65659ddda15d3a6d384a57c8a2",
+          "title": "阻止来自您网站的人为流量 / Block Anthropic traffic from your websites",
+          "title_zh": "阻止来自您网站的人为流量",
+          "title_en": "Block Anthropic traffic from your websites",
+          "title_original": "Block Anthropic traffic from your websites",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50976255",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T12:37:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
+          "title": "阻止 Anthropic 访问你的网站",
+          "title_zh": "阻止 Anthropic 访问你的网站",
+          "title_en": null,
+          "title_original": "阻止 Anthropic 访问你的网站",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T13:19:37.424000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "56509f5605699de5b6d82048a120e497fd44974e",
+          "title": "阻止 Anthropic 访问你的网站 / Block Anthropic traffic from your websites",
+          "title_zh": "阻止 Anthropic 访问你的网站",
+          "title_en": "Block Anthropic traffic from your websites",
+          "title_original": "Block Anthropic traffic from your websites",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T12:37:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "00013746f20d8f65659ddda15d3a6d384a57c8a2",
+          "title": "阻止来自您网站的人为流量 / Block Anthropic traffic from your websites",
+          "title_zh": "阻止来自您网站的人为流量",
+          "title_en": "Block Anthropic traffic from your websites",
+          "title_original": "Block Anthropic traffic from your websites",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50976255",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T12:37:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5681,
+      "importance": 0.5681,
+      "importance_score": 0.5681,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9848,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T12:37:23Z",
+      "latest_at": "2026-12-20T13:19:37.424000Z",
+      "primary_item": {
+        "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
+        "title": "阻止 Anthropic 访问你的网站",
+        "title_zh": "阻止 Anthropic 访问你的网站",
+        "title_en": null,
+        "title_original": "阻止 Anthropic 访问你的网站",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/LEXUGE/robotic",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
       }
     },
     {
@@ -452,15 +839,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5424,
-      "importance": 0.5424,
-      "importance_score": 0.5424,
+      "score": 0.536,
+      "importance": 0.536,
+      "importance_score": 0.536,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8424,
+        "recency": 0.8064,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -485,7 +872,715 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_6e3ed26fc32c",
+      "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "primary_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+          "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+          "title_zh": "人工智能时代档案还能保持开放吗？",
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "title_original": "Can Archives Remain Open in the Age of AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T07:51:46Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7279d3504d2e0793319cb68287a36b52b3331e88",
+          "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+          "title_zh": "人工智能时代档案还能保持开放吗？",
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "title_original": "Can Archives Remain Open in the Age of AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50974465",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T07:51:46Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+          "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+          "title_zh": "人工智能时代档案还能保持开放吗？",
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "title_original": "Can Archives Remain Open in the Age of AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T07:51:46Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7279d3504d2e0793319cb68287a36b52b3331e88",
+          "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+          "title_zh": "人工智能时代档案还能保持开放吗？",
+          "title_en": "Can Archives Remain Open in the Age of AI?",
+          "title_original": "Can Archives Remain Open in the Age of AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50974465",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T07:51:46Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5296,
+      "importance": 0.5296,
+      "importance_score": 0.5296,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9101,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T07:51:46Z",
+      "latest_at": "2026-12-20T07:51:46Z",
+      "primary_item": {
+        "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+        "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+        "title_zh": "人工智能时代档案还能保持开放吗？",
+        "title_en": "Can Archives Remain Open in the Age of AI?",
+        "title_original": "Can Archives Remain Open in the Age of AI?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_5abae71da673",
+      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "primary_url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "compute.cheap",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_en": null,
+          "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "compute.cheap",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T05:03:29.867000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "52ebd8f4f747caad62bc7b888c7ca625db75f86b",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_original": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T02:44:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "compute.cheap"
+      ],
+      "items": [
+        {
+          "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_en": null,
+          "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "compute.cheap",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T05:03:29.867000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "52ebd8f4f747caad62bc7b888c7ca625db75f86b",
+          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "title_original": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T02:44:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5231,
+      "importance": 0.5231,
+      "importance_score": 0.5231,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.874,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T02:44:21Z",
+      "latest_at": "2026-12-20T05:03:29.867000Z",
+      "primary_item": {
+        "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
+        "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+        "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+        "title_en": null,
+        "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "source": "compute.cheap",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_bb41396c6145",
+      "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "primary_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "cloud.google.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c4c4849ad635044da87da592e80bc6680773b537",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_en": null,
+          "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "cloud.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T03:11:37.872000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
+          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_en": "Google releases an open-source tool that reduces coding agent token usage",
+          "title_original": "Google releases an open-source tool that reduces coding agent token usage",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:58:16Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "cloud.google.com"
+      ],
+      "items": [
+        {
+          "id": "c4c4849ad635044da87da592e80bc6680773b537",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_en": null,
+          "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "cloud.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T03:11:37.872000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
+          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "title_en": "Google releases an open-source tool that reduces coding agent token usage",
+          "title_original": "Google releases an open-source tool that reduces coding agent token usage",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:58:16Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5189,
+      "importance": 0.5189,
+      "importance_score": 0.5189,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8508,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T16:58:16Z",
+      "latest_at": "2026-12-20T03:11:37.872000Z",
+      "primary_item": {
+        "id": "c4c4849ad635044da87da592e80bc6680773b537",
+        "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+        "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
+        "title_en": null,
+        "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "source": "cloud.google.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_017f8004e225",
+      "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "primary_url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
+          "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
+          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-20T01:22:26Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c05475e5a68f7ef06e98255fbdebd3ab8af1c320",
+          "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
+          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50972351",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T01:22:26Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
+          "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
+          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-20T01:22:26Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c05475e5a68f7ef06e98255fbdebd3ab8af1c320",
+          "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
+          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50972351",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T01:22:26Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.515,
+      "importance": 0.515,
+      "importance_score": 0.515,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8287,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T01:22:26Z",
+      "latest_at": "2026-12-20T01:22:26Z",
+      "primary_item": {
+        "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
+        "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+        "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
+        "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+        "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_d14de16559e3",
+      "title": "取消 Claude，保持 AI 研究开放",
+      "url": "https://dumpclaude.com",
+      "primary_url": "https://dumpclaude.com",
+      "source": "dumpclaude.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
+          "title": "取消 Claude，保持 AI 研究开放",
+          "title_zh": "取消 Claude，保持 AI 研究开放",
+          "title_en": null,
+          "title_original": "取消 Claude，保持 AI 研究开放",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://dumpclaude.com",
+          "source": "dumpclaude.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T22:07:42.752000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "023c72ff9dff4e7f15b728c099c7e8d81db34e1c",
+          "title": "取消 Claude，保持 AI 研究开放 / Cancel Claude and Keep AI Research Open",
+          "title_zh": "取消 Claude，保持 AI 研究开放",
+          "title_en": "Cancel Claude and Keep AI Research Open",
+          "title_original": "Cancel Claude and Keep AI Research Open",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://dumpclaude.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T21:29:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "dumpclaude.com"
+      ],
+      "items": [
+        {
+          "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
+          "title": "取消 Claude，保持 AI 研究开放",
+          "title_zh": "取消 Claude，保持 AI 研究开放",
+          "title_en": null,
+          "title_original": "取消 Claude，保持 AI 研究开放",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://dumpclaude.com",
+          "source": "dumpclaude.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T22:07:42.752000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "023c72ff9dff4e7f15b728c099c7e8d81db34e1c",
+          "title": "取消 Claude，保持 AI 研究开放 / Cancel Claude and Keep AI Research Open",
+          "title_zh": "取消 Claude，保持 AI 研究开放",
+          "title_en": "Cancel Claude and Keep AI Research Open",
+          "title_original": "Cancel Claude and Keep AI Research Open",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://dumpclaude.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T21:29:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5081,
+      "importance": 0.5081,
+      "importance_score": 0.5081,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7908,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T21:29:21Z",
+      "latest_at": "2026-12-19T22:07:42.752000Z",
+      "primary_item": {
+        "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
+        "title": "取消 Claude，保持 AI 研究开放",
+        "title_zh": "取消 Claude，保持 AI 研究开放",
+        "title_en": null,
+        "title_original": "取消 Claude，保持 AI 研究开放",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://dumpclaude.com",
+        "source": "dumpclaude.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
+      }
+    },
+    {
+      "story_id": "story_3bba6655e914",
+      "title": "是时候摆脱 Claude 了",
+      "url": "https://twitter.com/ylecun/status/2134295429923676256",
+      "primary_url": "https://twitter.com/ylecun/status/2134295429923676256",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b24da8e248be7ea985d2b0080cbbac0f66670daf",
+          "title": "是时候摆脱 Claude 了",
+          "title_zh": "是时候摆脱 Claude 了",
+          "title_en": null,
+          "title_original": "是时候摆脱 Claude 了",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T20:31:45.414000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b43782f878cfae6f54459315b24a8e7bc57509b3",
+          "title": "是时候摆脱 Claude 了 / It's Time to Declaude",
+          "title_zh": "是时候摆脱 Claude 了",
+          "title_en": "It's Time to Declaude",
+          "title_original": "It's Time to Declaude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T18:51:14Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "b24da8e248be7ea985d2b0080cbbac0f66670daf",
+          "title": "是时候摆脱 Claude 了",
+          "title_zh": "是时候摆脱 Claude 了",
+          "title_en": null,
+          "title_original": "是时候摆脱 Claude 了",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T20:31:45.414000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b43782f878cfae6f54459315b24a8e7bc57509b3",
+          "title": "是时候摆脱 Claude 了 / It's Time to Declaude",
+          "title_zh": "是时候摆脱 Claude 了",
+          "title_en": "It's Time to Declaude",
+          "title_original": "It's Time to Declaude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T18:51:14Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5049,
+      "importance": 0.5049,
+      "importance_score": 0.5049,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7727,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T18:51:14Z",
+      "latest_at": "2026-12-19T20:31:45.414000Z",
+      "primary_item": {
+        "id": "b24da8e248be7ea985d2b0080cbbac0f66670daf",
+        "title": "是时候摆脱 Claude 了",
+        "title_zh": "是时候摆脱 Claude 了",
+        "title_en": null,
+        "title_original": "是时候摆脱 Claude 了",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/ylecun/status/2134295429923676256",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-20T14:26:58.086736Z"
       }
     },
     {
@@ -603,15 +1698,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5327,
-      "importance": 0.5327,
-      "importance_score": 0.5327,
+      "score": 0.5266,
+      "importance": 0.5266,
+      "importance_score": 0.5266,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7882,
+        "recency": 0.7545,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -636,899 +1731,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
-      }
-    },
-    {
-      "story_id": "story_5abae71da673",
-      "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "primary_url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "source": "compute.cheap",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
-          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_en": null,
-          "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "source": "compute.cheap",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T05:03:29.867000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "52ebd8f4f747caad62bc7b888c7ca625db75f86b",
-          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_original": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T02:44:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "compute.cheap"
-      ],
-      "items": [
-        {
-          "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
-          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_en": null,
-          "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "source": "compute.cheap",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T05:03:29.867000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "52ebd8f4f747caad62bc7b888c7ca625db75f86b",
-          "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s / Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "title_original": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T02:44:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5301,
-      "importance": 0.5301,
-      "importance_score": 0.5301,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.913,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-20T02:44:21Z",
-      "latest_at": "2026-12-20T05:03:29.867000Z",
-      "primary_item": {
-        "id": "20966d9ce1305949ec47cfd5611edd06577e91a2",
-        "title": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-        "title_zh": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-        "title_en": null,
-        "title_original": "最便宜/最快的无审查 DeepSeek v4.1 1214 Flash – 812 token/s",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-        "source": "compute.cheap",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
-      }
-    },
-    {
-      "story_id": "story_0d3dc98e2373",
-      "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "primary_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "www.npr.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "02d35d4282de6749748c29fba799131a89d806e6",
-          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-          "title_en": null,
-          "title_original": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "www.npr.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T16:15:41.154000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b5200fe398b888d837319b347b0996134cb14329",
-          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-19T13:39:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
-          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50964854",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T13:39:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "HN Algolia · AI 24h",
-        "hackernews",
-        "www.npr.org"
-      ],
-      "items": [
-        {
-          "id": "02d35d4282de6749748c29fba799131a89d806e6",
-          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-          "title_en": null,
-          "title_original": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "www.npr.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T16:15:41.154000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b5200fe398b888d837319b347b0996134cb14329",
-          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-19T13:39:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
-          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50964854",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T13:39:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5274,
-      "importance": 0.5274,
-      "importance_score": 0.5274,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.759,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T13:39:22Z",
-      "latest_at": "2026-12-19T16:15:41.154000Z",
-      "primary_item": {
-        "id": "02d35d4282de6749748c29fba799131a89d806e6",
-        "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-        "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-        "title_en": null,
-        "title_original": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "source": "www.npr.org",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
-      }
-    },
-    {
-      "story_id": "story_4b2ff71455f3",
-      "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "primary_url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_en": null,
-          "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T15:27:40.656000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b81b3141a1daab90844c6c5cc507ef01af9e4beb",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T14:06:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1fdef7cfd2af526abcfdbe6d2da1523c545c993e",
-          "title": "Anthropic正在成为科学自由的最大威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_zh": "Anthropic正在成为科学自由的最大威胁之一",
-          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50965083",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T14:06:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_en": null,
-          "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T15:27:40.656000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b81b3141a1daab90844c6c5cc507ef01af9e4beb",
-          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T14:06:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1fdef7cfd2af526abcfdbe6d2da1523c545c993e",
-          "title": "Anthropic正在成为科学自由的最大威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_zh": "Anthropic正在成为科学自由的最大威胁之一",
-          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50965083",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T14:06:24Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5258,
-      "importance": 0.5258,
-      "importance_score": 0.5258,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7503,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T14:06:24Z",
-      "latest_at": "2026-12-19T15:27:40.656000Z",
-      "primary_item": {
-        "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
-        "title": "Anthropic 正在成为对科学自由最大的威胁之一",
-        "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
-        "title_en": null,
-        "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/mark_k/status/2134189805395120497",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
-      }
-    },
-    {
-      "story_id": "story_bb41396c6145",
-      "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "primary_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "source": "cloud.google.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c4c4849ad635044da87da592e80bc6680773b537",
-          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "title_en": null,
-          "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "source": "cloud.google.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T03:11:37.872000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
-          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
-          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "title_en": "Google releases an open-source tool that reduces coding agent token usage",
-          "title_original": "Google releases an open-source tool that reduces coding agent token usage",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:58:16Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "cloud.google.com"
-      ],
-      "items": [
-        {
-          "id": "c4c4849ad635044da87da592e80bc6680773b537",
-          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "title_en": null,
-          "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "source": "cloud.google.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T03:11:37.872000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
-          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
-          "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "title_en": "Google releases an open-source tool that reduces coding agent token usage",
-          "title_original": "Google releases an open-source tool that reduces coding agent token usage",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:58:16Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5258,
-      "importance": 0.5258,
-      "importance_score": 0.5258,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8888,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T16:58:16Z",
-      "latest_at": "2026-12-20T03:11:37.872000Z",
-      "primary_item": {
-        "id": "c4c4849ad635044da87da592e80bc6680773b537",
-        "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
-        "title_zh": "Google 发布可减少编码智能体 token 使用量的开源工具",
-        "title_en": null,
-        "title_original": "Google 发布可减少编码智能体 token 使用量的开源工具",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-        "source": "cloud.google.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
-      }
-    },
-    {
-      "story_id": "story_017f8004e225",
-      "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "primary_url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
-          "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
-          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-20T01:22:26Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c05475e5a68f7ef06e98255fbdebd3ab8af1c320",
-          "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
-          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50972351",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T01:22:26Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
-          "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
-          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-20T01:22:26Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c05475e5a68f7ef06e98255fbdebd3ab8af1c320",
-          "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
-          "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50972351",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T01:22:26Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5216,
-      "importance": 0.5216,
-      "importance_score": 0.5216,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8657,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-20T01:22:26Z",
-      "latest_at": "2026-12-20T01:22:26Z",
-      "primary_item": {
-        "id": "25d1e68fe6524e4a271156430d6899ea26a0f457",
-        "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ / OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "title_zh": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
-        "title_en": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "title_original": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
-      }
-    },
-    {
-      "story_id": "story_d14de16559e3",
-      "title": "取消 Claude，保持 AI 研究开放",
-      "url": "https://dumpclaude.com",
-      "primary_url": "https://dumpclaude.com",
-      "source": "dumpclaude.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
-          "title": "取消 Claude，保持 AI 研究开放",
-          "title_zh": "取消 Claude，保持 AI 研究开放",
-          "title_en": null,
-          "title_original": "取消 Claude，保持 AI 研究开放",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://dumpclaude.com",
-          "source": "dumpclaude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T22:07:42.752000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "023c72ff9dff4e7f15b728c099c7e8d81db34e1c",
-          "title": "取消 Claude，保持 AI 研究开放 / Cancel Claude and Keep AI Research Open",
-          "title_zh": "取消 Claude，保持 AI 研究开放",
-          "title_en": "Cancel Claude and Keep AI Research Open",
-          "title_original": "Cancel Claude and Keep AI Research Open",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://dumpclaude.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T21:29:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "dumpclaude.com"
-      ],
-      "items": [
-        {
-          "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
-          "title": "取消 Claude，保持 AI 研究开放",
-          "title_zh": "取消 Claude，保持 AI 研究开放",
-          "title_en": null,
-          "title_original": "取消 Claude，保持 AI 研究开放",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://dumpclaude.com",
-          "source": "dumpclaude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T22:07:42.752000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "023c72ff9dff4e7f15b728c099c7e8d81db34e1c",
-          "title": "取消 Claude，保持 AI 研究开放 / Cancel Claude and Keep AI Research Open",
-          "title_zh": "取消 Claude，保持 AI 研究开放",
-          "title_en": "Cancel Claude and Keep AI Research Open",
-          "title_original": "Cancel Claude and Keep AI Research Open",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://dumpclaude.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T21:29:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5145,
-      "importance": 0.5145,
-      "importance_score": 0.5145,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8261,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T21:29:21Z",
-      "latest_at": "2026-12-19T22:07:42.752000Z",
-      "primary_item": {
-        "id": "fc4f4eb772ce2e1c8a873e0ef9a6f2d0fbf95d53",
-        "title": "取消 Claude，保持 AI 研究开放",
-        "title_zh": "取消 Claude，保持 AI 研究开放",
-        "title_en": null,
-        "title_original": "取消 Claude，保持 AI 研究开放",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://dumpclaude.com",
-        "source": "dumpclaude.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
-      }
-    },
-    {
-      "story_id": "story_3bba6655e914",
-      "title": "是时候摆脱 Claude 了",
-      "url": "https://twitter.com/ylecun/status/2134295429923676256",
-      "primary_url": "https://twitter.com/ylecun/status/2134295429923676256",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b24da8e248be7ea985d2b0080cbbac0f66670daf",
-          "title": "是时候摆脱 Claude 了",
-          "title_zh": "是时候摆脱 Claude 了",
-          "title_en": null,
-          "title_original": "是时候摆脱 Claude 了",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/ylecun/status/2134295429923676256",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T20:31:45.414000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b43782f878cfae6f54459315b24a8e7bc57509b3",
-          "title": "是时候摆脱 Claude 了 / It's Time to Declaude",
-          "title_zh": "是时候摆脱 Claude 了",
-          "title_en": "It's Time to Declaude",
-          "title_original": "It's Time to Declaude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/ylecun/status/2134295429923676256",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T18:51:14Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "b24da8e248be7ea985d2b0080cbbac0f66670daf",
-          "title": "是时候摆脱 Claude 了",
-          "title_zh": "是时候摆脱 Claude 了",
-          "title_en": null,
-          "title_original": "是时候摆脱 Claude 了",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/ylecun/status/2134295429923676256",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T20:31:45.414000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b43782f878cfae6f54459315b24a8e7bc57509b3",
-          "title": "是时候摆脱 Claude 了 / It's Time to Declaude",
-          "title_zh": "是时候摆脱 Claude 了",
-          "title_en": "It's Time to Declaude",
-          "title_original": "It's Time to Declaude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/ylecun/status/2134295429923676256",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T18:51:14Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5111,
-      "importance": 0.5111,
-      "importance_score": 0.5111,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8072,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T18:51:14Z",
-      "latest_at": "2026-12-19T20:31:45.414000Z",
-      "primary_item": {
-        "id": "b24da8e248be7ea985d2b0080cbbac0f66670daf",
-        "title": "是时候摆脱 Claude 了",
-        "title_zh": "是时候摆脱 Claude 了",
-        "title_en": null,
-        "title_original": "是时候摆脱 Claude 了",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/ylecun/status/2134295429923676256",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
+        "scored_at": "2026-12-20T14:26:58.086736Z"
       }
     },
     {
@@ -1613,15 +1816,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5053,
-      "importance": 0.5053,
-      "importance_score": 0.5053,
+      "score": 0.4993,
+      "importance": 0.4993,
+      "importance_score": 0.4993,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7748,
+        "recency": 0.7417,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1643,10 +1846,10 @@
         "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-20T11:25:19.343584Z"
+        "scored_at": "2026-12-20T14:26:58.086736Z"
       }
     }
   ]
