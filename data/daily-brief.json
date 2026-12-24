@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:30:01.097873Z",
+  "generated_at": "2026-12-24T07:22:00.661978Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8156,
-      "importance": 0.8156,
-      "importance_score": 0.8156,
+      "score": 0.8137,
+      "importance": 0.8137,
+      "importance_score": 0.8137,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8421,
+        "recency": 0.8316,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,179 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
+      }
+    },
+    {
+      "story_id": "story_afe855c7f43b",
+      "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+      "url": "https://www.aibase.com/news/33095",
+      "primary_url": "https://www.aibase.com/news/33095",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e83f0815061f90c1a4b5d0858f8f22a94cba1e7d",
+          "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+          "title_zh": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+          "title_en": null,
+          "title_original": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33095",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T07:22:00.661978Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e83f0815061f90c1a4b5d0858f8f22a94cba1e7d",
+          "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+          "title_zh": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+          "title_en": null,
+          "title_original": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33095",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T07:22:00.661978Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T07:22:00.661978Z",
+      "latest_at": "2026-12-24T07:22:00.661978Z",
+      "primary_item": {
+        "id": "e83f0815061f90c1a4b5d0858f8f22a94cba1e7d",
+        "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+        "title_zh": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+        "title_en": null,
+        "title_original": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33095",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-24T07:25:43.661759Z"
+      }
+    },
+    {
+      "story_id": "story_3077c0f13f6e",
+      "title": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+      "url": "https://www.aibase.com/news/33094",
+      "primary_url": "https://www.aibase.com/news/33094",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0cb673bf0709c5a7a5d5e68eacf0c6ff12891df0",
+          "title": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+          "title_zh": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+          "title_en": null,
+          "title_original": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33094",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T07:22:00.661978Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0cb673bf0709c5a7a5d5e68eacf0c6ff12891df0",
+          "title": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+          "title_zh": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+          "title_en": null,
+          "title_original": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33094",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T07:22:00.661978Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T07:22:00.661978Z",
+      "latest_at": "2026-12-24T07:22:00.661978Z",
+      "primary_item": {
+        "id": "0cb673bf0709c5a7a5d5e68eacf0c6ff12891df0",
+        "title": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+        "title_zh": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+        "title_en": null,
+        "title_original": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33094",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -139,15 +311,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7654,
+      "importance": 0.7654,
+      "importance_score": 0.7654,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9876,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -173,7 +345,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -225,15 +397,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7654,
+      "importance": 0.7654,
+      "importance_score": 0.7654,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9876,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -259,7 +431,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -311,15 +483,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7654,
+      "importance": 0.7654,
+      "importance_score": 0.7654,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9876,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -345,179 +517,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
-      }
-    },
-    {
-      "story_id": "story_3283cd6a3e03",
-      "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-      "url": "https://www.aibase.com/news/33089",
-      "primary_url": "https://www.aibase.com/news/33089",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "30d4b6b5779752c117e838e648660b619c3a4776",
-          "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-          "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-          "title_en": null,
-          "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33089",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T05:22:14.919337Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "30d4b6b5779752c117e838e648660b619c3a4776",
-          "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-          "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-          "title_en": null,
-          "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33089",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T05:22:14.919337Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7647,
-      "importance": 0.7647,
-      "importance_score": 0.7647,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9838,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-24T05:22:14.919337Z",
-      "latest_at": "2026-12-24T05:22:14.919337Z",
-      "primary_item": {
-        "id": "30d4b6b5779752c117e838e648660b619c3a4776",
-        "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-        "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-        "title_en": null,
-        "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33089",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
-      }
-    },
-    {
-      "story_id": "story_33b422e98688",
-      "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-      "url": "https://www.aibase.com/news/33090",
-      "primary_url": "https://www.aibase.com/news/33090",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
-          "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-          "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-          "title_en": null,
-          "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33090",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T05:22:14.919337Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
-          "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-          "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-          "title_en": null,
-          "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33090",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T05:22:14.919337Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7647,
-      "importance": 0.7647,
-      "importance_score": 0.7647,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9838,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-24T05:22:14.919337Z",
-      "latest_at": "2026-12-24T05:22:14.919337Z",
-      "primary_item": {
-        "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
-        "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-        "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-        "title_en": null,
-        "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33090",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -602,15 +602,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6368,
-      "importance": 0.6368,
-      "importance_score": 0.6368,
+      "score": 0.6348,
+      "importance": 0.6348,
+      "importance_score": 0.6348,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.8641,
+        "recency": 0.8534,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -635,30 +635,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
-      "story_id": "story_5af25efca0df",
-      "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-      "url": "https://www.aibase.com/news/33088",
-      "primary_url": "https://www.aibase.com/news/33088",
+      "story_id": "story_3283cd6a3e03",
+      "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+      "url": "https://www.aibase.com/news/33089",
+      "primary_url": "https://www.aibase.com/news/33089",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
-          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "id": "30d4b6b5779752c117e838e648660b619c3a4776",
+          "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+          "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
           "title_en": null,
-          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33088",
+          "url": "https://www.aibase.com/news/33089",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T03:23:38.161229Z",
+          "published_at": "2026-12-24T05:22:14.919337Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -669,33 +669,33 @@
       ],
       "items": [
         {
-          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
-          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "id": "30d4b6b5779752c117e838e648660b619c3a4776",
+          "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+          "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
           "title_en": null,
-          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33088",
+          "url": "https://www.aibase.com/news/33089",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T03:23:38.161229Z",
+          "published_at": "2026-12-24T05:22:14.919337Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7597,
-      "importance": 0.7597,
-      "importance_score": 0.7597,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9561,
+        "recency": 0.9716,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -703,17 +703,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-24T03:23:38.161229Z",
-      "latest_at": "2026-12-24T03:23:38.161229Z",
+      "earliest_at": "2026-12-24T05:22:14.919337Z",
+      "latest_at": "2026-12-24T05:22:14.919337Z",
       "primary_item": {
-        "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
-        "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
-        "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+        "id": "30d4b6b5779752c117e838e648660b619c3a4776",
+        "title": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
+        "title_zh": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
         "title_en": null,
-        "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+        "title_original": "明年算力账单至少 900 亿美元，OpenAI 被曝催着上市",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33088",
+        "url": "https://www.aibase.com/news/33089",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -721,7 +721,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -745,7 +745,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-24T05:35:29Z",
+          "updated_at": "2026-12-24T07:24:07Z",
           "recency_basis": "updated_at"
         },
         {
@@ -784,7 +784,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-24T05:35:29Z",
+          "updated_at": "2026-12-24T07:24:07Z",
           "recency_basis": "updated_at"
         },
         {
@@ -806,15 +806,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5919,
-      "importance": 0.5919,
-      "importance_score": 0.5919,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.987,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -822,7 +822,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-23T14:26:35.578000Z",
-      "latest_at": "2026-12-24T05:35:29Z",
+      "latest_at": "2026-12-24T07:24:07Z",
       "primary_item": {
         "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
         "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
@@ -839,30 +839,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
-      "story_id": "story_1052cb95c20e",
-      "title": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
-      "url": "https://www.aibase.com/news/33087",
-      "primary_url": "https://www.aibase.com/news/33087",
+      "story_id": "story_33b422e98688",
+      "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+      "url": "https://www.aibase.com/news/33090",
+      "primary_url": "https://www.aibase.com/news/33090",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "61c50100866bc8ab7f8308e05a18c6fbfb91bf6b",
-          "title": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
-          "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+          "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
+          "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+          "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
           "title_en": null,
-          "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+          "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33087",
+          "url": "https://www.aibase.com/news/33090",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T03:23:38.161229Z",
+          "published_at": "2026-12-24T05:22:14.919337Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -873,33 +873,33 @@
       ],
       "items": [
         {
-          "id": "61c50100866bc8ab7f8308e05a18c6fbfb91bf6b",
-          "title": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
-          "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+          "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
+          "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+          "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
           "title_en": null,
-          "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+          "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33087",
+          "url": "https://www.aibase.com/news/33090",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T03:23:38.161229Z",
+          "published_at": "2026-12-24T05:22:14.919337Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7597,
-      "importance": 0.7597,
-      "importance_score": 0.7597,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9561,
+        "recency": 0.9716,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -907,17 +907,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-24T03:23:38.161229Z",
-      "latest_at": "2026-12-24T03:23:38.161229Z",
+      "earliest_at": "2026-12-24T05:22:14.919337Z",
+      "latest_at": "2026-12-24T05:22:14.919337Z",
       "primary_item": {
-        "id": "61c50100866bc8ab7f8308e05a18c6fbfb91bf6b",
-        "title": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
-        "title_zh": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+        "id": "f6cfc5ebede567ace87c556cd4de45c249c2801a",
+        "title": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
+        "title_zh": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
         "title_en": null,
-        "title_original": "Intel Mac 告别官方支持！ChatGPT 明年 1 月起不再兜底",
+        "title_original": "灵光PayTI走红:十年账单一测，网友测出「大器快成者」",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33087",
+        "url": "https://www.aibase.com/news/33090",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -925,7 +925,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -1010,15 +1010,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5766,
-      "importance": 0.5766,
-      "importance_score": 0.5766,
+      "score": 0.5746,
+      "importance": 0.5746,
+      "importance_score": 0.5746,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9021,
+        "recency": 0.8908,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1043,7 +1043,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
+      }
+    },
+    {
+      "story_id": "story_ff88e5d7be76",
+      "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？ / Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+      "primary_url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "c4542af33a269209b060c97decd5a243cc7ce2e9",
+          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？ / Did OpenAI just ban Codex from composing music through code?",
+          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？",
+          "title_en": "Did OpenAI just ban Codex from composing music through code?",
+          "title_original": "Did OpenAI just ban Codex from composing music through code?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-24T05:23:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6c55b26b5e1f5a7fc787ecd738ff36e6f236b16b",
+          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？ / Did OpenAI just ban Codex from composing music through code?",
+          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？",
+          "title_en": "Did OpenAI just ban Codex from composing music through code?",
+          "title_original": "Did OpenAI just ban Codex from composing music through code?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51033607",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T05:23:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
+          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
+          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
+          "title_en": "OpenAI just banned Codex from composing music through code",
+          "title_original": "OpenAI just banned Codex from composing music through code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T05:23:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c4542af33a269209b060c97decd5a243cc7ce2e9",
+          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？ / Did OpenAI just ban Codex from composing music through code?",
+          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？",
+          "title_en": "Did OpenAI just ban Codex from composing music through code?",
+          "title_original": "Did OpenAI just ban Codex from composing music through code?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-24T05:23:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6c55b26b5e1f5a7fc787ecd738ff36e6f236b16b",
+          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？ / Did OpenAI just ban Codex from composing music through code?",
+          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？",
+          "title_en": "Did OpenAI just ban Codex from composing music through code?",
+          "title_original": "Did OpenAI just ban Codex from composing music through code?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51033607",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T05:23:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
+          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
+          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
+          "title_en": "OpenAI just banned Codex from composing music through code",
+          "title_original": "OpenAI just banned Codex from composing music through code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T05:23:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5657,
+      "importance": 0.5657,
+      "importance_score": 0.5657,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9719,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T05:23:39Z",
+      "latest_at": "2026-12-24T05:23:39Z",
+      "primary_item": {
+        "id": "c4542af33a269209b060c97decd5a243cc7ce2e9",
+        "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？ / Did OpenAI just ban Codex from composing music through code?",
+        "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？",
+        "title_en": "Did OpenAI just ban Codex from composing music through code?",
+        "title_original": "Did OpenAI just ban Codex from composing music through code?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -1128,15 +1279,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5918,
-      "importance": 0.5918,
-      "importance_score": 0.5918,
+      "score": 0.5896,
+      "importance": 0.5896,
+      "importance_score": 0.5896,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9869,
+        "recency": 0.9746,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1161,7 +1312,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -1279,15 +1430,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5559,
-      "importance": 0.5559,
-      "importance_score": 0.5559,
+      "score": 0.5539,
+      "importance": 0.5539,
+      "importance_score": 0.5539,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9175,
+        "recency": 0.906,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1312,26 +1463,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
-      "story_id": "story_02ab783b6b88",
-      "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
-      "url": "https://www.aibase.com/news/33086",
-      "primary_url": "https://www.aibase.com/news/33086",
+      "story_id": "story_5af25efca0df",
+      "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+      "url": "https://www.aibase.com/news/33088",
+      "primary_url": "https://www.aibase.com/news/33088",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
-          "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
-          "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
+          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
           "title_en": null,
-          "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33086",
+          "url": "https://www.aibase.com/news/33088",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1346,14 +1497,14 @@
       ],
       "items": [
         {
-          "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
-          "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
-          "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+          "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
+          "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+          "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
           "title_en": null,
-          "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+          "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33086",
+          "url": "https://www.aibase.com/news/33088",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1364,15 +1515,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7597,
-      "importance": 0.7597,
-      "importance_score": 0.7597,
+      "score": 0.7576,
+      "importance": 0.7576,
+      "importance_score": 0.7576,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9561,
+        "recency": 0.9442,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1383,14 +1534,14 @@
       "earliest_at": "2026-12-24T03:23:38.161229Z",
       "latest_at": "2026-12-24T03:23:38.161229Z",
       "primary_item": {
-        "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
-        "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
-        "title_zh": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+        "id": "35e6c160a264e9e15b2883ae834056c70e1c2dde",
+        "title": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
+        "title_zh": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
         "title_en": null,
-        "title_original": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+        "title_original": "7×24小时主动推进工作，百度“小搭”开启PC内测、全栈AI云同步升级",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33086",
+        "url": "https://www.aibase.com/news/33088",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1398,7 +1549,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -1516,15 +1667,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5461,
-      "importance": 0.5461,
-      "importance_score": 0.5461,
+      "score": 0.5441,
+      "importance": 0.5441,
+      "importance_score": 0.5441,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8626,
+        "recency": 0.8518,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1549,7 +1700,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -1667,15 +1818,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5449,
-      "importance": 0.5449,
-      "importance_score": 0.5449,
+      "score": 0.543,
+      "importance": 0.543,
+      "importance_score": 0.543,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8559,
+        "recency": 0.8453,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1700,125 +1851,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
-      }
-    },
-    {
-      "story_id": "story_cc665489a797",
-      "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-      "primary_url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
-          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
-          "title_en": "OpenAI just banned Codex from composing music through code",
-          "title_original": "OpenAI just banned Codex from composing music through code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T05:23:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e79623de12f201a4f6294496eca30a44b95b9903",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
-          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
-          "title_en": "OpenAI just banned Codex from composing music through code",
-          "title_original": "OpenAI just banned Codex from composing music through code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51033607",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T05:23:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
-          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
-          "title_en": "OpenAI just banned Codex from composing music through code",
-          "title_original": "OpenAI just banned Codex from composing music through code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T05:23:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e79623de12f201a4f6294496eca30a44b95b9903",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
-          "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
-          "title_en": "OpenAI just banned Codex from composing music through code",
-          "title_original": "OpenAI just banned Codex from composing music through code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51033607",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T05:23:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5429,
-      "importance": 0.5429,
-      "importance_score": 0.5429,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9842,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T05:23:39Z",
-      "latest_at": "2026-12-24T05:23:39Z",
-      "primary_item": {
-        "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
-        "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐 / OpenAI just banned Codex from composing music through code",
-        "title_zh": "OpenAI 刚刚禁止 Codex 通过代码创作音乐",
-        "title_en": "OpenAI just banned Codex from composing music through code",
-        "title_original": "OpenAI just banned Codex from composing music through code",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -1903,15 +1936,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5387,
-      "importance": 0.5387,
-      "importance_score": 0.5387,
+      "score": 0.5366,
+      "importance": 0.5366,
+      "importance_score": 0.5366,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9607,
+        "recency": 0.9488,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1936,7 +1969,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -2054,15 +2087,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5368,
-      "importance": 0.5368,
-      "importance_score": 0.5368,
+      "score": 0.535,
+      "importance": 0.535,
+      "importance_score": 0.535,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.811,
+        "recency": 0.8009,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2087,7 +2120,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     },
     {
@@ -2205,15 +2238,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5368,
-      "importance": 0.5368,
-      "importance_score": 0.5368,
+      "score": 0.535,
+      "importance": 0.535,
+      "importance_score": 0.535,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.811,
+        "recency": 0.8009,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2238,7 +2271,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T06:33:51.179366Z"
+        "scored_at": "2026-12-24T07:25:43.661759Z"
       }
     }
   ]
