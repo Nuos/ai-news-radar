@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:22:30.457099Z",
+  "generated_at": "2026-12-25T08:23:53.170499Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8238,
-      "importance": 0.8238,
-      "importance_score": 0.8238,
+      "score": 0.8216,
+      "importance": 0.8216,
+      "importance_score": 0.8216,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8435,
+        "recency": 0.8311,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,437 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
+      }
+    },
+    {
+      "story_id": "story_a5e693797f86",
+      "title": "Devin发布iOS手机端，写代码不必守着电脑",
+      "url": "https://www.aibase.com/news/33120",
+      "primary_url": "https://www.aibase.com/news/33120",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e332fb01d45cc532a3c11d8f3d2938c04815c978",
+          "title": "Devin发布iOS手机端，写代码不必守着电脑",
+          "title_zh": "Devin发布iOS手机端，写代码不必守着电脑",
+          "title_en": null,
+          "title_original": "Devin发布iOS手机端，写代码不必守着电脑",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33120",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e332fb01d45cc532a3c11d8f3d2938c04815c978",
+          "title": "Devin发布iOS手机端，写代码不必守着电脑",
+          "title_zh": "Devin发布iOS手机端，写代码不必守着电脑",
+          "title_en": null,
+          "title_original": "Devin发布iOS手机端，写代码不必守着电脑",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33120",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T08:23:53.170499Z",
+      "latest_at": "2026-12-25T08:23:53.170499Z",
+      "primary_item": {
+        "id": "e332fb01d45cc532a3c11d8f3d2938c04815c978",
+        "title": "Devin发布iOS手机端，写代码不必守着电脑",
+        "title_zh": "Devin发布iOS手机端，写代码不必守着电脑",
+        "title_en": null,
+        "title_original": "Devin发布iOS手机端，写代码不必守着电脑",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33120",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T08:27:41.153649Z"
+      }
+    },
+    {
+      "story_id": "story_ce72ed3bbdd6",
+      "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
+      "url": "https://www.aibase.com/news/33118",
+      "primary_url": "https://www.aibase.com/news/33118",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "71c458234f01c8c64ea61d7be5090c49d208ec8a",
+          "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
+          "title_zh": "智谱开源GLM-5.4，拥有 7540 亿参数",
+          "title_en": null,
+          "title_original": "智谱开源GLM-5.4，拥有 7540 亿参数",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33118",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "71c458234f01c8c64ea61d7be5090c49d208ec8a",
+          "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
+          "title_zh": "智谱开源GLM-5.4，拥有 7540 亿参数",
+          "title_en": null,
+          "title_original": "智谱开源GLM-5.4，拥有 7540 亿参数",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33118",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T08:23:53.170499Z",
+      "latest_at": "2026-12-25T08:23:53.170499Z",
+      "primary_item": {
+        "id": "71c458234f01c8c64ea61d7be5090c49d208ec8a",
+        "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
+        "title_zh": "智谱开源GLM-5.4，拥有 7540 亿参数",
+        "title_en": null,
+        "title_original": "智谱开源GLM-5.4，拥有 7540 亿参数",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33118",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T08:27:41.153649Z"
+      }
+    },
+    {
+      "story_id": "story_0f04fa8dbf82",
+      "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+      "url": "https://www.aibase.com/news/33119",
+      "primary_url": "https://www.aibase.com/news/33119",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "f3ada5be55513caf781b7d202ddd71cc9c6da96d",
+          "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+          "title_zh": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+          "title_en": null,
+          "title_original": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33119",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "f3ada5be55513caf781b7d202ddd71cc9c6da96d",
+          "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+          "title_zh": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+          "title_en": null,
+          "title_original": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33119",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T08:23:53.170499Z",
+      "latest_at": "2026-12-25T08:23:53.170499Z",
+      "primary_item": {
+        "id": "f3ada5be55513caf781b7d202ddd71cc9c6da96d",
+        "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+        "title_zh": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+        "title_en": null,
+        "title_original": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33119",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T08:27:41.153649Z"
+      }
+    },
+    {
+      "story_id": "story_6fa77f43725c",
+      "title": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+      "url": "https://www.aibase.com/news/33116",
+      "primary_url": "https://www.aibase.com/news/33116",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d5e8f61c1ae23e9a0d0e3ed16a62970545a5d292",
+          "title": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+          "title_zh": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+          "title_en": null,
+          "title_original": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33116",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d5e8f61c1ae23e9a0d0e3ed16a62970545a5d292",
+          "title": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+          "title_zh": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+          "title_en": null,
+          "title_original": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33116",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T08:23:53.170499Z",
+      "latest_at": "2026-12-25T08:23:53.170499Z",
+      "primary_item": {
+        "id": "d5e8f61c1ae23e9a0d0e3ed16a62970545a5d292",
+        "title": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+        "title_zh": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+        "title_en": null,
+        "title_original": "给狗狗戴上 AI“体检仪”:Maven Pet 实测曝光，实用与短板并存",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33116",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T08:27:41.153649Z"
+      }
+    },
+    {
+      "story_id": "story_b35801232247",
+      "title": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+      "url": "https://www.aibase.com/news/33117",
+      "primary_url": "https://www.aibase.com/news/33117",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "5732d0cff8ebd57ce8caea13f7c82f9b7525a88a",
+          "title": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+          "title_zh": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+          "title_en": null,
+          "title_original": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33117",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "5732d0cff8ebd57ce8caea13f7c82f9b7525a88a",
+          "title": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+          "title_zh": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+          "title_en": null,
+          "title_original": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33117",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T08:23:53.170499Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T08:23:53.170499Z",
+      "latest_at": "2026-12-25T08:23:53.170499Z",
+      "primary_item": {
+        "id": "5732d0cff8ebd57ce8caea13f7c82f9b7525a88a",
+        "title": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+        "title_zh": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+        "title_en": null,
+        "title_original": "超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33117",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -139,15 +569,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9853,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -173,7 +603,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
+      }
+    },
+    {
+      "story_id": "story_ecd8134d9b9a",
+      "title": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "3bc719d6c59af73abc8f35c4a85a6438d7e21d91",
+          "title": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+          "title_zh": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤",
+          "title_en": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+          "title_original": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+          "summary": "An AI meeting assistant that acts on your next steps",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-23T05:49:32Z",
+          "updated_at": "2026-12-25T07:56:25Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "fa9b37be80837ebe51f81f51bafc979bf77ad222",
+          "title": "ChatGPT Dot for Meetings",
+          "title_zh": null,
+          "title_en": "ChatGPT Dot for Meetings",
+          "title_original": "ChatGPT Dot for Meetings",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T11:02:00.435000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "3bc719d6c59af73abc8f35c4a85a6438d7e21d91",
+          "title": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+          "title_zh": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤",
+          "title_en": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+          "title_original": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+          "summary": "An AI meeting assistant that acts on your next steps",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-23T05:49:32Z",
+          "updated_at": "2026-12-25T07:56:25Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "fa9b37be80837ebe51f81f51bafc979bf77ad222",
+          "title": "ChatGPT Dot for Meetings",
+          "title_zh": null,
+          "title_en": "ChatGPT Dot for Meetings",
+          "title_original": "ChatGPT Dot for Meetings",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T11:02:00.435000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.593,
+      "importance": 0.593,
+      "importance_score": 0.593,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9934,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T11:02:00.435000Z",
+      "latest_at": "2026-12-25T07:56:25Z",
+      "primary_item": {
+        "id": "3bc719d6c59af73abc8f35c4a85a6438d7e21d91",
+        "title": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+        "title_zh": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤",
+        "title_en": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+        "title_original": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
+        "summary": "An AI meeting assistant that acts on your next steps",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/openai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -225,15 +773,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9853,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -259,7 +807,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -311,15 +859,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7653,
-      "importance": 0.7653,
-      "importance_score": 0.7653,
+      "score": 0.7627,
+      "importance": 0.7627,
+      "importance_score": 0.7627,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9875,
+        "recency": 0.973,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -345,469 +893,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
-      }
-    },
-    {
-      "story_id": "story_a3e5277230ce",
-      "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-      "url": "https://www.aibase.com/news/33112",
-      "primary_url": "https://www.aibase.com/news/33112",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-          "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "title_en": null,
-          "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33112",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T06:30:09.814612Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-          "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "title_en": null,
-          "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33112",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T06:30:09.814612Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7653,
-      "importance": 0.7653,
-      "importance_score": 0.7653,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9875,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-25T06:30:09.814612Z",
-      "latest_at": "2026-12-25T06:30:09.814612Z",
-      "primary_item": {
-        "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-        "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-        "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-        "title_en": null,
-        "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33112",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
-      }
-    },
-    {
-      "story_id": "story_e6478b57e6b6",
-      "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-      "url": "https://www.aibase.com/news/33111",
-      "primary_url": "https://www.aibase.com/news/33111",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-          "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "title_en": null,
-          "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33111",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T05:22:28.403858Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-          "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "title_en": null,
-          "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33111",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T05:22:28.403858Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9715,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-25T05:22:28.403858Z",
-      "latest_at": "2026-12-25T05:22:28.403858Z",
-      "primary_item": {
-        "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-        "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-        "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-        "title_en": null,
-        "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33111",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
-      }
-    },
-    {
-      "story_id": "story_5e37262a1219",
-      "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-      "url": "https://www.aibase.com/news/33110",
-      "primary_url": "https://www.aibase.com/news/33110",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
-          "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "title_zh": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "title_en": null,
-          "title_original": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33110",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T03:23:45.594073Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
-          "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "title_zh": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "title_en": null,
-          "title_original": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33110",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T03:23:45.594073Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7575,
-      "importance": 0.7575,
-      "importance_score": 0.7575,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9442,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-25T03:23:45.594073Z",
-      "latest_at": "2026-12-25T03:23:45.594073Z",
-      "primary_item": {
-        "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
-        "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-        "title_zh": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-        "title_en": null,
-        "title_original": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33110",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
-      }
-    },
-    {
-      "story_id": "story_ecd8134d9b9a",
-      "title": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "3bc719d6c59af73abc8f35c4a85a6438d7e21d91",
-          "title": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-          "title_zh": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤",
-          "title_en": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-          "title_original": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-          "summary": "An AI meeting assistant that acts on your next steps",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-23T05:49:32Z",
-          "updated_at": "2026-12-25T07:19:42Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fa9b37be80837ebe51f81f51bafc979bf77ad222",
-          "title": "ChatGPT Dot for Meetings",
-          "title_zh": null,
-          "title_en": "ChatGPT Dot for Meetings",
-          "title_original": "ChatGPT Dot for Meetings",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T11:02:00.435000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "3bc719d6c59af73abc8f35c4a85a6438d7e21d91",
-          "title": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-          "title_zh": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤",
-          "title_en": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-          "title_original": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-          "summary": "An AI meeting assistant that acts on your next steps",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-23T05:49:32Z",
-          "updated_at": "2026-12-25T07:19:42Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "fa9b37be80837ebe51f81f51bafc979bf77ad222",
-          "title": "ChatGPT Dot for Meetings",
-          "title_zh": null,
-          "title_en": "ChatGPT Dot for Meetings",
-          "title_original": "ChatGPT Dot for Meetings",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T11:02:00.435000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5941,
-      "importance": 0.5941,
-      "importance_score": 0.5941,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9993,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T11:02:00.435000Z",
-      "latest_at": "2026-12-25T07:19:42Z",
-      "primary_item": {
-        "id": "3bc719d6c59af73abc8f35c4a85a6438d7e21d91",
-        "title": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤 / ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-        "title_zh": "ChatGPT Dot for Meetings — 一款人工智能会议助手，可指导您的后续步骤",
-        "title_en": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-        "title_original": "ChatGPT Dot for Meetings — An AI meeting assistant that acts on your next steps",
-        "summary": "An AI meeting assistant that acts on your next steps",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
-      }
-    },
-    {
-      "story_id": "story_2b0ebeb4215a",
-      "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-      "url": "https://www.aibase.com/news/33109",
-      "primary_url": "https://www.aibase.com/news/33109",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3b776bbe1f56dc706b2da763001e25d30a2c508e",
-          "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "title_zh": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "title_en": null,
-          "title_original": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33109",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T03:23:45.594073Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3b776bbe1f56dc706b2da763001e25d30a2c508e",
-          "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "title_zh": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "title_en": null,
-          "title_original": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33109",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T03:23:45.594073Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7575,
-      "importance": 0.7575,
-      "importance_score": 0.7575,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9442,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-25T03:23:45.594073Z",
-      "latest_at": "2026-12-25T03:23:45.594073Z",
-      "primary_item": {
-        "id": "3b776bbe1f56dc706b2da763001e25d30a2c508e",
-        "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-        "title_zh": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-        "title_en": null,
-        "title_original": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33109",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -892,15 +978,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.549,
-      "importance": 0.549,
-      "importance_score": 0.549,
+      "score": 0.547,
+      "importance": 0.547,
+      "importance_score": 0.547,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.749,
+        "recency": 0.738,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -925,7 +1011,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -1043,15 +1129,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5465,
-      "importance": 0.5465,
-      "importance_score": 0.5465,
+      "score": 0.5442,
+      "importance": 0.5442,
+      "importance_score": 0.5442,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.865,
+        "recency": 0.8523,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1076,93 +1162,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
-      }
-    },
-    {
-      "story_id": "story_b7d577ce0b5e",
-      "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-      "url": "https://www.aibase.com/news/33107",
-      "primary_url": "https://www.aibase.com/news/33107",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b916a28da9ad2027879ffcaba09b3ddd7aa6588f",
-          "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-          "title_zh": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-          "title_en": null,
-          "title_original": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33107",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T02:24:37.347341Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b916a28da9ad2027879ffcaba09b3ddd7aa6588f",
-          "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-          "title_zh": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-          "title_en": null,
-          "title_original": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33107",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T02:24:37.347341Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9308,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-25T02:24:37.347341Z",
-      "latest_at": "2026-12-25T02:24:37.347341Z",
-      "primary_item": {
-        "id": "b916a28da9ad2027879ffcaba09b3ddd7aa6588f",
-        "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-        "title_zh": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-        "title_en": null,
-        "title_original": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33107",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -1247,15 +1247,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5372,
-      "importance": 0.5372,
-      "importance_score": 0.5372,
+      "score": 0.5347,
+      "importance": 0.5347,
+      "importance_score": 0.5347,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9524,
+        "recency": 0.9384,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1280,7 +1280,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -1398,15 +1398,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5327,
-      "importance": 0.5327,
-      "importance_score": 0.5327,
+      "score": 0.5307,
+      "importance": 0.5307,
+      "importance_score": 0.5307,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7886,
+        "recency": 0.777,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1431,7 +1431,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -1549,15 +1549,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5279,
-      "importance": 0.5279,
-      "importance_score": 0.5279,
+      "score": 0.5259,
+      "importance": 0.5259,
+      "importance_score": 0.5259,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7618,
+        "recency": 0.7506,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1582,7 +1582,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
+      }
+    },
+    {
+      "story_id": "story_a3e5277230ce",
+      "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+      "url": "https://www.aibase.com/news/33112",
+      "primary_url": "https://www.aibase.com/news/33112",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
+          "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+          "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+          "title_en": null,
+          "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33112",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T06:30:09.814612Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
+          "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+          "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+          "title_en": null,
+          "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33112",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T06:30:09.814612Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7627,
+      "importance": 0.7627,
+      "importance_score": 0.7627,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.973,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T06:30:09.814612Z",
+      "latest_at": "2026-12-25T06:30:09.814612Z",
+      "primary_item": {
+        "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
+        "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+        "title_zh": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+        "title_en": null,
+        "title_original": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33112",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -1667,15 +1753,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.549,
-      "importance": 0.549,
-      "importance_score": 0.549,
+      "score": 0.547,
+      "importance": 0.547,
+      "importance_score": 0.547,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.749,
+        "recency": 0.738,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1700,7 +1786,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -1785,15 +1871,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5162,
-      "importance": 0.5162,
-      "importance_score": 0.5162,
+      "score": 0.514,
+      "importance": 0.514,
+      "importance_score": 0.514,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8355,
+        "recency": 0.8232,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1818,93 +1904,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
-      }
-    },
-    {
-      "story_id": "story_5c7c5ee00523",
-      "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-      "url": "https://www.aibase.com/news/33106",
-      "primary_url": "https://www.aibase.com/news/33106",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8aa895f0a2d3a77310b4917a0a24e4083925d77a",
-          "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-          "title_zh": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-          "title_en": null,
-          "title_original": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33106",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T02:24:37.347341Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8aa895f0a2d3a77310b4917a0a24e4083925d77a",
-          "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-          "title_zh": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-          "title_en": null,
-          "title_original": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33106",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T02:24:37.347341Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7551,
-      "importance": 0.7551,
-      "importance_score": 0.7551,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9308,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-25T02:24:37.347341Z",
-      "latest_at": "2026-12-25T02:24:37.347341Z",
-      "primary_item": {
-        "id": "8aa895f0a2d3a77310b4917a0a24e4083925d77a",
-        "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-        "title_zh": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-        "title_en": null,
-        "title_original": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33106",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
@@ -1989,15 +1989,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5111,
-      "importance": 0.5111,
-      "importance_score": 0.5111,
+      "score": 0.5089,
+      "importance": 0.5089,
+      "importance_score": 0.5089,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8071,
+        "recency": 0.7952,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2022,125 +2022,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     },
     {
-      "story_id": "story_110170eb7ae2",
-      "title": "Martin Fowler 对人工智能代理时代编码的看法 / Martin Fowler's Take on Coding in the Age of AI Agents",
-      "url": "https://martinfowler.com/fragments/2026-12-21.html",
-      "primary_url": "https://martinfowler.com/fragments/2026-12-21.html",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "story_id": "story_e6478b57e6b6",
+      "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
+      "url": "https://www.aibase.com/news/33111",
+      "primary_url": "https://www.aibase.com/news/33111",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "59f038658b89a6cfe6dbf83ef9c4e3de4b804064",
-          "title": "Martin Fowler 对人工智能代理时代编码的看法 / Martin Fowler's Take on Coding in the Age of AI Agents",
-          "title_zh": "Martin Fowler 对人工智能代理时代编码的看法",
-          "title_en": "Martin Fowler's Take on Coding in the Age of AI Agents",
-          "title_original": "Martin Fowler's Take on Coding in the Age of AI Agents",
+          "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
+          "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
+          "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
+          "title_en": null,
+          "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://martinfowler.com/fragments/2026-12-21.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T07:52:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "68fd4b58a5bfb1a0f85954ed4eb93bdfcd2c2c60",
-          "title": "Martin Fowler 对人工智能代理时代编码的看法 / Martin Fowler's Take on Coding in the Age of AI Agents",
-          "title_zh": "Martin Fowler 对人工智能代理时代编码的看法",
-          "title_en": "Martin Fowler's Take on Coding in the Age of AI Agents",
-          "title_original": "Martin Fowler's Take on Coding in the Age of AI Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51034665",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T07:52:25Z",
+          "url": "https://www.aibase.com/news/33111",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T05:22:28.403858Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
-        "hackernews"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "59f038658b89a6cfe6dbf83ef9c4e3de4b804064",
-          "title": "Martin Fowler 对人工智能代理时代编码的看法 / Martin Fowler's Take on Coding in the Age of AI Agents",
-          "title_zh": "Martin Fowler 对人工智能代理时代编码的看法",
-          "title_en": "Martin Fowler's Take on Coding in the Age of AI Agents",
-          "title_original": "Martin Fowler's Take on Coding in the Age of AI Agents",
+          "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
+          "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
+          "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
+          "title_en": null,
+          "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://martinfowler.com/fragments/2026-12-21.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T07:52:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "68fd4b58a5bfb1a0f85954ed4eb93bdfcd2c2c60",
-          "title": "Martin Fowler 对人工智能代理时代编码的看法 / Martin Fowler's Take on Coding in the Age of AI Agents",
-          "title_zh": "Martin Fowler 对人工智能代理时代编码的看法",
-          "title_en": "Martin Fowler's Take on Coding in the Age of AI Agents",
-          "title_original": "Martin Fowler's Take on Coding in the Age of AI Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51034665",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T07:52:25Z",
+          "url": "https://www.aibase.com/news/33111",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T05:22:28.403858Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.494,
-      "importance": 0.494,
-      "importance_score": 0.494,
-      "importance_label": "值得关注",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7122,
-        "story_heat": 0.25
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9573,
+        "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-24T07:52:25Z",
-      "latest_at": "2026-12-24T07:52:25Z",
+      "earliest_at": "2026-12-25T05:22:28.403858Z",
+      "latest_at": "2026-12-25T05:22:28.403858Z",
       "primary_item": {
-        "id": "59f038658b89a6cfe6dbf83ef9c4e3de4b804064",
-        "title": "Martin Fowler 对人工智能代理时代编码的看法 / Martin Fowler's Take on Coding in the Age of AI Agents",
-        "title_zh": "Martin Fowler 对人工智能代理时代编码的看法",
-        "title_en": "Martin Fowler's Take on Coding in the Age of AI Agents",
-        "title_original": "Martin Fowler's Take on Coding in the Age of AI Agents",
+        "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
+        "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
+        "title_zh": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
+        "title_en": null,
+        "title_original": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://martinfowler.com/fragments/2026-12-21.html",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
+        "url": "https://www.aibase.com/news/33111",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
-      "persona_score": 0,
+      "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T07:26:17.857099Z"
+        "scored_at": "2026-12-25T08:27:41.153649Z"
       }
     }
   ]
