@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T02:24:27.381510Z",
+  "generated_at": "2026-12-27T05:22:14.805479Z",
   "window_hours": 24,
-  "total_items": 10,
+  "total_items": 11,
   "items": [
     {
       "story_id": "story_62ace855bc18",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8378,
-      "importance": 0.8378,
-      "importance_score": 0.8378,
+      "score": 0.8309,
+      "importance": 0.8309,
+      "importance_score": 0.8309,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9211,
+        "recency": 0.8826,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
+      }
+    },
+    {
+      "story_id": "story_692eb2783766",
+      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+      "source": "Daily Digest",
+      "source_name": "AI HubToday",
+      "sources": [
+        {
+          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
+          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-27T03:33:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Daily Digest"
+      ],
+      "items": [
+        {
+          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
+          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "title_en": null,
+          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-27T03:33:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.763,
+      "importance": 0.763,
+      "importance_score": 0.763,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9742,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-27T03:33:35Z",
+      "latest_at": "2026-12-27T03:33:35Z",
+      "primary_item": {
+        "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
+        "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "title_en": null,
+        "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+        "source": "Daily Digest",
+        "source_name": "AI HubToday"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     },
     {
@@ -111,7 +197,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T02:21:13Z",
+          "updated_at": "2026-12-27T05:11:58Z",
           "recency_basis": "updated_at"
         },
         {
@@ -150,7 +236,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-23T04:26:12Z",
-          "updated_at": "2026-12-27T02:21:13Z",
+          "updated_at": "2026-12-27T05:11:58Z",
           "recency_basis": "updated_at"
         },
         {
@@ -172,15 +258,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5941,
-      "importance": 0.5941,
-      "importance_score": 0.5941,
+      "score": 0.5938,
+      "importance": 0.5938,
+      "importance_score": 0.5938,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9992,
+        "recency": 0.9975,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -188,7 +274,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T14:05:25.276000Z",
-      "latest_at": "2026-12-27T02:21:13Z",
+      "latest_at": "2026-12-27T05:11:58Z",
       "primary_item": {
         "id": "4cb7df266b29252f7b3571a247d775c2ac42c281",
         "title": "AI 4.2 的第二大脑 — Claude、ChatGPT 和 Cursor 的一种开源内存 / Second Brain for AI 4.2 — One open-source memory for Claude, ChatGPT and Cursor",
@@ -205,7 +291,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
+      }
+    },
+    {
+      "story_id": "story_375f5e3f9318",
+      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "www.biometricupdate.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": null,
+          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "www.biometricupdate.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T02:55:38.352000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T23:38:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
+          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51068225",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T23:38:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.biometricupdate.com"
+      ],
+      "items": [
+        {
+          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": null,
+          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "www.biometricupdate.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T02:55:38.352000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T23:38:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
+          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
+          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
+          "title_en": "US bill would require identity checks to download certain AI models",
+          "title_original": "US bill would require identity checks to download certain AI models",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51068225",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T23:38:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5646,
+      "importance": 0.5646,
+      "importance_score": 0.5646,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9653,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T23:38:35Z",
+      "latest_at": "2026-12-27T02:55:38.352000Z",
+      "primary_item": {
+        "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+        "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+        "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+        "title_en": null,
+        "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "source": "www.biometricupdate.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     },
     {
@@ -229,7 +466,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-27T02:14:32Z",
+          "updated_at": "2026-12-27T05:11:58Z",
           "recency_basis": "updated_at"
         },
         {
@@ -268,7 +505,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-21T20:51:09Z",
-          "updated_at": "2026-12-27T02:14:32Z",
+          "updated_at": "2026-12-27T05:11:58Z",
           "recency_basis": "updated_at"
         },
         {
@@ -298,7 +535,7 @@
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9976,
+        "recency": 0.9975,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -306,7 +543,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T14:05:25.276000Z",
-      "latest_at": "2026-12-27T02:14:32Z",
+      "latest_at": "2026-12-27T05:11:58Z",
       "primary_item": {
         "id": "423a451c993415707edcc0d69e42b589b42e8614",
         "title": "GPT-6.2 Cyber​​ — OpenAI 针对漏洞、补丁和二进制文件的安全模型 / GPT-6.2 Cyber — OpenAI's security model for exploits, patches and binaries",
@@ -323,7 +560,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     },
     {
@@ -408,15 +645,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.559,
-      "importance": 0.559,
-      "importance_score": 0.559,
+      "score": 0.553,
+      "importance": 0.553,
+      "importance_score": 0.553,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8047,
+        "recency": 0.771,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -441,7 +678,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     },
     {
@@ -559,15 +796,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5568,
-      "importance": 0.5568,
-      "importance_score": 0.5568,
+      "score": 0.5498,
+      "importance": 0.5498,
+      "importance_score": 0.5498,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9222,
+        "recency": 0.8835,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -592,7 +829,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     },
     {
@@ -620,7 +857,7 @@
           "recency_basis": null
         },
         {
-          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
           "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
           "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -628,9 +865,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-26T16:19:19Z",
           "updated_at": null,
           "recency_basis": null
@@ -654,7 +891,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "epoch.ai",
         "hackernews"
       ],
@@ -676,7 +913,7 @@
           "recency_basis": null
         },
         {
-          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
           "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "title_zh": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
           "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -684,9 +921,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-26T16:19:19Z",
           "updated_at": null,
           "recency_basis": null
@@ -710,15 +947,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5487,
-      "importance": 0.5487,
-      "importance_score": 0.5487,
+      "score": 0.5421,
+      "importance": 0.5421,
+      "importance_score": 0.5421,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8771,
+        "recency": 0.8404,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -743,7 +980,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     },
     {
@@ -861,15 +1098,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5469,
-      "importance": 0.5469,
-      "importance_score": 0.5469,
+      "score": 0.5404,
+      "importance": 0.5404,
+      "importance_score": 0.5404,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8672,
+        "recency": 0.8308,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -894,7 +1131,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     },
     {
@@ -1012,15 +1249,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5404,
-      "importance": 0.5404,
-      "importance_score": 0.5404,
+      "score": 0.5342,
+      "importance": 0.5342,
+      "importance_score": 0.5342,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8313,
+        "recency": 0.7965,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1045,125 +1282,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
-      }
-    },
-    {
-      "story_id": "story_375f5e3f9318",
-      "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "195d264f1a216a5ce2024c700142cc33130317a8",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5388,
-      "importance": 0.5388,
-      "importance_score": 0.5388,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9609,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T23:38:35Z",
-      "latest_at": "2026-12-26T23:38:35Z",
-      "primary_item": {
-        "id": "195d264f1a216a5ce2024c700142cc33130317a8",
-        "title": "美国法案将要求身份检查才能下载某些人工智能模型 / US bill would require identity checks to download certain AI models",
-        "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-        "title_en": "US bill would require identity checks to download certain AI models",
-        "title_original": "US bill would require identity checks to download certain AI models",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     },
     {
@@ -1187,7 +1306,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T01:32:06Z",
+          "updated_at": "2026-12-27T04:59:45Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1226,7 +1345,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-15T17:55:40Z",
-          "updated_at": "2026-12-27T01:32:06Z",
+          "updated_at": "2026-12-27T04:59:45Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1248,15 +1367,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5919,
-      "importance": 0.5919,
-      "importance_score": 0.5919,
+      "score": 0.5932,
+      "importance": 0.5932,
+      "importance_score": 0.5932,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9875,
+        "recency": 0.9946,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1264,7 +1383,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-26T14:05:25.276000Z",
-      "latest_at": "2026-12-27T01:32:06Z",
+      "latest_at": "2026-12-27T04:59:45Z",
       "primary_item": {
         "id": "858ed1054b1ee5cff125620e283ba47766591df7",
         "title": "Figma for ChatGPT — 设计、规范并移交给代码，无需离开 ChatGPT / Figma for ChatGPT — Design, spec and hand off to code without leaving ChatGPT",
@@ -1281,7 +1400,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T02:28:04.278023Z"
+        "scored_at": "2026-12-27T05:26:06.976604Z"
       }
     }
   ]
