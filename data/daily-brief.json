@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T01:21:47.330011Z",
+  "generated_at": "2026-12-28T02:25:54.590555Z",
   "window_hours": 24,
-  "total_items": 14,
+  "total_items": 20,
   "items": [
     {
       "story_id": "story_e829d3f7d9d4",
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8766,
-      "importance": 0.8766,
-      "importance_score": 0.8766,
+      "score": 0.8743,
+      "importance": 0.8743,
+      "importance_score": 0.8743,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.859,
+        "recency": 0.8459,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,7 +154,351 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
+      }
+    },
+    {
+      "story_id": "story_98caaf248b10",
+      "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+      "url": "https://www.aibase.com/news/43128",
+      "primary_url": "https://www.aibase.com/news/43128",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_en": null,
+          "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43128",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:25:54.590555Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+          "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "title_en": null,
+          "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43128",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:25:54.590555Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:25:54.590555Z",
+      "latest_at": "2026-12-28T02:25:54.590555Z",
+      "primary_item": {
+        "id": "e3cd095b20bdffccdf74abe795462e5f12f60067",
+        "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+        "title_zh": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+        "title_en": null,
+        "title_original": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43128",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:29:46.172430Z"
+      }
+    },
+    {
+      "story_id": "story_48e3a20692e9",
+      "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+      "url": "https://www.aibase.com/news/43127",
+      "primary_url": "https://www.aibase.com/news/43127",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+          "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_en": null,
+          "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43127",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:25:54.590555Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+          "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "title_en": null,
+          "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43127",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:25:54.590555Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:25:54.590555Z",
+      "latest_at": "2026-12-28T02:25:54.590555Z",
+      "primary_item": {
+        "id": "36e10a0fc9a0d9212b83e8df77846df1919de122",
+        "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "title_zh": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "title_en": null,
+        "title_original": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43127",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:29:46.172430Z"
+      }
+    },
+    {
+      "story_id": "story_7be6223c7a73",
+      "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+      "url": "https://www.aibase.com/news/43126",
+      "primary_url": "https://www.aibase.com/news/43126",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_en": null,
+          "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43126",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:25:54.590555Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+          "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "title_en": null,
+          "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43126",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:25:54.590555Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:25:54.590555Z",
+      "latest_at": "2026-12-28T02:25:54.590555Z",
+      "primary_item": {
+        "id": "d9280bdcdaa5b6e8d0ed518a99e9b35d92ff33c4",
+        "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "title_zh": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "title_en": null,
+        "title_original": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43126",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:29:46.172430Z"
+      }
+    },
+    {
+      "story_id": "story_1a36ae429d31",
+      "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+      "url": "https://www.aibase.com/news/43125",
+      "primary_url": "https://www.aibase.com/news/43125",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "title_zh": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "title_en": null,
+          "title_original": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43125",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:25:54.590555Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "title_zh": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "title_en": null,
+          "title_original": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43125",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T02:25:54.590555Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T02:25:54.590555Z",
+      "latest_at": "2026-12-28T02:25:54.590555Z",
+      "primary_item": {
+        "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+        "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+        "title_zh": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+        "title_en": null,
+        "title_original": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43125",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -206,15 +550,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7648,
+      "importance": 0.7648,
+      "importance_score": 0.7648,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9847,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -240,7 +584,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
+      }
+    },
+    {
+      "story_id": "story_95a9af6797d9",
+      "title": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "primary_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_zh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+          "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-27T19:32:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "bd09ce3cd5619801c44d455f83d6f724fc4e5a73",
+          "title": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学 / Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_zh": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学",
+          "title_en": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_original": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:57:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Slashdot",
+        "TechCrunch AI"
+      ],
+      "items": [
+        {
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_zh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+          "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-27T19:32:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "bd09ce3cd5619801c44d455f83d6f724fc4e5a73",
+          "title": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学 / Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_zh": "谷歌表示正在添加护栏以防止 Gemini 削弱密码学",
+          "title_en": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_original": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:57:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6442,
+      "importance": 0.6442,
+      "importance_score": 0.6442,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5688,
+        "source_tier": 0.58,
+        "ai_relevance": 0.79,
+        "recency": 0.9053,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:32:22Z",
+      "latest_at": "2026-12-28T00:57:00Z",
+      "primary_item": {
+        "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+        "title": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "title_zh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+        "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -292,15 +754,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7648,
+      "importance": 0.7648,
+      "importance_score": 0.7648,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9847,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -326,7 +788,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -378,15 +840,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7648,
+      "importance": 0.7648,
+      "importance_score": 0.7648,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9847,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -412,7 +874,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -530,15 +992,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5676,
-      "importance": 0.5676,
-      "importance_score": 0.5676,
+      "score": 0.5649,
+      "importance": 0.5649,
+      "importance_score": 0.5649,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9824,
+        "recency": 0.9673,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -563,7 +1025,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -681,15 +1143,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5632,
-      "importance": 0.5632,
-      "importance_score": 0.5632,
+      "score": 0.5606,
+      "importance": 0.5606,
+      "importance_score": 0.5606,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.958,
+        "recency": 0.9434,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -714,7 +1176,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -799,15 +1261,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5613,
-      "importance": 0.5613,
-      "importance_score": 0.5613,
+      "score": 0.559,
+      "importance": 0.559,
+      "importance_score": 0.559,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.817,
+        "recency": 0.8045,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -832,7 +1294,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -950,15 +1412,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5493,
-      "importance": 0.5493,
-      "importance_score": 0.5493,
+      "score": 0.5468,
+      "importance": 0.5468,
+      "importance_score": 0.5468,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8803,
+        "recency": 0.8668,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -983,7 +1445,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -1101,15 +1563,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5493,
-      "importance": 0.5493,
-      "importance_score": 0.5493,
+      "score": 0.5468,
+      "importance": 0.5468,
+      "importance_score": 0.5468,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8803,
+        "recency": 0.8668,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1134,7 +1596,361 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
+      }
+    },
+    {
+      "story_id": "story_6cf91f35383d",
+      "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+      "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "primary_url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ab63d3452e617fac104bf905eff191932749d745",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": null,
+          "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.643000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_original": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T16:54:40Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "ab63d3452e617fac104bf905eff191932749d745",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": null,
+          "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.643000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_original": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T16:54:40Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5436,
+      "importance": 0.5436,
+      "importance_score": 0.5436,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.988,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T16:54:40Z",
+      "latest_at": "2026-12-28T01:35:35.643000Z",
+      "primary_item": {
+        "id": "ab63d3452e617fac104bf905eff191932749d745",
+        "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "title_en": null,
+        "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:29:46.172430Z"
+      }
+    },
+    {
+      "story_id": "story_5989ffc22b22",
+      "title": "AI 在 2027 年不会做的事",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "primary_url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "arnoldkling.substack.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+          "title": "AI 在 2027 年不会做的事",
+          "title_zh": "AI 在 2027 年不会做的事",
+          "title_en": null,
+          "title_original": "AI 在 2027 年不会做的事",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "arnoldkling.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:19:44.442000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "AI 在 2027 年不会做的事 / Things AI won't do in 2027",
+          "title_zh": "AI 在 2027 年不会做的事",
+          "title_en": "Things AI won't do in 2027",
+          "title_original": "Things AI won't do in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "arnoldkling.substack.com"
+      ],
+      "items": [
+        {
+          "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+          "title": "AI 在 2027 年不会做的事",
+          "title_zh": "AI 在 2027 年不会做的事",
+          "title_en": null,
+          "title_original": "AI 在 2027 年不会做的事",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "arnoldkling.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:19:44.442000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "AI 在 2027 年不会做的事 / Things AI won't do in 2027",
+          "title_zh": "AI 在 2027 年不会做的事",
+          "title_en": "Things AI won't do in 2027",
+          "title_original": "Things AI won't do in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.543,
+      "importance": 0.543,
+      "importance_score": 0.543,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9842,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:18:59Z",
+      "latest_at": "2026-12-28T01:19:44.442000Z",
+      "primary_item": {
+        "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+        "title": "AI 在 2027 年不会做的事",
+        "title_zh": "AI 在 2027 年不会做的事",
+        "title_en": null,
+        "title_original": "AI 在 2027 年不会做的事",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "source": "arnoldkling.substack.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:29:46.172430Z"
+      }
+    },
+    {
+      "story_id": "story_11300e5ee784",
+      "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "primary_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5404,
+      "importance": 0.5404,
+      "importance_score": 0.5404,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9701,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T00:19:36Z",
+      "latest_at": "2026-12-28T00:19:36Z",
+      "primary_item": {
+        "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
+        "title": "2050 年的人工智能：三个痴迷和一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+        "title_zh": "2050 年的人工智能：三个痴迷和一个乌托邦",
+        "title_en": "AI in 2050: Three obsessions and a utopia",
+        "title_original": "AI in 2050: Three obsessions and a utopia",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -1252,15 +2068,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5381,
-      "importance": 0.5381,
-      "importance_score": 0.5381,
+      "score": 0.5358,
+      "importance": 0.5358,
+      "importance_score": 0.5358,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8181,
+        "recency": 0.8056,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1285,125 +2101,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
-      }
-    },
-    {
-      "story_id": "story_27a90c9c6021",
-      "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "primary_url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "708dec86bd4e12e7e20193fce8c2cae999d36608",
-          "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-          "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
-          "title_en": "US AI Compute to More Than Quintuple by 2028",
-          "title_original": "US AI Compute to More Than Quintuple by 2028",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T21:24:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "bf5af0fca00fdf53bf26baa849f7fe9ec8240c31",
-          "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-          "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
-          "title_en": "US AI Compute to More Than Quintuple by 2028",
-          "title_original": "US AI Compute to More Than Quintuple by 2028",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51078365",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T21:24:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "708dec86bd4e12e7e20193fce8c2cae999d36608",
-          "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-          "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
-          "title_en": "US AI Compute to More Than Quintuple by 2028",
-          "title_original": "US AI Compute to More Than Quintuple by 2028",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T21:24:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "bf5af0fca00fdf53bf26baa849f7fe9ec8240c31",
-          "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-          "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
-          "title_en": "US AI Compute to More Than Quintuple by 2028",
-          "title_original": "US AI Compute to More Than Quintuple by 2028",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51078365",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T21:24:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5358,
-      "importance": 0.5358,
-      "importance_score": 0.5358,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9445,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T21:24:28Z",
-      "latest_at": "2026-12-27T21:24:28Z",
-      "primary_item": {
-        "id": "708dec86bd4e12e7e20193fce8c2cae999d36608",
-        "title": "到 2028 年，美国人工智能计算量将增加五倍以上 / US AI Compute to More Than Quintuple by 2028",
-        "title_zh": "到 2028 年，美国人工智能计算量将增加五倍以上",
-        "title_en": "US AI Compute to More Than Quintuple by 2028",
-        "title_original": "US AI Compute to More Than Quintuple by 2028",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
@@ -1488,15 +2186,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5613,
-      "importance": 0.5613,
-      "importance_score": 0.5613,
+      "score": 0.559,
+      "importance": 0.559,
+      "importance_score": 0.559,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.817,
+        "recency": 0.8045,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1521,164 +2219,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     },
     {
-      "story_id": "story_1c92737eefd3",
-      "title": "我的无 AI 游戏开发框架 / My framework for AI-free game dev",
-      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev",
-      "primary_url": "https://www.joelotter.com/posts/2026/12/ai-free-dev",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_e488479dd57b",
+      "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+      "primary_url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "f9fdf13cf5d3b11ac5a5030635b24a093f7bc4ad",
-          "title": "我的无 AI 游戏开发框架 / My framework for AI-free game dev",
-          "title_zh": "我的无 AI 游戏开发框架",
-          "title_en": "My framework for AI-free game dev",
-          "title_original": "My framework for AI-free game dev",
+          "id": "c531388d2088558fcc50fc14c28fd630fcc555fa",
+          "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T22:34:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "880d38edb77fa5f77e8a4be8003efc25b4ea42d2",
-          "title": "我的无 AI 游戏开发框架 / My framework for AI-free game dev",
-          "title_zh": "我的无 AI 游戏开发框架",
-          "title_en": "My framework for AI-free game dev",
-          "title_original": "My framework for AI-free game dev",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51078967",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T22:34:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f9fdf13cf5d3b11ac5a5030635b24a093f7bc4ad",
-          "title": "我的无 AI 游戏开发框架 / My framework for AI-free game dev",
-          "title_zh": "我的无 AI 游戏开发框架",
-          "title_en": "My framework for AI-free game dev",
-          "title_original": "My framework for AI-free game dev",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T22:34:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "880d38edb77fa5f77e8a4be8003efc25b4ea42d2",
-          "title": "我的无 AI 游戏开发框架 / My framework for AI-free game dev",
-          "title_zh": "我的无 AI 游戏开发框架",
-          "title_en": "My framework for AI-free game dev",
-          "title_original": "My framework for AI-free game dev",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51078967",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T22:34:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5387,
-      "importance": 0.5387,
-      "importance_score": 0.5387,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9606,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T22:34:42Z",
-      "latest_at": "2026-12-27T22:34:42Z",
-      "primary_item": {
-        "id": "f9fdf13cf5d3b11ac5a5030635b24a093f7bc4ad",
-        "title": "我的无 AI 游戏开发框架 / My framework for AI-free game dev",
-        "title_zh": "我的无 AI 游戏开发框架",
-        "title_en": "My framework for AI-free game dev",
-        "title_original": "My framework for AI-free game dev",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
-      }
-    },
-    {
-      "story_id": "story_97679ed5dd68",
-      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-      "url": "https://osaidefense.org",
-      "primary_url": "https://osaidefense.org",
-      "source": "osaidefense.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_en": null,
-          "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://osaidefense.org",
-          "source": "osaidefense.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T07:43:21.776000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://osaidefense.org",
+          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z",
+          "published_at": "2026-12-27T22:55:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6f8819ce4a2265ed076c939dae9fdbef18e6fbae",
+          "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079145",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T22:55:25Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1686,78 +2266,78 @@
       "source_count": 2,
       "source_names": [
         "Hacker News",
-        "osaidefense.org"
+        "hackernews"
       ],
       "items": [
         {
-          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_en": null,
-          "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "id": "c531388d2088558fcc50fc14c28fd630fcc555fa",
+          "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://osaidefense.org",
-          "source": "osaidefense.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T07:43:21.776000Z",
+          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T22:55:25Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "id": "6f8819ce4a2265ed076c939dae9fdbef18e6fbae",
+          "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+          "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z",
+          "url": "https://news.ycombinator.com/item?id=51079145",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T22:55:25Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5053,
-      "importance": 0.5053,
-      "importance_score": 0.5053,
+      "score": 0.5369,
+      "importance": 0.5369,
+      "importance_score": 0.5369,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7751,
+        "recency": 0.9506,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T04:16:32Z",
-      "latest_at": "2026-12-27T07:43:21.776000Z",
+      "earliest_at": "2026-12-27T22:55:25Z",
+      "latest_at": "2026-12-27T22:55:25Z",
       "primary_item": {
-        "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-        "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-        "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-        "title_en": null,
-        "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+        "id": "c531388d2088558fcc50fc14c28fd630fcc555fa",
+        "title": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理 / Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+        "title_zh": "优化单个 GB10 上的 DeepSeek-v4.1-Flash-1214 推理",
+        "title_en": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+        "title_original": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://osaidefense.org",
-        "source": "osaidefense.org",
-        "source_name": "Buzzing"
+        "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T01:30:17.036129Z"
+        "scored_at": "2026-12-28T02:29:46.172430Z"
       }
     }
   ]
