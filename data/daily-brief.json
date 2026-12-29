@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:30:33.879291Z",
+  "generated_at": "2026-12-29T05:30:32.153099Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8164,
-      "importance": 0.8164,
-      "importance_score": 0.8164,
+      "score": 0.8121,
+      "importance": 0.8121,
+      "importance_score": 0.8121,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8469,
+        "recency": 0.8228,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8164,
-      "importance": 0.8164,
-      "importance_score": 0.8164,
+      "score": 0.8121,
+      "importance": 0.8121,
+      "importance_score": 0.8121,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8469,
+        "recency": 0.8228,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
+      }
+    },
+    {
+      "story_id": "story_07462e3c706e",
+      "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+      "url": "https://www.aibase.com/news/43157",
+      "primary_url": "https://www.aibase.com/news/43157",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6257fb9935659ba79ae1b70fda36e70d91d3a995",
+          "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+          "title_zh": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+          "title_en": null,
+          "title_original": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43157",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T05:30:32.153099Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6257fb9935659ba79ae1b70fda36e70d91d3a995",
+          "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+          "title_zh": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+          "title_en": null,
+          "title_original": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43157",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T05:30:32.153099Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T05:30:32.153099Z",
+      "latest_at": "2026-12-29T05:30:32.153099Z",
+      "primary_item": {
+        "id": "6257fb9935659ba79ae1b70fda36e70d91d3a995",
+        "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+        "title_zh": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+        "title_en": null,
+        "title_original": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43157",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -226,15 +312,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9715,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -260,7 +346,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -312,15 +398,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7625,
+      "importance": 0.7625,
+      "importance_score": 0.7625,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9715,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -346,7 +432,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -398,15 +484,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7653,
-      "importance": 0.7653,
-      "importance_score": 0.7653,
+      "score": 0.7603,
+      "importance": 0.7603,
+      "importance_score": 0.7603,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9873,
+        "recency": 0.9592,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -432,7 +518,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -484,15 +570,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7653,
-      "importance": 0.7653,
-      "importance_score": 0.7653,
+      "score": 0.7603,
+      "importance": 0.7603,
+      "importance_score": 0.7603,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9873,
+        "recency": 0.9592,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -518,7 +604,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -570,15 +656,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7653,
-      "importance": 0.7653,
-      "importance_score": 0.7653,
+      "score": 0.7603,
+      "importance": 0.7603,
+      "importance_score": 0.7603,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9873,
+        "recency": 0.9592,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -604,93 +690,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
-      }
-    },
-    {
-      "story_id": "story_ddf64871073e",
-      "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-      "url": "https://www.aibase.com/news/43152",
-      "primary_url": "https://www.aibase.com/news/43152",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
-          "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-          "title_zh": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-          "title_en": null,
-          "title_original": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43152",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T02:37:38.568630Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
-          "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-          "title_zh": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-          "title_en": null,
-          "title_original": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43152",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T02:37:38.568630Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7653,
-      "importance": 0.7653,
-      "importance_score": 0.7653,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9873,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T02:37:38.568630Z",
-      "latest_at": "2026-12-29T02:37:38.568630Z",
-      "primary_item": {
-        "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
-        "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-        "title_zh": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-        "title_en": null,
-        "title_original": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43152",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -873,15 +873,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.6054,
-      "importance": 0.6054,
-      "importance_score": 0.6054,
+      "score": 0.6007,
+      "importance": 0.6007,
+      "importance_score": 0.6007,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9146,
+        "recency": 0.8885,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -906,7 +906,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -930,7 +930,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-18T12:41:32Z",
-          "updated_at": "2026-12-29T03:29:33Z",
+          "updated_at": "2026-12-29T05:29:59Z",
           "recency_basis": "updated_at"
         },
         {
@@ -969,7 +969,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-18T12:41:32Z",
-          "updated_at": "2026-12-29T03:29:33Z",
+          "updated_at": "2026-12-29T05:29:59Z",
           "recency_basis": "updated_at"
         },
         {
@@ -999,7 +999,7 @@
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9998,
+        "recency": 0.9999,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1007,7 +1007,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-28T14:00:02.734000Z",
-      "latest_at": "2026-12-29T03:29:33Z",
+      "latest_at": "2026-12-29T05:29:59Z",
       "primary_item": {
         "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
         "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
@@ -1024,26 +1024,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
-      "story_id": "story_8d585b49b2e5",
-      "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
-      "url": "https://www.aibase.com/news/43154",
-      "primary_url": "https://www.aibase.com/news/43154",
+      "story_id": "story_ddf64871073e",
+      "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
+      "url": "https://www.aibase.com/news/43152",
+      "primary_url": "https://www.aibase.com/news/43152",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "dfa70969f705d21c4400ac0b8b4be603df7e290d",
-          "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
-          "title_zh": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+          "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
+          "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
+          "title_zh": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
           "title_en": null,
-          "title_original": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+          "title_original": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43154",
+          "url": "https://www.aibase.com/news/43152",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1058,14 +1058,14 @@
       ],
       "items": [
         {
-          "id": "dfa70969f705d21c4400ac0b8b4be603df7e290d",
-          "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
-          "title_zh": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+          "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
+          "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
+          "title_zh": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
           "title_en": null,
-          "title_original": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+          "title_original": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43154",
+          "url": "https://www.aibase.com/news/43152",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1076,15 +1076,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7653,
-      "importance": 0.7653,
-      "importance_score": 0.7653,
+      "score": 0.7603,
+      "importance": 0.7603,
+      "importance_score": 0.7603,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9873,
+        "recency": 0.9592,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1095,14 +1095,14 @@
       "earliest_at": "2026-12-29T02:37:38.568630Z",
       "latest_at": "2026-12-29T02:37:38.568630Z",
       "primary_item": {
-        "id": "dfa70969f705d21c4400ac0b8b4be603df7e290d",
-        "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
-        "title_zh": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+        "id": "020ab71365ed812d00c5f4afb92610e93fbe0711",
+        "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
+        "title_zh": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
         "title_en": null,
-        "title_original": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+        "title_original": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43154",
+        "url": "https://www.aibase.com/news/43152",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1110,7 +1110,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -1228,15 +1228,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.57,
-      "importance": 0.57,
-      "importance_score": 0.57,
+      "score": 0.5649,
+      "importance": 0.5649,
+      "importance_score": 0.5649,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9955,
+        "recency": 0.9671,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1261,7 +1261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -1412,15 +1412,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5653,
-      "importance": 0.5653,
-      "importance_score": 0.5653,
+      "score": 0.5611,
+      "importance": 0.5611,
+      "importance_score": 0.5611,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8307,
+        "recency": 0.8071,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1445,7 +1445,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -1563,15 +1563,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5599,
-      "importance": 0.5599,
-      "importance_score": 0.5599,
+      "score": 0.5551,
+      "importance": 0.5551,
+      "importance_score": 0.5551,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9396,
+        "recency": 0.9129,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1596,7 +1596,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -1714,15 +1714,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5554,
-      "importance": 0.5554,
-      "importance_score": 0.5554,
+      "score": 0.5507,
+      "importance": 0.5507,
+      "importance_score": 0.5507,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9146,
+        "recency": 0.8885,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1747,30 +1747,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
-      "story_id": "story_322616a459c1",
-      "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
-      "url": "https://www.aibase.com/news/43149",
-      "primary_url": "https://www.aibase.com/news/43149",
+      "story_id": "story_8d585b49b2e5",
+      "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+      "url": "https://www.aibase.com/news/43154",
+      "primary_url": "https://www.aibase.com/news/43154",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
-          "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
-          "title_zh": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+          "id": "dfa70969f705d21c4400ac0b8b4be603df7e290d",
+          "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+          "title_zh": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
           "title_en": null,
-          "title_original": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+          "title_original": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43149",
+          "url": "https://www.aibase.com/news/43154",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T01:31:19.554794Z",
+          "published_at": "2026-12-29T02:37:38.568630Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1781,33 +1781,33 @@
       ],
       "items": [
         {
-          "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
-          "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
-          "title_zh": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+          "id": "dfa70969f705d21c4400ac0b8b4be603df7e290d",
+          "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+          "title_zh": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
           "title_en": null,
-          "title_original": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+          "title_original": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43149",
+          "url": "https://www.aibase.com/news/43154",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T01:31:19.554794Z",
+          "published_at": "2026-12-29T02:37:38.568630Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7625,
-      "importance": 0.7625,
-      "importance_score": 0.7625,
+      "score": 0.7603,
+      "importance": 0.7603,
+      "importance_score": 0.7603,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9717,
+        "recency": 0.9592,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1815,17 +1815,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T01:31:19.554794Z",
-      "latest_at": "2026-12-29T01:31:19.554794Z",
+      "earliest_at": "2026-12-29T02:37:38.568630Z",
+      "latest_at": "2026-12-29T02:37:38.568630Z",
       "primary_item": {
-        "id": "88b461033e4730ec0c758759f1fceaab2e98ddc4",
-        "title": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
-        "title_zh": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+        "id": "dfa70969f705d21c4400ac0b8b4be603df7e290d",
+        "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+        "title_zh": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
         "title_en": null,
-        "title_original": "2026年漏洞激增超10.7万个，2027年AI或推高安全修补需求",
+        "title_original": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43149",
+        "url": "https://www.aibase.com/news/43154",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1833,7 +1833,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
+      }
+    },
+    {
+      "story_id": "story_2674dc57ea54",
+      "title": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "primary_url": "https://emeraldbook.org/news/dec-2526-2",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
+          "title": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_zh": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的",
+          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "56e427c392eefa340a29f4124aec8a8d5df77c81",
+          "title": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_zh": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的",
+          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51098769",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
+          "title": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_zh": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的",
+          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "56e427c392eefa340a29f4124aec8a8d5df77c81",
+          "title": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_zh": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的",
+          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51098769",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5425,
+      "importance": 0.5425,
+      "importance_score": 0.5425,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9816,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T04:13:21Z",
+      "latest_at": "2026-12-29T04:13:21Z",
+      "primary_item": {
+        "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
+        "title": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+        "title_zh": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的",
+        "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+        "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://emeraldbook.org/news/dec-2526-2",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -1951,15 +2069,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5462,
-      "importance": 0.5462,
-      "importance_score": 0.5462,
+      "score": 0.5418,
+      "importance": 0.5418,
+      "importance_score": 0.5418,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8633,
+        "recency": 0.8388,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1984,7 +2102,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -2102,15 +2220,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5403,
-      "importance": 0.5403,
-      "importance_score": 0.5403,
+      "score": 0.5361,
+      "importance": 0.5361,
+      "importance_score": 0.5361,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8307,
+        "recency": 0.8071,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2135,125 +2253,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
-      }
-    },
-    {
-      "story_id": "story_2f58dbab4af4",
-      "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq",
-      "primary_url": "https://omalled.com/projects/apps/uncraq",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
-          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://omalled.com/projects/apps/uncraq",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T00:28:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "26b80b5f1bb6b64569a87936affbcda52cf182be",
-          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51096951",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T00:28:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
-          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://omalled.com/projects/apps/uncraq",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T00:28:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "26b80b5f1bb6b64569a87936affbcda52cf182be",
-          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51096951",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T00:28:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5381,
-      "importance": 0.5381,
-      "importance_score": 0.5381,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9571,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T00:28:19Z",
-      "latest_at": "2026-12-29T00:28:19Z",
-      "primary_item": {
-        "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
-        "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-        "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-        "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-        "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://omalled.com/projects/apps/uncraq",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     },
     {
@@ -2338,15 +2338,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5369,
-      "importance": 0.5369,
-      "importance_score": 0.5369,
+      "score": 0.532,
+      "importance": 0.532,
+      "importance_score": 0.532,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9506,
+        "recency": 0.9235,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2371,7 +2371,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T03:34:23.618972Z"
+        "scored_at": "2026-12-29T05:34:19.367423Z"
       }
     }
   ]
