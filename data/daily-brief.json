@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:30:29.330976Z",
+  "generated_at": "2026-12-29T07:23:25.679689Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.81,
-      "importance": 0.81,
-      "importance_score": 0.81,
+      "score": 0.8081,
+      "importance": 0.8081,
+      "importance_score": 0.8081,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.811,
+        "recency": 0.8007,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.81,
-      "importance": 0.81,
-      "importance_score": 0.81,
+      "score": 0.8081,
+      "importance": 0.8081,
+      "importance_score": 0.8081,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.811,
+        "recency": 0.8007,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
+      }
+    },
+    {
+      "story_id": "story_0ba178071aa2",
+      "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+      "url": "https://www.aibase.com/news/43161",
+      "primary_url": "https://www.aibase.com/news/43161",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
+          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+          "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+          "title_en": null,
+          "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43161",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T07:23:25.679689Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
+          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+          "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+          "title_en": null,
+          "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43161",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T07:23:25.679689Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T07:23:25.679689Z",
+      "latest_at": "2026-12-29T07:23:25.679689Z",
+      "primary_item": {
+        "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
+        "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+        "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+        "title_en": null,
+        "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43161",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -226,15 +312,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7653,
+      "importance": 0.7653,
+      "importance_score": 0.7653,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9873,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -260,7 +346,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -312,15 +398,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7653,
+      "importance": 0.7653,
+      "importance_score": 0.7653,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9873,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -346,7 +432,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -398,15 +484,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7653,
+      "importance": 0.7653,
+      "importance_score": 0.7653,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9873,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -432,7 +518,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -484,15 +570,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.765,
-      "importance": 0.765,
-      "importance_score": 0.765,
+      "score": 0.7628,
+      "importance": 0.7628,
+      "importance_score": 0.7628,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9857,
+        "recency": 0.9732,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -518,7 +604,223 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
+      }
+    },
+    {
+      "story_id": "story_b56855bb1b26",
+      "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "primary_url": "https://emeraldbook.org/news/dec-2526-2",
+      "source": "emeraldbook.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "title_en": null,
+          "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "emeraldbook.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T05:35:41.277000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "0a8a0fcd1012fd7ff9254c80bda8ef2621e5ca69",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Every \"rogue AI\" incident was prompted to go rogue",
+          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
+          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3b14540e69b4282a5bd666f5610d82b55866d76d",
+          "title": "每一次“流氓AI”事件都促使其走向流氓 / Every \"rogue AI\" incident was prompted to go rogue",
+          "title_zh": "每一次“流氓AI”事件都促使其走向流氓",
+          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
+          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51098769",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "56e427c392eefa340a29f4124aec8a8d5df77c81",
+          "title": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_zh": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的",
+          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51098769",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 5,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "emeraldbook.org",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "title_en": null,
+          "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "emeraldbook.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T05:35:41.277000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "0a8a0fcd1012fd7ff9254c80bda8ef2621e5ca69",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Every \"rogue AI\" incident was prompted to go rogue",
+          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
+          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3b14540e69b4282a5bd666f5610d82b55866d76d",
+          "title": "每一次“流氓AI”事件都促使其走向流氓 / Every \"rogue AI\" incident was prompted to go rogue",
+          "title_zh": "每一次“流氓AI”事件都促使其走向流氓",
+          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
+          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51098769",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
+          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://emeraldbook.org/news/dec-2526-2",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "56e427c392eefa340a29f4124aec8a8d5df77c81",
+          "title": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_zh": "没有一个案例：每一起“流氓人工智能”事件是如何促使其走向流氓的",
+          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51098769",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T04:13:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.6162,
+      "importance": 0.6162,
+      "importance_score": 0.6162,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9744,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T04:13:21Z",
+      "latest_at": "2026-12-29T05:35:41.277000Z",
+      "primary_item": {
+        "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
+        "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+        "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+        "title_en": null,
+        "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://emeraldbook.org/news/dec-2526-2",
+        "source": "emeraldbook.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -570,15 +872,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7578,
+      "importance": 0.7578,
+      "importance_score": 0.7578,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9576,
+        "recency": 0.9455,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -604,93 +906,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
-      }
-    },
-    {
-      "story_id": "story_db7c2dd4a246",
-      "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-      "url": "https://www.aibase.com/news/43156",
-      "primary_url": "https://www.aibase.com/news/43156",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
-          "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-          "title_zh": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-          "title_en": null,
-          "title_original": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43156",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T03:30:33.879291Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
-          "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-          "title_zh": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-          "title_en": null,
-          "title_original": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43156",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T03:30:33.879291Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9576,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T03:30:33.879291Z",
-      "latest_at": "2026-12-29T03:30:33.879291Z",
-      "primary_item": {
-        "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
-        "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-        "title_zh": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-        "title_en": null,
-        "title_original": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43156",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -873,15 +1089,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5984,
-      "importance": 0.5984,
-      "importance_score": 0.5984,
+      "score": 0.5965,
+      "importance": 0.5965,
+      "importance_score": 0.5965,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8758,
+        "recency": 0.8647,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -906,7 +1122,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -930,7 +1146,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-18T12:41:32Z",
-          "updated_at": "2026-12-29T06:26:29Z",
+          "updated_at": "2026-12-29T07:26:07Z",
           "recency_basis": "updated_at"
         },
         {
@@ -969,7 +1185,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-18T12:41:32Z",
-          "updated_at": "2026-12-29T06:26:29Z",
+          "updated_at": "2026-12-29T07:26:07Z",
           "recency_basis": "updated_at"
         },
         {
@@ -991,15 +1207,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.594,
-      "importance": 0.594,
-      "importance_score": 0.594,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.999,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1007,7 +1223,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-28T14:00:02.734000Z",
-      "latest_at": "2026-12-29T06:26:29Z",
+      "latest_at": "2026-12-29T07:26:07Z",
       "primary_item": {
         "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
         "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
@@ -1024,30 +1240,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
-      "story_id": "story_d78064c2518a",
-      "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-      "url": "https://www.aibase.com/news/43150",
-      "primary_url": "https://www.aibase.com/news/43150",
+      "story_id": "story_db7c2dd4a246",
+      "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
+      "url": "https://www.aibase.com/news/43156",
+      "primary_url": "https://www.aibase.com/news/43156",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
-          "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-          "title_zh": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+          "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
+          "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
+          "title_zh": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
           "title_en": null,
-          "title_original": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+          "title_original": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43150",
+          "url": "https://www.aibase.com/news/43156",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T02:37:38.568630Z",
+          "published_at": "2026-12-29T03:30:33.879291Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1058,18 +1274,18 @@
       ],
       "items": [
         {
-          "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
-          "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-          "title_zh": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+          "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
+          "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
+          "title_zh": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
           "title_en": null,
-          "title_original": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+          "title_original": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43150",
+          "url": "https://www.aibase.com/news/43156",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T02:37:38.568630Z",
+          "published_at": "2026-12-29T03:30:33.879291Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1092,17 +1308,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T02:37:38.568630Z",
-      "latest_at": "2026-12-29T02:37:38.568630Z",
+      "earliest_at": "2026-12-29T03:30:33.879291Z",
+      "latest_at": "2026-12-29T03:30:33.879291Z",
       "primary_item": {
-        "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
-        "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-        "title_zh": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+        "id": "9533699bf4d8d0230fb0adc4bf9129231556ed20",
+        "title": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
+        "title_zh": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
         "title_en": null,
-        "title_original": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+        "title_original": "三星“安卓本”再曝新料！Bixby 代码暗示锁屏 AI 键唤醒与文本拖放",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43150",
+        "url": "https://www.aibase.com/news/43156",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1110,158 +1326,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
-      }
-    },
-    {
-      "story_id": "story_b56855bb1b26",
-      "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-      "url": "https://emeraldbook.org/news/dec-2526-2",
-      "primary_url": "https://emeraldbook.org/news/dec-2526-2",
-      "source": "emeraldbook.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": null,
-          "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "emeraldbook.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T05:35:41.277000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0a8a0fcd1012fd7ff9254c80bda8ef2621e5ca69",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Every \"rogue AI\" incident was prompted to go rogue",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
-          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "emeraldbook.org"
-      ],
-      "items": [
-        {
-          "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": null,
-          "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "emeraldbook.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T05:35:41.277000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0a8a0fcd1012fd7ff9254c80bda8ef2621e5ca69",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Every \"rogue AI\" incident was prompted to go rogue",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
-          "title_original": "Every \"rogue AI\" incident was prompted to go rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "23181a51799ea3b335d918d59f9d9cdaf3f768a9",
-          "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的 / Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-          "title_en": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "title_original": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://emeraldbook.org/news/dec-2526-2",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T04:13:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5684,
-      "importance": 0.5684,
-      "importance_score": 0.5684,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9869,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T04:13:21Z",
-      "latest_at": "2026-12-29T05:35:41.277000Z",
-      "primary_item": {
-        "id": "4d2c872b2e96bfc998165cc74e4df1e5ee3e3055",
-        "title": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-        "title_zh": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-        "title_en": null,
-        "title_original": "并非个例：每一起“失控 AI”事件都是如何被诱导走向失控的",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://emeraldbook.org/news/dec-2526-2",
-        "source": "emeraldbook.org",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -1379,15 +1444,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5624,
-      "importance": 0.5624,
-      "importance_score": 0.5624,
+      "score": 0.5602,
+      "importance": 0.5602,
+      "importance_score": 0.5602,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9533,
+        "recency": 0.9412,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1412,7 +1477,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -1563,15 +1628,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.559,
-      "importance": 0.559,
-      "importance_score": 0.559,
+      "score": 0.5572,
+      "importance": 0.5572,
+      "importance_score": 0.5572,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7955,
+        "recency": 0.7854,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1596,7 +1661,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -1714,15 +1779,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5528,
-      "importance": 0.5528,
-      "importance_score": 0.5528,
+      "score": 0.5507,
+      "importance": 0.5507,
+      "importance_score": 0.5507,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8998,
+        "recency": 0.8884,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1747,7 +1812,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -1865,15 +1930,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5484,
-      "importance": 0.5484,
-      "importance_score": 0.5484,
+      "score": 0.5465,
+      "importance": 0.5465,
+      "importance_score": 0.5465,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8758,
+        "recency": 0.8647,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1898,26 +1963,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
-      "story_id": "story_cc787063ecdc",
-      "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-      "url": "https://www.aibase.com/news/43151",
-      "primary_url": "https://www.aibase.com/news/43151",
+      "story_id": "story_d78064c2518a",
+      "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+      "url": "https://www.aibase.com/news/43150",
+      "primary_url": "https://www.aibase.com/news/43150",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "54474d6f84e0f81539cfe3343830b459c556f847",
-          "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-          "title_zh": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+          "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
+          "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+          "title_zh": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
           "title_en": null,
-          "title_original": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+          "title_original": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43151",
+          "url": "https://www.aibase.com/news/43150",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1932,14 +1997,14 @@
       ],
       "items": [
         {
-          "id": "54474d6f84e0f81539cfe3343830b459c556f847",
-          "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-          "title_zh": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+          "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
+          "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+          "title_zh": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
           "title_en": null,
-          "title_original": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+          "title_original": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43151",
+          "url": "https://www.aibase.com/news/43150",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1950,15 +2015,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7578,
-      "importance": 0.7578,
-      "importance_score": 0.7578,
+      "score": 0.7556,
+      "importance": 0.7556,
+      "importance_score": 0.7556,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9455,
+        "recency": 0.9335,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1969,14 +2034,14 @@
       "earliest_at": "2026-12-29T02:37:38.568630Z",
       "latest_at": "2026-12-29T02:37:38.568630Z",
       "primary_item": {
-        "id": "54474d6f84e0f81539cfe3343830b459c556f847",
-        "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
-        "title_zh": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+        "id": "216fdd887dcf592681dc5c20b2eb649cedf935cb",
+        "title": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+        "title_zh": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
         "title_en": null,
-        "title_original": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+        "title_original": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43151",
+        "url": "https://www.aibase.com/news/43150",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1984,7 +2049,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
+      }
+    },
+    {
+      "story_id": "story_730959a28724",
+      "title": "人工智能让一切听起来都一样 / AI Is Making Everything Sound the Same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+      "primary_url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "b3a3bd199dd457f416bcff7d94f4edc641c30614",
+          "title": "人工智能让一切听起来都一样 / AI Is Making Everything Sound the Same",
+          "title_zh": "人工智能让一切听起来都一样",
+          "title_en": "AI Is Making Everything Sound the Same",
+          "title_original": "AI Is Making Everything Sound the Same",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T05:47:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e1944361a685a513e31c5e7ffabcff42a7adc8d7",
+          "title": "人工智能让一切听起来都一样 / AI Is Making Everything Sound the Same",
+          "title_zh": "人工智能让一切听起来都一样",
+          "title_en": "AI Is Making Everything Sound the Same",
+          "title_original": "AI Is Making Everything Sound the Same",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51099528",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T05:47:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "b3a3bd199dd457f416bcff7d94f4edc641c30614",
+          "title": "人工智能让一切听起来都一样 / AI Is Making Everything Sound the Same",
+          "title_zh": "人工智能让一切听起来都一样",
+          "title_en": "AI Is Making Everything Sound the Same",
+          "title_original": "AI Is Making Everything Sound the Same",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T05:47:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e1944361a685a513e31c5e7ffabcff42a7adc8d7",
+          "title": "人工智能让一切听起来都一样 / AI Is Making Everything Sound the Same",
+          "title_zh": "人工智能让一切听起来都一样",
+          "title_en": "AI Is Making Everything Sound the Same",
+          "title_original": "AI Is Making Everything Sound the Same",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51099528",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T05:47:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5417,
+      "importance": 0.5417,
+      "importance_score": 0.5417,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9772,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T05:47:47Z",
+      "latest_at": "2026-12-29T05:47:47Z",
+      "primary_item": {
+        "id": "b3a3bd199dd457f416bcff7d94f4edc641c30614",
+        "title": "人工智能让一切听起来都一样 / AI Is Making Everything Sound the Same",
+        "title_zh": "人工智能让一切听起来都一样",
+        "title_en": "AI Is Making Everything Sound the Same",
+        "title_original": "AI Is Making Everything Sound the Same",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -2102,15 +2285,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5396,
-      "importance": 0.5396,
-      "importance_score": 0.5396,
+      "score": 0.5377,
+      "importance": 0.5377,
+      "importance_score": 0.5377,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8268,
+        "recency": 0.8163,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2135,7 +2318,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     },
     {
@@ -2253,15 +2436,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.534,
-      "importance": 0.534,
-      "importance_score": 0.534,
+      "score": 0.5322,
+      "importance": 0.5322,
+      "importance_score": 0.5322,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7955,
+        "recency": 0.7854,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2286,125 +2469,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
-      }
-    },
-    {
-      "story_id": "story_2f58dbab4af4",
-      "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq",
-      "primary_url": "https://omalled.com/projects/apps/uncraq",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
-          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://omalled.com/projects/apps/uncraq",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T00:28:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "26b80b5f1bb6b64569a87936affbcda52cf182be",
-          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51096951",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T00:28:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
-          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://omalled.com/projects/apps/uncraq",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T00:28:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "26b80b5f1bb6b64569a87936affbcda52cf182be",
-          "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-          "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51096951",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T00:28:19Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5308,
-      "importance": 0.5308,
-      "importance_score": 0.5308,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9165,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T00:28:19Z",
-      "latest_at": "2026-12-29T00:28:19Z",
-      "primary_item": {
-        "id": "feb6f2c1a91736b7118cf73312178046dd19ea98",
-        "title": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起 / Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-        "title_zh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
-        "title_en": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-        "title_original": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://omalled.com/projects/apps/uncraq",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T06:34:21.390662Z"
+        "scored_at": "2026-12-29T07:28:36.886575Z"
       }
     }
   ]
