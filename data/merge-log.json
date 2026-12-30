@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-30T21:21:32.309846Z",
+  "generated_at": "2026-12-30T23:21:45.376269Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 21,
+  "total_events": 23,
   "events": [
-    {
-      "story_id": "story_5be67cd373c7",
-      "item_id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
-      "merged_into": "story_5be67cd373c7",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
     {
       "story_id": "story_370eb022bbd2",
       "item_id": "543f6d3b04e77507b444ee72682325e8ae070702",
@@ -116,6 +109,13 @@
       "similarity": 1.0
     },
     {
+      "story_id": "story_22d90a99463d",
+      "item_id": "3ec2abe53bce2c5f1298d8bb1113419abee6e20f",
+      "merged_into": "story_22d90a99463d",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
       "story_id": "story_a1626975b065",
       "item_id": "8dad9aaf30614750d9a674e78a52db039a515250",
       "merged_into": "story_a1626975b065",
@@ -137,9 +137,9 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_9bb295303187",
-      "item_id": "a357422e3646df3af590525249b03eb76f140a63",
-      "merged_into": "story_9bb295303187",
+      "story_id": "story_8789ae2d38cb",
+      "item_id": "1489950c3672ae658b33536f805bd35b6e870623",
+      "merged_into": "story_8789ae2d38cb",
       "reason": "canonical_url",
       "similarity": 1.0
     },
@@ -147,6 +147,20 @@
       "story_id": "story_e4efb6399809",
       "item_id": "8ae07ee36b67c15508acf1249a0af642bd24aa79",
       "merged_into": "story_e4efb6399809",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_9bb295303187",
+      "item_id": "a357422e3646df3af590525249b03eb76f140a63",
+      "merged_into": "story_9bb295303187",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_8b8c72b96529",
+      "item_id": "f3357f13eaecfc1409e6d03bd2af8a6aefad489b",
+      "merged_into": "story_8b8c72b96529",
       "reason": "canonical_url",
       "similarity": 1.0
     }
