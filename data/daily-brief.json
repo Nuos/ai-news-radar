@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:21:53.166791Z",
+  "generated_at": "2027-01-02T08:22:03.142819Z",
   "window_hours": 24,
   "total_items": 15,
   "items": [
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6219,
-      "importance": 0.6219,
-      "importance_score": 0.6219,
+      "score": 0.6148,
+      "importance": 0.6148,
+      "importance_score": 0.6148,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.9251,
+        "recency": 0.8858,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -151,7 +151,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
+      }
+    },
+    {
+      "story_id": "story_c035dfbadc73",
+      "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
+          "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
+          "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
+          "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
+          "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
+          "summary": "Turn one phone into a two-way voice translator",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-28T19:29:53Z",
+          "updated_at": "2027-01-02T08:24:38Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
+          "title": "Claude Live Translation",
+          "title_zh": null,
+          "title_en": "Claude Live Translation",
+          "title_original": "Claude Live Translation",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T14:14:56.782000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
+          "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
+          "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
+          "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
+          "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
+          "summary": "Turn one phone into a two-way voice translator",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-28T19:29:53Z",
+          "updated_at": "2027-01-02T08:24:38Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
+          "title": "Claude Live Translation",
+          "title_zh": null,
+          "title_en": "Claude Live Translation",
+          "title_original": "Claude Live Translation",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T14:14:56.782000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T14:14:56.782000Z",
+      "latest_at": "2027-01-02T08:24:38Z",
+      "primary_item": {
+        "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
+        "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
+        "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
+        "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
+        "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
+        "summary": "Turn one phone into a two-way voice translator",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -236,15 +354,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5984,
-      "importance": 0.5984,
-      "importance_score": 0.5984,
+      "score": 0.592,
+      "importance": 0.592,
+      "importance_score": 0.592,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.58,
         "ai_relevance": 0.71,
-        "recency": 0.8358,
+        "recency": 0.8004,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -269,46 +387,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
-      "story_id": "story_c035dfbadc73",
-      "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
+      "story_id": "story_8d1e2b84e098",
+      "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "primary_url": "https://www.producthunt.com/products/xiaomi",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
-          "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
-          "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
-          "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
-          "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
-          "summary": "Turn one phone into a two-way voice translator",
+          "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
+          "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
+          "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "summary": "One AI model for 200+ real-world robot tasks",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/xiaomi",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-28T19:29:53Z",
-          "updated_at": "2027-01-02T05:24:18Z",
+          "published_at": "2026-12-31T20:38:58Z",
+          "updated_at": "2027-01-02T07:50:03Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
-          "title": "Claude Live Translation",
+          "id": "f6db822ac747bc65ff2ff2660fc8d74d2af19e3b",
+          "title": "Xiaomi-Robotics-2",
           "title_zh": null,
-          "title_en": "Claude Live Translation",
-          "title_original": "Claude Live Translation",
+          "title_en": "Xiaomi-Robotics-2",
+          "title_original": "Xiaomi-Robotics-2",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/xiaomi",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T14:14:56.782000Z",
+          "published_at": "2027-01-01T21:24:06.696000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -320,66 +438,66 @@
       ],
       "items": [
         {
-          "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
-          "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
-          "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
-          "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
-          "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
-          "summary": "Turn one phone into a two-way voice translator",
+          "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
+          "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
+          "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+          "summary": "One AI model for 200+ real-world robot tasks",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/xiaomi",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-28T19:29:53Z",
-          "updated_at": "2027-01-02T05:24:18Z",
+          "published_at": "2026-12-31T20:38:58Z",
+          "updated_at": "2027-01-02T07:50:03Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
-          "title": "Claude Live Translation",
+          "id": "f6db822ac747bc65ff2ff2660fc8d74d2af19e3b",
+          "title": "Xiaomi-Robotics-2",
           "title_zh": null,
-          "title_en": "Claude Live Translation",
-          "title_original": "Claude Live Translation",
+          "title_en": "Xiaomi-Robotics-2",
+          "title_original": "Xiaomi-Robotics-2",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
+          "url": "https://www.producthunt.com/products/xiaomi",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T14:14:56.782000Z",
+          "published_at": "2027-01-01T21:24:06.696000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5928,
+      "importance": 0.5928,
+      "importance_score": 0.5928,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9923,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T14:14:56.782000Z",
-      "latest_at": "2027-01-02T05:24:18Z",
+      "earliest_at": "2027-01-01T21:24:06.696000Z",
+      "latest_at": "2027-01-02T07:50:03Z",
       "primary_item": {
-        "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
-        "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
-        "title_zh": "Claude Live Translation — 将一部手机变成双向语音翻译器",
-        "title_en": "Claude Live Translation — Turn one phone into a two-way voice translator",
-        "title_original": "Claude Live Translation — Turn one phone into a two-way voice translator",
-        "summary": "Turn one phone into a two-way voice translator",
+        "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
+        "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+        "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
+        "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+        "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+        "summary": "One AI model for 200+ real-world robot tasks",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/claude",
+        "url": "https://www.producthunt.com/products/xiaomi",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -387,7 +505,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -505,15 +623,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5599,
-      "importance": 0.5599,
-      "importance_score": 0.5599,
+      "score": 0.5527,
+      "importance": 0.5527,
+      "importance_score": 0.5527,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9393,
+        "recency": 0.8994,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -538,7 +656,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -656,15 +774,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5579,
-      "importance": 0.5579,
-      "importance_score": 0.5579,
+      "score": 0.5508,
+      "importance": 0.5508,
+      "importance_score": 0.5508,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9282,
+        "recency": 0.8889,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -689,125 +807,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
-      }
-    },
-    {
-      "story_id": "story_8d1e2b84e098",
-      "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-      "url": "https://www.producthunt.com/products/xiaomi",
-      "primary_url": "https://www.producthunt.com/products/xiaomi",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
-          "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
-          "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "summary": "One AI model for 200+ real-world robot tasks",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/xiaomi",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-31T20:38:58Z",
-          "updated_at": "2027-01-02T01:23:22Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f6db822ac747bc65ff2ff2660fc8d74d2af19e3b",
-          "title": "Xiaomi-Robotics-2",
-          "title_zh": null,
-          "title_en": "Xiaomi-Robotics-2",
-          "title_original": "Xiaomi-Robotics-2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/xiaomi",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T21:24:06.696000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
-          "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
-          "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-          "summary": "One AI model for 200+ real-world robot tasks",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/xiaomi",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-31T20:38:58Z",
-          "updated_at": "2027-01-02T01:23:22Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f6db822ac747bc65ff2ff2660fc8d74d2af19e3b",
-          "title": "Xiaomi-Robotics-2",
-          "title_zh": null,
-          "title_en": "Xiaomi-Robotics-2",
-          "title_original": "Xiaomi-Robotics-2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/xiaomi",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T21:24:06.696000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5842,
-      "importance": 0.5842,
-      "importance_score": 0.5842,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9442,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T21:24:06.696000Z",
-      "latest_at": "2027-01-02T01:23:22Z",
-      "primary_item": {
-        "id": "52d063b2feb7114e3a00f1b9c11adc6593e3666b",
-        "title": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务 / Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-        "title_zh": "小米-Robotics-2——一个人工智能模型可完成 200 多个现实世界的机器人任务",
-        "title_en": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-        "title_original": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
-        "summary": "One AI model for 200+ real-world robot tasks",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/xiaomi",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -892,15 +892,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.553,
-      "importance": 0.553,
-      "importance_score": 0.553,
+      "score": 0.5471,
+      "importance": 0.5471,
+      "importance_score": 0.5471,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.771,
+        "recency": 0.7383,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -925,7 +925,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -1043,15 +1043,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5479,
-      "importance": 0.5479,
-      "importance_score": 0.5479,
+      "score": 0.5412,
+      "importance": 0.5412,
+      "importance_score": 0.5412,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8728,
+        "recency": 0.8357,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1076,7 +1076,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -1194,15 +1194,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5461,
-      "importance": 0.5461,
-      "importance_score": 0.5461,
+      "score": 0.5395,
+      "importance": 0.5395,
+      "importance_score": 0.5395,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8627,
+        "recency": 0.8261,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1227,7 +1227,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
+      }
+    },
+    {
+      "story_id": "story_c12c2a02421b",
+      "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "primary_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+          "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+          "title_zh": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月",
+          "title_en": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "title_original": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T04:25:13Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b25c042058056311917c43d2167a20d3104d4174",
+          "title": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商 / Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "title_zh": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商",
+          "title_en": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "title_original": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Engadget",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T22:36:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Engadget",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+          "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+          "title_zh": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月",
+          "title_en": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "title_original": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T04:25:13Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b25c042058056311917c43d2167a20d3104d4174",
+          "title": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商 / Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "title_zh": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商",
+          "title_en": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "title_original": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "source": "Engadget",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T22:36:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5358,
+      "importance": 0.5358,
+      "importance_score": 0.5358,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9446,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T22:36:00Z",
+      "latest_at": "2027-01-02T04:25:13Z",
+      "primary_item": {
+        "id": "04ca7f2db59847972d921433abed634a2d34d5db",
+        "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+        "title_zh": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月",
+        "title_en": "Anthropic shared chat titles and location data with Sift for 18 months",
+        "title_original": "Anthropic shared chat titles and location data with Sift for 18 months",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -1345,15 +1463,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.542,
-      "importance": 0.542,
-      "importance_score": 0.542,
+      "score": 0.5356,
+      "importance": 0.5356,
+      "importance_score": 0.5356,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8398,
+        "recency": 0.8042,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1378,7 +1496,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -1496,15 +1614,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5402,
-      "importance": 0.5402,
-      "importance_score": 0.5402,
+      "score": 0.5339,
+      "importance": 0.5339,
+      "importance_score": 0.5339,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8301,
+        "recency": 0.7949,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1529,7 +1647,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -1614,15 +1732,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5322,
-      "importance": 0.5322,
-      "importance_score": 0.5322,
+      "score": 0.5252,
+      "importance": 0.5252,
+      "importance_score": 0.5252,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9247,
+        "recency": 0.8854,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1647,158 +1765,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
-      }
-    },
-    {
-      "story_id": "story_621b88efe810",
-      "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "primary_url": "https://github.com/openai/codex/issues/71902",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d7f26321bef67282024a0b15ced40004481e2356",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_en": null,
-          "title_original": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:00:59.493000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "9a90074e59055d881ac8074360bcd955f32ab5a8",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T07:21:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析",
-          "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51143884",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T07:21:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "d7f26321bef67282024a0b15ced40004481e2356",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_en": null,
-          "title_original": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T09:00:59.493000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "9a90074e59055d881ac8074360bcd955f32ab5a8",
-          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-          "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/71902",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T07:21:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0e6ad8828abae68975c807a73453532e521044f2",
-          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析",
-          "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "title_original": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51143884",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T07:21:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.525,
-      "importance": 0.525,
-      "importance_score": 0.525,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7454,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T07:21:10Z",
-      "latest_at": "2027-01-01T09:00:59.493000Z",
-      "primary_item": {
-        "id": "d7f26321bef67282024a0b15ced40004481e2356",
-        "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-        "title_zh": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-        "title_en": null,
-        "title_original": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/openai/codex/issues/71902",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -1883,15 +1850,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5199,
-      "importance": 0.5199,
-      "importance_score": 0.5199,
+      "score": 0.5134,
+      "importance": 0.5134,
+      "importance_score": 0.5134,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8562,
+        "recency": 0.8199,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1916,7 +1883,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     },
     {
@@ -2001,15 +1968,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5101,
-      "importance": 0.5101,
-      "importance_score": 0.5101,
+      "score": 0.504,
+      "importance": 0.504,
+      "importance_score": 0.504,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8019,
+        "recency": 0.7679,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2034,7 +2001,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T05:25:51.690526Z"
+        "scored_at": "2027-01-02T08:26:02.584878Z"
       }
     }
   ]
